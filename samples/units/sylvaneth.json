@@ -95,8 +95,7 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -216,8 +215,7 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -258,8 +256,7 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -290,8 +287,7 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -332,8 +328,7 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -375,8 +370,7 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         },
         {
@@ -438,8 +432,7 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         },
         {
@@ -597,8 +590,7 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -619,8 +611,7 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]
@@ -791,8 +782,7 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
+            "type": "mortal_wounds"
           }
         }
       ]

@@ -160,17 +160,8 @@ fn validate_unit(unit: &models::Unit) {
                 unit.id, weapon.name
             );
         }
-        if let Some(ref crit) = weapon.crit_hit {
-            match crit {
-                models::CritEffect::MortalWounds(Some(v)) if v.trim().is_empty() => {
-                    eprintln!(
-                        "Warning: unit '{}' weapon '{}' has empty mortal_wounds value",
-                        unit.id, weapon.name
-                    );
-                }
-                _ => {}
-            }
-        }
+        // crit_hit validation is handled by the type system; no additional
+        // checks needed now that MortalWounds has no separate value field.
     }
 }
 
@@ -360,13 +351,11 @@ mod tests {
         assert!(result.is_ok());
         let units = result.unwrap();
         assert_eq!(units.len(), 1);
-        // Verify the empty string was preserved in the data
-        match &units[0].weapons[0].crit_hit {
-            Some(models::CritEffect::MortalWounds(Some(v))) => {
-                assert_eq!(v, "");
-            }
-            _ => panic!("Expected MortalWounds(Some(\"\"))"),
-        }
+        // Verify MortalWounds parses correctly even with a legacy value field
+        assert_eq!(
+            units[0].weapons[0].crit_hit,
+            Some(models::CritEffect::MortalWounds)
+        );
     }
 
     #[test]

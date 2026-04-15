@@ -1,0 +1,299 @@
+{
+  "units": [
+    {
+      "id": "aethervoid_pendulum",
+      "name": "Aethervoid Pendulum",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "chronomantic_cogs",
+      "name": "Chronomantic Cogs",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "quicksilver_swords",
+      "name": "Quicksilver Swords",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Quicksilver Blades",
+          "range": null,
+          "attack": "12",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "horrorghast",
+      "name": "Horrorghast",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Scream of Terror",
+          "range": "10\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Deathly Touch",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "lauchon_the_soulseeker",
+      "name": "Lauchon the Soulseeker",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Scything Oar",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soulscream_bridge",
+      "name": "Soulscream Bridge",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "shards_of_valagharr",
+      "name": "Shards of Valagharr",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "krondspine_incarnate_of_ghur",
+      "name": "Krondspine Incarnate of Ghur",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Amberbone Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "malevolent_maelstrom",
+      "name": "Malevolent Maelstrom",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Lashing Tendrils of Energy",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "purple_sun_of_shyish",
+      "name": "Purple Sun of Shyish",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Transmuting Rays",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "soulsnare_shackles",
+      "name": "Soulsnare Shackles",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "suffocating_gravetide",
+      "name": "Suffocating Gravetide",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Spectral Riptide",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "the_burning_head",
+      "name": "The Burning Head",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Burning Breath",
+          "range": "10\"",
+          "attack": "D6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Flaming Maw",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "emerald_lifeswarm",
+      "name": "Emerald Lifeswarm",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Swarming Bites",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "ravenak_s_gnashing_jaws",
+      "name": "Ravenak's Gnashing Jaws",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Gnashing Jaws",
+          "range": null,
+          "attack": "10",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "geminids_of_uhl_gysh",
+      "name": "Geminids of Uhl-Gysh",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Tendrils of Light and Shadow",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "prismatic_palisade",
+      "name": "Prismatic Palisade",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "umbral_spellportal",
+      "name": "Umbral Spellportal",
+      "faction": "Endless Spells",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "units": [
+    {
+      "id": "kelthannor_the_forest_prince",
+      "name": "Kelthannor the Forest Prince",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnothi Princeling's Bow",
+          "range": "18\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Hooves and Knuckles",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arch_revenant",
+      "name": "Arch-Revenant",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Arch-Revenant's Glaive",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "branchwych",
+      "name": "Branchwych",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Greenwood Scythe and Bittergrub",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "grove_guardian",
+      "name": "Grove Guardian",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Grove Sickle or Shears",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Guardian Spites",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warsong_revenant",
+      "name": "Warsong Revenant",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Spirit Falchion and Spearing Vines",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "alarielle_the_everqueen",
+      "name": "Alarielle the Everqueen",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Spear of Kurnoth",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null
+        },
+        {
+          "name": "Spear of Kurnoth",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Wardroth Beetle's Antlers",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "belthanos_first_thorn_of_kurnoth",
+      "name": "Belthanos First Thorn of Kurnoth",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnoth Glaive",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Carnelian Greatspite's Mandibles",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "drycha_hamadreth",
+      "name": "Drycha Hamadreth",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Slashing Talons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Swarm of Spites",
+          "range": null,
+          "attack": "20",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spirit_of_durthu",
+      "name": "Spirit of Durthu",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Verdant Blast",
+          "range": "12\"",
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Guardian Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null
+        },
+        {
+          "name": "Massive Impaling Talons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_lady_of_vines",
+      "name": "The Lady of Vines",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Kurnotheal's Wrath",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null
+        },
+        {
+          "name": "Kurnotheal's Wrath and Lashing Vines",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "treelord_ancient",
+      "name": "Treelord Ancient",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Doom Tendril Staff",
+          "range": "18\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Sweeping Blows",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Massive Impaling Talons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_drycha_hamadreth",
+      "name": "Scourge of Ghyran Drycha Hamadreth",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Slashing Talons",
+          "range": null,
+          "attack": "10",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "revenant_seekers",
+      "name": "Revenant Seekers",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Seeker's Sickle",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Dragonspite's Mandibles",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "spiterider_lancers",
+      "name": "Spiterider Lancers",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Spiterider Lance",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Dragonspite's Mandibles",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_revenant_seekers",
+      "name": "Scourge of Ghyran Revenant Seekers",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Scourge Sickle",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Sharpened Mandibles",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "kurnoth_s_heralds",
+      "name": "Kurnoth's Heralds",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnothi Bow",
+          "range": "18\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Hunter Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "dryads",
+      "name": "Dryads",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Wracking Talons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gossamid_archers",
+      "name": "Gossamid Archers",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gossamid Bow",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Cruel Talons",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "kurnoth_hunters_with_greatbows",
+      "name": "Kurnoth Hunters with Greatbows",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnoth Greatbow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Vicious Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "kurnoth_hunters_with_greatscythes",
+      "name": "Kurnoth Hunters with Greatscythes",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnoth Greatscythe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "kurnoth_hunters_with_greatswords",
+      "name": "Kurnoth Hunters with Greatswords",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kurnoth Greatsword",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spite_revenants",
+      "name": "Spite-Revenants",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Cruel Talons and Fangs",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_twistweald",
+      "name": "The Twistweald",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Voracious Swarm",
+          "range": "10\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Warden's Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Twistroot Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "tree_revenants",
+      "name": "Tree-Revenants",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Revenant Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "skaeth_s_wild_hunt",
+      "name": "Skaeth's Wild Hunt",
+      "faction": "Sylvaneth",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Wild Hunt Ranged Weapons",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Tracker Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "ylthari_s_guardians",
+      "name": "Ylthari's Guardians",
+      "faction": "Sylvaneth",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Revenant Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Enchanted Glade Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Revenant Bow",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "treelord",
+      "name": "Treelord",
+      "faction": "Sylvaneth",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Strangleroots",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Sweeping Blows",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Massive Impaling Talons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "awakened_wyldwood",
+      "name": "Awakened Wyldwood",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gladewyrm",
+      "name": "Gladewyrm",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fearsome Mandibles and Bladed Carapace",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "spiteswarm_hive",
+      "name": "Spiteswarm Hive",
+      "faction": "Sylvaneth",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Spiteswarm",
+          "range": "18\"",
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Spiteswarm",
+          "range": null,
+          "attack": "10",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vengeful_skullroot",
+      "name": "Vengeful Skullroot",
+      "faction": "Sylvaneth",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Writhing Roots",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    }
+  ]
+}

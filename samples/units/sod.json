@@ -1,0 +1,1845 @@
+{
+  "units": [
+    {
+      "id": "centaurion_marshal",
+      "name": "Centaurion Marshal",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Centaurion Weapons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_lord_on_daemonic_mount",
+      "name": "Chaos Lord on Daemonic Mount",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Daemonic Mount's Mighty Hooves",
+          "range": null,
+          "attack": "3",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Cursed Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_lord_on_karkadrak",
+      "name": "Chaos Lord on Karkadrak",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hexed Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Karkadrak's Claws and Horn",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "darkoath_chieftain_on_warsteed",
+      "name": "Darkoath Chieftain on Warsteed",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Darkoath Cursed Weapon",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Warsteed's Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "eternus_blade_of_the_first_prince",
+      "name": "Eternus Blade of the First Prince",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Drakocephalus's Fangs",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Death Glaive and Skull Flail",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gaunt_summoner_on_disc_of_tzeentch",
+      "name": "Gaunt Summoner on Disc of Tzeentch",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Changestaff",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Disc's Teeth and Horns",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Warptongue Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "singri_brand",
+      "name": "Singri Brand",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Singri's Warbow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Warsteed's Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Brand Ancestral Knife",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_lord",
+      "name": "Chaos Lord",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Reaperblade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "chaos_sorcerer_lord",
+      "name": "Chaos Sorcerer Lord",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sorcerer Staff and Runeblade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "daemon_prince",
+      "name": "Daemon Prince",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Hellforged Weapons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "darkoath_chieftain",
+      "name": "Darkoath Chieftain",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Cursed Broadsword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "darkoath_warqueen",
+      "name": "Darkoath Warqueen",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Rune-etched Axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "exalted_hero_of_chaos",
+      "name": "Exalted Hero of Chaos",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Blades of the Dark Champion",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gaunt_summoner",
+      "name": "Gaunt Summoner",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Changestaff",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Warptongue Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gunnar_brand",
+      "name": "Gunnar Brand",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Dual Axes",
+          "range": null,
+          "attack": "10",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ogroid_myrmidon",
+      "name": "Ogroid Myrmidon",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gladiator Spear",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Gladiator Spear",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "athol_khul",
+      "name": "Athol Khul",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Spear of the Khul",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "abraxia_spear_of_the_everchosen",
+      "name": "Abraxia Spear of the Everchosen",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Thanatorg's Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gorbolga",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "archaon_the_everchosen",
+      "name": "Archaon the Everchosen",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Dorghar's Heads",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null
+        },
+        {
+          "name": "Dorghar's Claws and Tails",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "The Slayer of Kings",
+          "range": null,
+          "attack": "4",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "be_lakor_the_dark_master",
+      "name": "Be'lakor the Dark Master",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fell Claw and Spearing Tail",
+          "range": null,
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Blade of Shadows",
+          "range": null,
+          "attack": "8",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_abraxia_spear_of_the_everchosen",
+      "name": "Scourge of Ghyran Abraxia Spear of the Everchosen",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Gorbolga the Accurs'd",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "The Thanatorg's Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_lord_on_manticore",
+      "name": "Chaos Lord on Manticore",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Daemonbound Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Manticore's Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_sorcerer_lord_on_manticore",
+      "name": "Chaos Sorcerer Lord on Manticore",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Manticore's Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Sorcerous Reaping Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_warshrine",
+      "name": "Chaos Warshrine",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Flailing Fists",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Sacrificial Blade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_spawn",
+      "name": "Chaos Spawn",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Freakish Mutations",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 5,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "darkoath_wilderfiend",
+      "name": "Darkoath Wilderfiend",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Razor-sharp Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Flesh-tearing Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "raptoryx",
+      "name": "Raptoryx",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Razor-sharp Beak and Talons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "fiends",
+      "name": "Fiends",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Deadly Pincers and Barbed Stinger",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_knights",
+      "name": "Chaos Knights",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Cursed Lance",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Warsteed's Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "darkoath_fellriders",
+      "name": "Darkoath Fellriders",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Marauder Javelin",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Fellrider Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Marauder Javelin",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Warsteed's Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "varanguard",
+      "name": "Varanguard",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Daemonforged Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Steed's Tearing Fangs",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "bloodcrushers",
+      "name": "Bloodcrushers",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Juggernaut's Brazen Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Bloodcrusher Hellblade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "chaos_chosen",
+      "name": "Chaos Chosen",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Soul Splitter",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "chaos_furies",
+      "name": "Chaos Furies",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Razor-sharp Dagger and Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_legionnaires",
+      "name": "Chaos Legionnaires",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Darkiron Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "chaos_warriors",
+      "name": "Chaos Warriors",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Rune-etched Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "darkoath_marauders",
+      "name": "Darkoath Marauders",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Raider Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "darkoath_savagers",
+      "name": "Darkoath Savagers",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Darkoath Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ogroid_theridons",
+      "name": "Ogroid Theridons",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Goroan Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "the_oathsworn_kin",
+      "name": "The Oathsworn Kin",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gnarled Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Heavy Darkoath Weapon",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "bloodletters",
+      "name": "Bloodletters",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Hellblade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "corvus_cabal",
+      "name": "Corvus Cabal",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Raven Darts",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Hooked Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cypher_lords",
+      "name": "Cypher Lords",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Throwing Stars and Chakrams",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Exotic Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "godsworn_hunt",
+      "name": "Godsworn Hunt",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hunting Bow",
+          "range": "20\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Godsworn Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "horns_of_hashut",
+      "name": "Horns of Hashut",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Flamehurler",
+          "range": "8\"",
+          "attack": "D6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Forge Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "iron_golem",
+      "name": "Iron Golem",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Bolas",
+          "range": "8\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Legion Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "khagra_s_ravagers",
+      "name": "Khagra's Ravagers",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hellforged Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scions_of_the_flame",
+      "name": "Scions of the Flame",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Flameburst Pots and Infernal Fires",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Scion Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "spire_tyrants",
+      "name": "Spire Tyrants",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gladiator Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "splintered_fang",
+      "name": "Splintered Fang",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Poisoned Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "tarantulos_brood",
+      "name": "Tarantulos Brood",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Envenomed Projectiles",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Brood Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Venomous Bites",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_gnarlspirit_pack",
+      "name": "The Gnarlspirit Pack",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gnarlspirit Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_unmade",
+      "name": "The Unmade",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Maiming Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Nightmare Sickles",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "untamed_beasts",
+      "name": "Untamed Beasts",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ghurish Hunting Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fomoroid_crusher",
+      "name": "Fomoroid Crusher",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hurled Terrain",
+          "range": "12\"",
+          "attack": "D3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Crushing Fists and Swinging Masonry",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mindstealer_sphiranx",
+      "name": "Mindstealer Sphiranx",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Shredding Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "mutalith_vortex_beast",
+      "name": "Mutalith Vortex Beast",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Betentacled Maw",
+          "range": null,
+          "attack": "12",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Crushing Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "slaughterbrute",
+      "name": "Slaughterbrute",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Razor-tipped Claws",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Mighty Jaws",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "soul_grinder",
+      "name": "Soul Grinder",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Harvester Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Phlegm Bombardment",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Piston-driven Legs and Daemonic Blade or Claw",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Hellforged Claw",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "chaos_chariot",
+      "name": "Chaos Chariot",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Lashing Whip",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Chaos Greatblade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Chaos Steeds' Trampling Hooves",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Chaos War-flail",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gorebeast_chariot",
+      "name": "Gorebeast Chariot",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Lashing Whip",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Chaos War-flail",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Chaos Greatblade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gorebeast's Crushing Fists",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "hellflayer",
+      "name": "Hellflayer",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Flensing Whips and Piercing Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Steeds' Poisoned Tongues",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Axle Blades",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "nexus_chaotica",
+      "name": "Nexus Chaotica",
+      "faction": "Slaves to Darkness",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "darkfire_daemonrift",
+      "name": "Darkfire Daemonrift",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Darkfire Torrent",
+          "range": "8\"",
+          "attack": "D6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Daemonrift Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "eightfold_doom_sigil",
+      "name": "Eightfold Doom-Sigil",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "realmscourge_rupture",
+      "name": "Realmscourge Rupture",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Surging Spikes",
+          "range": null,
+          "attack": "2D3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster's Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    }
+  ]
+}

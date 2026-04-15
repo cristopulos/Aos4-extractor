@@ -1,0 +1,1603 @@
+{
+  "units": [
+    {
+      "id": "clawlord_on_gnaw_beast",
+      "name": "Clawlord on Gnaw-beast",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ratling Pistol",
+          "range": "10\"",
+          "attack": "D6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Warpforged Halberd",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gnaw-beast's Chisel Fangs",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arch_warlock",
+      "name": "Arch-Warlock",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpfire Gauntlet",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Stormcage Halberd",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Crushing Piston-claw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "clawlord",
+      "name": "Clawlord",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpforged Blade",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "deathmaster",
+      "name": "Deathmaster",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Eshin Throwing Stars",
+          "range": "10\"",
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Weeping Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "grey_seer",
+      "name": "Grey Seer",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpstone Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "krittok_foulblade",
+      "name": "Krittok Foulblade",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warplock Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Doomfang",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "master_moulder",
+      "name": "Master Moulder",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpsyringe Pistol",
+          "range": "10\"",
+          "attack": "D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Arsenal of Mutation",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "warlock_bombardier",
+      "name": "Warlock Bombardier",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Doomrocket",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": null
+        },
+        {
+          "name": "Firing Pole",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warlock_engineer",
+      "name": "Warlock Engineer",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warplock Musket",
+          "range": "24\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Warpforged Dagger",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warlock_galvaneer",
+      "name": "Warlock Galvaneer",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpvolt Obliterator",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Rusted Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "plague_priest",
+      "name": "Plague Priest",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpstone-tipped Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lord_skreech_verminking",
+      "name": "Lord Skreech Verminking",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Glaive of the Rat King",
+          "range": null,
+          "attack": "7",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thanquol_on_boneripper",
+      "name": "Thanquol on Boneripper",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Custom Warpfire Projectors",
+          "range": "10\"",
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Staff of the Horned Rat",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Warpfire Braziers",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "verminlord_corruptor",
+      "name": "Verminlord Corruptor",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Plaguereapers",
+          "range": null,
+          "attack": "8",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verminlord_deceiver",
+      "name": "Verminlord Deceiver",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Doomstar",
+          "range": "13\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Warpstiletto",
+          "range": null,
+          "attack": "8",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "verminlord_warbringer",
+      "name": "Verminlord Warbringer",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Doom Glaive and Spike-fist",
+          "range": null,
+          "attack": "7",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "verminlord_warpseer",
+      "name": "Verminlord Warpseer",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Doom Glaive",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "vizzik_skour_prophet_of_the_horned_rat",
+      "name": "Vizzik Skour Prophet of the Horned Rat",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Unholy Gnawstaff",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Host of Vermin",
+          "range": null,
+          "attack": "10",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grey_seer_on_screaming_bell",
+      "name": "Grey Seer on Screaming Bell",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Warpstone Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Rat Ogor's Tearing Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Crushing Bulk",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "plague_priest_on_plague_furnace",
+      "name": "Plague Priest on Plague Furnace",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Great Plague Censer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Warpstone-tipped Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Foetid Blades",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Crushing Bulk",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_grey_seer_on_screaming_bell",
+      "name": "Scourge of Ghyran Grey Seer on Screaming Bell",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Warpstone Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Rat Ogor's Tearing Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Crushing Bulk",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "acolyte_globadiers",
+      "name": "Acolyte Globadiers",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Poisoned Wind Globes",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Rusty Knife",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "clanrats",
+      "name": "Clanrats",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Rusty Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "night_runners",
+      "name": "Night Runners",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Slings and Poisoned Stars",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Poisoned Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague_monks",
+      "name": "Plague Monks",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Foetid Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plaguepack",
+      "name": "Plaguepack",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Weapons of Corruption",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Plague Censer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rat_ogors",
+      "name": "Rat Ogors",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpfire Gun",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Claws, Blades and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "ratling_gun",
+      "name": "Ratling Gun",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ratling Gun",
+          "range": "15\"",
+          "attack": "3D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Rusty Knives",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "stormfiends",
+      "name": "Stormfiends",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ratling Cannons",
+          "range": "15\"",
+          "attack": "3D6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Windlaunchers",
+          "range": "15\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Warpfire Projectors",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Doomflayer Gauntlets",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Grinderfists",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Shock Gauntlets",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Clubbing Blows",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "stormvermin",
+      "name": "Stormvermin",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Stormvermin Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warpfire_throwers",
+      "name": "Warpfire Throwers",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpfire Thrower",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Rusty Knives",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warplock_jezzails",
+      "name": "Warplock Jezzails",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warplock Jezzail",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Rusty Knives",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warpvolt_scourgers",
+      "name": "Warpvolt Scourgers",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpvolt Scourger",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Rusty Knives",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gutter_runners",
+      "name": "Gutter Runners",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Poisoned Stars",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Punch Dagger and Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 5,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague_censer_bearer",
+      "name": "Plague Censer Bearer",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Plague Censer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skabbik_s_plaguepack",
+      "name": "Skabbik's Plaguepack",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Plaguepack Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Plague Censer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skittershank_s_clawpack",
+      "name": "Skittershank's Clawpack",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Poisoned Stars",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Weeping Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Poisoned Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spiteclaw_s_swarm",
+      "name": "Spiteclaw's Swarm",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Wicked Halberd",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Rusty Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zikkit_s_tunnelpack",
+      "name": "Zikkit's Tunnelpack",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Skryre Bombs",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Warp Drill",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Tunnelling Gear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Mangy Claws",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "brood_terror",
+      "name": "Brood Terror",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpflame Scourger",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Chain-flail",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Bladed Limbs",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "hell_pit_abomination",
+      "name": "Hell Pit Abomination",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gnashing Teeth and Flailing Fists",
+          "range": null,
+          "attack": "13",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_brood_terror",
+      "name": "Scourge of Ghyran Brood Terror",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Warpflame Scourger",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Chain-flail",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Loosely Attached Bladed Limbs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "doom_flayers",
+      "name": "Doom-Flayers",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Whirling Blades",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "doomwheel",
+      "name": "Doomwheel",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warp Bolts",
+          "range": "13\"",
+          "attack": "D6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Grinding Wheels",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "plagueclaw",
+      "name": "Plagueclaw",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Plagueclaw Catapult",
+          "range": "24\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": null
+        },
+        {
+          "name": "Crew's Teeth and Knives",
+          "range": null,
+          "attack": "D6",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "ratling_warpblaster",
+      "name": "Ratling Warpblaster",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hail of Warpstone Bullets",
+          "range": "20\"",
+          "attack": "3D6+3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Thrall-rats' Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warp_lightning_cannon",
+      "name": "Warp Lightning Cannon",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warp Lightning Blast",
+          "range": "20\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Crew's Teeth and Knives",
+          "range": null,
+          "attack": "D6",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "warp_grinder",
+      "name": "Warp-Grinder",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Warpstone Drill-fang",
+          "range": null,
+          "attack": "D3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "5",
+          "crit_hit": null
+        },
+        {
+          "name": "Crew's Teeth and Knives",
+          "range": null,
+          "attack": "D6",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gnawhole",
+      "name": "Gnawhole",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bell_of_doom",
+      "name": "Bell of Doom",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Volatile Warp Energy",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "vermintide",
+      "name": "Vermintide",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Chittering Bites",
+          "range": null,
+          "attack": "13",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "warp_lightning_vortex",
+      "name": "Warp Lightning Vortex",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster's Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    }
+  ]
+}

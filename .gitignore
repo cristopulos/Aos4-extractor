@@ -1,0 +1,21 @@
+# Wahapedia HTML sources — download from wahapedia.ru and place in samples/sources/
+*.html
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.Python
+.env
+.venv
+
+# Rust build artifacts
+src/convert/target/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

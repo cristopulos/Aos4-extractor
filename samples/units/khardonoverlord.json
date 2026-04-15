@@ -1,0 +1,842 @@
+{
+  "units": [
+    {
+      "id": "aether_khemist",
+      "name": "Aether-Khemist",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Atmospheric Anatomiser",
+          "range": "8\"",
+          "attack": "3D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Heavy Instruments",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "aetheric_navigator",
+      "name": "Aetheric Navigator",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ranging Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Zephyrscope",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arkanaut_admiral",
+      "name": "Arkanaut Admiral",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Masterwork Volley Pistol",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Skalfhammer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "brokk_grungsson_lord_magnate_of_barak_nar",
+      "name": "Brokk Grungsson Lord-Magnate of Barak-Nar",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "The Magnate's Charter",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Grungsson's Boast",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": null
+        },
+        {
+          "name": "Brokk's Aethermatic Saw",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "codewright",
+      "name": "Codewright",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethershot Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Battletome",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "drekki_flynt",
+      "name": "Drekki Flynt",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "The Aethermatic Equaliser Mk. III",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Grunnsson's Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "endrinmaster_with_dirigible_suit",
+      "name": "Endrinmaster with Dirigible Suit",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethercannon",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Dirigible Suit Weapon Battery",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Upgraded Aethermatic Saw",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "endrinmaster_with_endrinharness",
+      "name": "Endrinmaster with Endrinharness",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethermight Hammer",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "null_khemist",
+      "name": "Null-Khemist",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Null-gas Extinguisher",
+          "range": "8\"",
+          "attack": "3D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Prospecting Clamp",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "grombrindal_the_white_dwarf",
+      "name": "Grombrindal, The White Dwarf",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": 3,
+      "weapons": [
+        {
+          "name": "Rune Axe of Grimnir",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_codewright",
+      "name": "Scourge of Ghyran Codewright",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethershot Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Battletome",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arkanaut_company",
+      "name": "Arkanaut Company",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Privateer Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Privateer Heavy Weapon",
+          "range": "15\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Arkanaut Hand Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Skypike",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "endrinriggers",
+      "name": "Endrinriggers",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Rapid-fire Rivet Gun",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Aethermatic Volley Gun",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Skyrigger Heavy Weapon",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Aethermatic Saw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gun Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "grundstok_thunderers",
+      "name": "Grundstok Thunderers",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethershot Rifle",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Aetheric Fumigator or Decksweeper",
+          "range": "10\"",
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Grundstok Mortar or Aethercannon",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gun Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "skywardens",
+      "name": "Skywardens",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Vulcaniser Pistol",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Aethermatic Volley Gun",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Skyrigger Heavy Weapon",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Skywarden's Skypike",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Gun Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "vongrim_harpoon_crew",
+      "name": "Vongrim Harpoon Crew",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Skydrake Harpoon or Firearm",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Pioneer Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "vongrim_salvagers",
+      "name": "Vongrim Salvagers",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Privateer Pistol",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Vongrim Cutlass",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thundrik_s_profiteers",
+      "name": "Thundrik's Profiteers",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethermatic Anatomiser",
+          "range": "8\"",
+          "attack": "3D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Aethermatic Firearms",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Skypike",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Arkanaut Cutter",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arkanaut_frigate",
+      "name": "Arkanaut Frigate",
+      "faction": "Kharadron Overlords",
+      "save": 2,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Heavy Sky Ordnance",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Boarding Weapons",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "arkanaut_ironclad",
+      "name": "Arkanaut Ironclad",
+      "faction": "Kharadron Overlords",
+      "save": 2,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Aethershock Torpedoes",
+          "range": "18\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Great Sky Ordnance",
+          "range": "24\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Boarding Weapons",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "auto_endrin",
+      "name": "Auto-Endrin",
+      "faction": "Kharadron Overlords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "grundstok_gunhauler",
+      "name": "Grundstok Gunhauler",
+      "faction": "Kharadron Overlords",
+      "save": 2,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sky Ordnance",
+          "range": "15\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Boarding Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_grundstok_gunhauler",
+      "name": "Scourge of Ghyran Grundstok Gunhauler",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sky Ordnance",
+          "range": "15\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Bombs and Boarding Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "zontari_endrin_dock",
+      "name": "Zontari Endrin Dock",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Kharadron Overlords",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster's Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Kharadron Overlords",
+      "save": 5,
+      "ward": 3,
+      "weapons": [
+        {
+          "name": "Zangrom-az",
+          "range": null,
+          "attack": "8",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    }
+  ]
+}

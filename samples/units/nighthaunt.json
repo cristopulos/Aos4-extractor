@@ -1,0 +1,946 @@
+{
+  "units": [
+    {
+      "id": "knight_of_shrouds_on_ethereal_steed",
+      "name": "Knight of Shrouds on Ethereal Steed",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Sword of Stolen Hours",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "range": null,
+          "attack": "3",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reikenor_the_grimhailer",
+      "name": "Reikenor the Grimhailer",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Fellreaper",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Kyllaron's Ghostly Hooves and Teeth",
+          "range": null,
+          "attack": "3",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guardian_of_souls",
+      "name": "Guardian of Souls",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Chill Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "knight_of_shrouds",
+      "name": "Knight of Shrouds",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Sword of Stolen Hours",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "krulghast_cruciator",
+      "name": "Krulghast Cruciator",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Phantasmal Torture",
+          "range": "12\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Talons and Flensing Knives",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kurdoss_valentian_the_craven_king",
+      "name": "Kurdoss Valentian The Craven King",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Sepulchral Sceptre",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lady_olynder_mortarch_of_grief",
+      "name": "Lady Olynder Mortarch of Grief",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Horrifying Visage",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Staff of Midnight",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lord_executioner",
+      "name": "Lord Executioner",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Decapitating Greataxe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lord_vitriolic",
+      "name": "Lord Vitriolic",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Hurled Vial",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Culler's Sickle",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scriptor_mortis",
+      "name": "Scriptor Mortis",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Malicious Quill",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spirit_torment",
+      "name": "Spirit Torment",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Shacklegheist Chains",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cairn_wraith",
+      "name": "Cairn Wraith",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Cairnoch Scythe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomb_banshee",
+      "name": "Tomb Banshee",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Piercing Scream",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Ancient Chill Dagger",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_kurdoss_valentian_the_craven_king",
+      "name": "Scourge of Ghyran Kurdoss Valentian the Craven King",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Sepulchral Sceptre",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagash_supreme_lord_of_the_undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "faction": "Nighthaunt",
+      "save": 3,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Zefet-nebtar, the Mortis Blade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        },
+        {
+          "name": "Alakanash, the Staff of Power",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "awlrach_the_drowner",
+      "name": "Awlrach the Drowner",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Deathwood Oar",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dreadblade_harrows",
+      "name": "Dreadblade Harrows",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Dreadblade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "range": null,
+          "attack": "3",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hexwraiths",
+      "name": "Hexwraiths",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Spectral Scythe",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bladegheist_revenants",
+      "name": "Bladegheist Revenants",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Tomb Greatblade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chainghasts",
+      "name": "Chainghasts",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Ghastflails",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Ghastflails",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chainrasps",
+      "name": "Chainrasps",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Malignant Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "craventhrone_guard",
+      "name": "Craventhrone Guard",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Soulhunter's Crossbow",
+          "range": "16\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Wicked Sidearm",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dreadscythe_harridans",
+      "name": "Dreadscythe Harridans",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Scythed Limbs",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grimghast_reapers",
+      "name": "Grimghast Reapers",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Slasher Scythe",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "myrmourn_banshees",
+      "name": "Myrmourn Banshees",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Chill Dagger",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pyregheists",
+      "name": "Pyregheists",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Gout of Balefire",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Flaming Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spirit_hosts",
+      "name": "Spirit Hosts",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Spectral Claws and Daggers",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "glaivewraith_stalkers",
+      "name": "Glaivewraith Stalkers",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Hunter's Glaive",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_headsmen_s_curse",
+      "name": "The Headsmen's Curse",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Terminus",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Tool of Judgement",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "thorns_of_the_briar_queen",
+      "name": "Thorns of the Briar Queen",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Piercing Scream",
+          "range": "12\"",
+          "attack": "D3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null
+        },
+        {
+          "name": "Ancient Chill Dagger",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Malignant Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "black_coach",
+      "name": "Black Coach",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Soulreach Grasp",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Relic Bearers' Claws and Ethereal Steeds' Hooves",
+          "range": null,
+          "attack": "14",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Wraith's Spectral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_black_coach",
+      "name": "Scourge of Ghyran Black Coach",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Wraith's Spectral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Black Coach's Iron-shod Wheels",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nexus_of_grief",
+      "name": "Nexus of Grief",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "mortalis_terminexus",
+      "name": "Mortalis Terminexus",
+      "faction": "Nighthaunt",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "shyish_reaper",
+      "name": "Shyish Reaper",
+      "faction": "Nighthaunt",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Almighty Reap",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vault_of_souls",
+      "name": "Vault of Souls",
+      "faction": "Nighthaunt",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster's Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    }
+  ]
+}

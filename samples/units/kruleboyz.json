@@ -1,0 +1,739 @@
+{
+  "units": [
+    {
+      "id": "killaboss_on_great_gnashtoof",
+      "name": "Killaboss on Great Gnashtoof",
+      "faction": "Kruleboyz",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Great Gnashtoof's Jaws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Boss-stikka",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_killaboss_on_great_gnashtoof",
+      "name": "Scourge of Ghyran Killaboss on Great Gnashtoof",
+      "faction": "Kruleboyz",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Boss-skewa",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Great Gnashtoof's Jaws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "hobgrot_slittaboss",
+      "name": "Hobgrot Slittaboss",
+      "faction": "Kruleboyz",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Toxin-smeared Slitta-sword",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "killaboss_with_stab_grot",
+      "name": "Killaboss with Stab-grot",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Stab-grot's Shiv",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Boss-hacka",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murknob_with_belcha_banna",
+      "name": "Murknob with Belcha-banna",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Murknob Cleaver",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "swampcalla_shaman_with_pot_grot",
+      "name": "Swampcalla Shaman with Pot-grot",
+      "faction": "Kruleboyz",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Bogbark Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "breaka_boss_on_mirebrute_troggoth",
+      "name": "Breaka-boss on Mirebrute Troggoth",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Bident-goad",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Mirebrute's Clubs",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "gobsprakk_the_mouth_of_mork",
+      "name": "Gobsprakk the Mouth of Mork",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Killabeak's Stinger",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Bogbark Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Killabeak's Talons and Beak",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "killaboss_on_corpse_rippa_vulcha",
+      "name": "Killaboss on Corpse-rippa Vulcha",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Boss-stikka or Boss-hacka",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Vulcha's Stinger",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Vulcha's Talons and Beak",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "kragnos_the_end_of_empires",
+      "name": "Kragnos, the End of Empires",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Tuskbreaker",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          }
+        },
+        {
+          "name": "Hooves of Wrack and Ruin",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "The Dread Mace",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "4",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "snatchaboss_on_sludgeraker_beast",
+      "name": "Snatchaboss on Sludgeraker Beast",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sludgeraker's Bite",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+3",
+          "crit_hit": null
+        },
+        {
+          "name": "Grappling Hook",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Sludgeraker's Talons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "swampboss_skumdrekk",
+      "name": "Swampboss Skumdrekk",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sloppklaw's Talons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Snatcha-stikk",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Sloppklaw's Bite",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_swampboss_skumdrekk",
+      "name": "Scourge of Ghyran Swampboss Skumdrekk",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Snatcha-stikk",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        },
+        {
+          "name": "Sloppklaw's Bite and Talons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "gutrippaz",
+      "name": "Gutrippaz",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Stikka or Hacka",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hobgrot_slittaz",
+      "name": "Hobgrot Slittaz",
+      "faction": "Kruleboyz",
+      "save": 6,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Scrap-grenades",
+          "range": "8\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null
+        },
+        {
+          "name": "Slitta-knives",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "man_skewer_boltboyz",
+      "name": "Man-skewer Boltboyz",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Man-skewer Crossbow: Aimed Shot",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Man-skewer Crossbow: Hasty Shot",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Jaggedy Blades",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "monsta_killaz",
+      "name": "Monsta-killaz",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Monsta-killa Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "da_kunnin_krew",
+      "name": "Da Kunnin' Krew",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Krew Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "daggok_s_stab_ladz",
+      "name": "Daggok's Stab-ladz",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Wicked Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "beast_skewer_killbow",
+      "name": "Beast-skewer Killbow",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Beast-skewer Bolts",
+          "range": "24\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": {
+            "type": "auto_wound"
+          }
+        },
+        {
+          "name": "Jaggedy Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "marshcrawla_sloggoth",
+      "name": "Marshcrawla Sloggoth",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Sloggoth's Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null
+        },
+        {
+          "name": "Nets and Snatcha-stikks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "skaregob_totem",
+      "name": "Skaregob Totem",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "foot_of_gork",
+      "name": "Foot of Gork",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gork_roara",
+      "name": "Gork-Roara",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Toxic Gas",
+          "range": null,
+          "attack": "5",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    },
+    {
+      "id": "morkspit_marsh",
+      "name": "Morkspit Marsh",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Kruleboyz",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster's Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "units": [
+    {
+      "id": "beast_smasher_mega_gargant",
+      "name": "Beast-smasher Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gatebreaker_mega_gargant",
+      "name": "Gatebreaker Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "king_brodd",
+      "name": "King Brodd",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kragnos_the_end_of_empires",
+      "name": "Kragnos the End of Empires",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "kraken_eater_mega_gargant",
+      "name": "Kraken-eater Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "warstomper_mega_gargant",
+      "name": "Warstomper Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_kraken_eater_mega_gargant",
+      "name": "Scourge of Ghyran Kraken-eater Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mancrusher_gargant",
+      "name": "Mancrusher Gargant",
+      "faction": "Sons of Behemat",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mancrusher_mob",
+      "name": "Mancrusher Mob",
+      "faction": "Sons of Behemat",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Sons of Behemat",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Sons of Behemat",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

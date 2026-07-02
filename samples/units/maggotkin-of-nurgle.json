@@ -1,0 +1,356 @@
+{
+  "units": [
+    {
+      "id": "harbinger_of_decay",
+      "name": "Harbinger of Decay",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "horticulous_slimux",
+      "name": "Horticulous Slimux",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_afflictions",
+      "name": "Lord of Afflictions",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "belga_the_cystwitch",
+      "name": "Belga the Cystwitch",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "cankerborn",
+      "name": "Cankerborn",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gelgus_pust_the_prince_of_sores",
+      "name": "Gelgus Pust the Prince of Sores",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gutrot_spume",
+      "name": "Gutrot Spume",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_blights",
+      "name": "Lord of Blights",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_plagues",
+      "name": "Lord of Plagues",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "poxbringer_herald_of_nurgle",
+      "name": "Poxbringer Herald of Nurgle",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "rotbringer_sorcerer",
+      "name": "Rotbringer Sorcerer",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "shaman_foulhoof",
+      "name": "Shaman Foulhoof",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sloppity_bilepiper_herald_of_nurgle",
+      "name": "Sloppity Bilepiper Herald of Nurgle",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "spoilpox_scrivener_herald_of_nurgle",
+      "name": "Spoilpox Scrivener Herald of Nurgle",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "doktor_festus",
+      "name": "Doktor Festus",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "epidemius_tallyman_of_nurgle",
+      "name": "Epidemius Tallyman of Nurgle",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "bloab_rotspawned",
+      "name": "Bloab Rotspawned",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "festus_the_leechlord",
+      "name": "Festus the Leechlord",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "great_unclean_one",
+      "name": "Great Unclean One",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "morbidex_twiceborn",
+      "name": "Morbidex Twiceborn",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "orghotts_daemonspew",
+      "name": "Orghotts Daemonspew",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "rotigus",
+      "name": "Rotigus",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "the_glottkin",
+      "name": "The Glottkin",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_rotigus",
+      "name": "Scourge of Ghyran Rotigus",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "beast_of_nurgle",
+      "name": "Beast of Nurgle",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "nurglings",
+      "name": "Nurglings",
+      "faction": "Maggotkin of Nurgle",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "plague_drones",
+      "name": "Plague Drones",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "pusgoyle_blightlords",
+      "name": "Pusgoyle Blightlords",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "pusgoyle_blightlords_1_model",
+      "name": "Pusgoyle Blightlords (1 model)",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sloven_knights",
+      "name": "Sloven Knights",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_sloven_knights",
+      "name": "Scourge of Aqshy Sloven Knights",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "pestigors",
+      "name": "Pestigors",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "plaguebearers",
+      "name": "Plaguebearers",
+      "faction": "Maggotkin of Nurgle",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "pox_wretches",
+      "name": "Pox-Wretches",
+      "faction": "Maggotkin of Nurgle",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "putrid_blightkings",
+      "name": "Putrid Blightkings",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "rotmire_creed",
+      "name": "Rotmire Creed",
+      "faction": "Maggotkin of Nurgle",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "rotswords",
+      "name": "Rotswords",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_putrid_blightkings",
+      "name": "Scourge of Aqshy Putrid Blightkings",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "grandfather_s_gardeners",
+      "name": "Grandfather\u2019s Gardeners",
+      "faction": "Maggotkin of Nurgle",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "the_wurmspat",
+      "name": "The Wurmspat",
+      "faction": "Maggotkin of Nurgle",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "feculent_gnarlmaw",
+      "name": "Feculent Gnarlmaw",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Maggotkin of Nurgle",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Maggotkin of Nurgle",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

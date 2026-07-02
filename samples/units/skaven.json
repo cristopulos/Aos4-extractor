@@ -30,7 +30,7 @@
           "crit_hit": null
         },
         {
-          "name": "Gnaw-beast's Chisel Fangs",
+          "name": "Gnaw-beast\u2019s Chisel Fangs",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -532,7 +532,7 @@
           "crit_hit": null
         },
         {
-          "name": "Rat Ogor's Tearing Claws",
+          "name": "Rat Ogor\u2019s Tearing Claws",
           "range": null,
           "attack": "5",
           "to_hit": 4,
@@ -626,7 +626,7 @@
           "crit_hit": null
         },
         {
-          "name": "Rat Ogor's Tearing Claws",
+          "name": "Rat Ogor\u2019s Tearing Claws",
           "range": null,
           "attack": "5",
           "to_hit": 4,
@@ -1089,7 +1089,7 @@
     },
     {
       "id": "skabbik_s_plaguepack",
-      "name": "Skabbik's Plaguepack",
+      "name": "Skabbik\u2019s Plaguepack",
       "faction": "Skaven",
       "save": 6,
       "ward": null,
@@ -1122,7 +1122,7 @@
     },
     {
       "id": "skittershank_s_clawpack",
-      "name": "Skittershank's Clawpack",
+      "name": "Skittershank\u2019s Clawpack",
       "faction": "Skaven",
       "save": 6,
       "ward": null,
@@ -1165,7 +1165,7 @@
     },
     {
       "id": "spiteclaw_s_swarm",
-      "name": "Spiteclaw's Swarm",
+      "name": "Spiteclaw\u2019s Swarm",
       "faction": "Skaven",
       "save": 5,
       "ward": null,
@@ -1196,7 +1196,7 @@
     },
     {
       "id": "zikkit_s_tunnelpack",
-      "name": "Zikkit's Tunnelpack",
+      "name": "Zikkit\u2019s Tunnelpack",
       "faction": "Skaven",
       "save": 6,
       "ward": null,
@@ -1414,7 +1414,7 @@
           "crit_hit": null
         },
         {
-          "name": "Crew's Teeth and Knives",
+          "name": "Crew\u2019s Teeth and Knives",
           "range": null,
           "attack": "D6",
           "to_hit": 4,
@@ -1445,7 +1445,7 @@
           }
         },
         {
-          "name": "Thrall-rats' Claws",
+          "name": "Thrall-rats\u2019 Claws",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -1474,7 +1474,7 @@
           "crit_hit": null
         },
         {
-          "name": "Crew's Teeth and Knives",
+          "name": "Crew\u2019s Teeth and Knives",
           "range": null,
           "attack": "D6",
           "to_hit": 4,
@@ -1503,7 +1503,7 @@
           "crit_hit": null
         },
         {
-          "name": "Crew's Teeth and Knives",
+          "name": "Crew\u2019s Teeth and Knives",
           "range": null,
           "attack": "D6",
           "to_hit": 4,
@@ -1578,7 +1578,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Trickster's Staff",
+          "name": "The Trickster\u2019s Staff",
           "range": null,
           "attack": "3",
           "to_hit": 3,

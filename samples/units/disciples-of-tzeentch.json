@@ -1,0 +1,364 @@
+{
+  "units": [
+    {
+      "id": "gaunt_summoner_on_disc_of_tzeentch",
+      "name": "Gaunt Summoner on Disc of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "magister_on_disc_of_tzeentch",
+      "name": "Magister on Disc of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tzaangor_shaman",
+      "name": "Tzaangor Shaman",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fatemaster_on_disc_of_tzeentch",
+      "name": "Fatemaster on Disc of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fluxmaster_herald_of_tzeentch_on_disc",
+      "name": "Fluxmaster Herald of Tzeentch on Disc",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_blue_scribes",
+      "name": "The Blue Scribes",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "changecaster_herald_of_tzeentch",
+      "name": "Changecaster Herald of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "curseling_eye_of_tzeentch",
+      "name": "Curseling Eye of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fatemaster",
+      "name": "Fatemaster",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gaunt_summoner",
+      "name": "Gaunt Summoner",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "magister",
+      "name": "Magister",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ogroid_thaumaturge",
+      "name": "Ogroid Thaumaturge",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_changeling",
+      "name": "The Changeling",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "pyrofane_fusil_major_on_ogor_warhulk",
+      "name": "Pyrofane Fusil-Major on Ogor Warhulk",
+      "faction": "Disciples of Tzeentch",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_ogroid_thaumaturge",
+      "name": "Scourge of Aqshy Ogroid Thaumaturge",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_ogroid_thaumaturge",
+      "name": "Scourge of Ghyran Ogroid Thaumaturge",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kairos_fateweaver",
+      "name": "Kairos Fateweaver",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_change",
+      "name": "Lord of Change",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "fateskimmer_herald_of_tzeentch_on_burning_chariot",
+      "name": "Fateskimmer Herald of Tzeentch on Burning Chariot",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "chaos_spawn_of_tzeentch",
+      "name": "Chaos Spawn of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "screamers_of_tzeentch",
+      "name": "Screamers of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_screamers_of_tzeentch",
+      "name": "Scourge of Aqshy Screamers of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "tzaangor_enlightened",
+      "name": "Tzaangor Enlightened",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tzaangor_skyfires",
+      "name": "Tzaangor Skyfires",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "blue_horrors_and_brimstone_horrors",
+      "name": "Blue Horrors and Brimstone Horrors",
+      "faction": "Disciples of Tzeentch",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "exalted_flamer_of_tzeentch",
+      "name": "Exalted Flamer of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "flamers_of_tzeentch",
+      "name": "Flamers of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "jade_obelisk",
+      "name": "Jade Obelisk",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kairic_acolytes",
+      "name": "Kairic Acolytes",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "pink_horrors",
+      "name": "Pink Horrors",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "tzaangor_enlightened_on_foot",
+      "name": "Tzaangor Enlightened on Foot",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tzaangors",
+      "name": "Tzaangors",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "pyrofane_fusiliers",
+      "name": "Pyrofane Fusiliers",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "pyrofane_steelhelms",
+      "name": "Pyrofane Steelhelms",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_kairic_acolytes",
+      "name": "Scourge of Ghyran Kairic Acolytes",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ephilim_s_pandaemonium",
+      "name": "Ephilim\u2019s Pandaemonium",
+      "faction": "Disciples of Tzeentch",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "eyes_of_the_nine",
+      "name": "Eyes of the Nine",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "burning_chariot_of_tzeentch",
+      "name": "Burning Chariot of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "pyrofane_great_cannon",
+      "name": "Pyrofane Great Cannon",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "argent_shard",
+      "name": "Argent Shard",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "burning_sigil_of_tzeentch",
+      "name": "Burning Sigil of Tzeentch",
+      "faction": "Disciples of Tzeentch",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "daemonic_simulacrum",
+      "name": "Daemonic Simulacrum",
+      "faction": "Disciples of Tzeentch",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "tome_of_eyes",
+      "name": "Tome of Eyes",
+      "faction": "Disciples of Tzeentch",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Disciples of Tzeentch",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Disciples of Tzeentch",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

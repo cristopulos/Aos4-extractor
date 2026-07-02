@@ -1,0 +1,292 @@
+{
+  "units": [
+    {
+      "id": "bloodwrack_medusa",
+      "name": "Bloodwrack Medusa",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hag_queen",
+      "name": "Hag Queen",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "high_gladiatrix",
+      "name": "High Gladiatrix",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "krethusa_the_croneseer",
+      "name": "Krethusa the Croneseer",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "melusai_ironscale",
+      "name": "Melusai Ironscale",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "morathi_khaine",
+      "name": "Morathi-Khaine",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "slaughter_queen",
+      "name": "Slaughter Queen",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_melusai_ironscale",
+      "name": "Scourge of Aqshy Melusai Ironscale",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "maleneth_witchblade",
+      "name": "Maleneth Witchblade",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_shadow_queen",
+      "name": "The Shadow Queen",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodwrack_shrine",
+      "name": "Bloodwrack Shrine",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hag_queen_on_cauldron_of_blood",
+      "name": "Hag Queen on Cauldron of Blood",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "slaughter_queen_on_cauldron_of_blood",
+      "name": "Slaughter Queen on Cauldron of Blood",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "doomfire_warlocks",
+      "name": "Doomfire Warlocks",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blood_hags",
+      "name": "Blood Hags",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blood_sisters",
+      "name": "Blood Sisters",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blood_stalkers",
+      "name": "Blood Stalkers",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "khainite_shadowstalkers",
+      "name": "Khainite Shadowstalkers",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "khinerai_heartrenders",
+      "name": "Khinerai Heartrenders",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "khinerai_lifetakers",
+      "name": "Khinerai Lifetakers",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sisters_of_slaughter",
+      "name": "Sisters of Slaughter",
+      "faction": "Daughters of Khaine",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "witch_aelves",
+      "name": "Witch Aelves",
+      "faction": "Daughters of Khaine",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_khainite_shadowstalkers",
+      "name": "Scourge of Aqshy Khainite Shadowstalkers",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "gryselle_s_arenai",
+      "name": "Gryselle\u2019s Arenai",
+      "faction": "Daughters of Khaine",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "knives_of_the_crone",
+      "name": "Knives of the Crone",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "morgwaeth_s_blade_coven",
+      "name": "Morgwaeth\u2019s Blade-coven",
+      "faction": "Daughters of Khaine",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_shadeborn",
+      "name": "The Shadeborn",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "shrine_of_dark_tribute",
+      "name": "Shrine of Dark Tribute",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "avatar_of_khaine",
+      "name": "Avatar of Khaine",
+      "faction": "Daughters of Khaine",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bladewind",
+      "name": "Bladewind",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodwrack_viper",
+      "name": "Bloodwrack Viper",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "heart_of_fury",
+      "name": "Heart of Fury",
+      "faction": "Daughters of Khaine",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Daughters of Khaine",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Daughters of Khaine",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Daughters of Khaine",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

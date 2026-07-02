@@ -32,7 +32,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -159,7 +160,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -241,7 +243,7 @@
     },
     {
       "id": "ravenak_s_gnashing_jaws",
-      "name": "Ravenak's Gnashing Jaws",
+      "name": "Ravenak\u2019s Gnashing Jaws",
       "faction": "Endless Spells",
       "save": 6,
       "ward": 6,

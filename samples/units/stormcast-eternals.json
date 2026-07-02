@@ -1,0 +1,812 @@
+{
+  "units": [
+    {
+      "id": "lord_aquilor",
+      "name": "Lord-Aquilor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_celestant_on_dracoth",
+      "name": "Lord-Celestant on Dracoth",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_vigilant_on_gryph_stalker",
+      "name": "Lord-Vigilant on Gryph-Stalker",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vandus_hammerhand",
+      "name": "Vandus Hammerhand",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "astreia_solbright",
+      "name": "Astreia Solbright",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_arcanum_on_celestial_dracoline",
+      "name": "Lord-Arcanum on Celestial Dracoline",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_arcanum_on_gryph_charger",
+      "name": "Lord-Arcanum on Gryph-charger",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "celestant_prime_hammer_of_sigmar",
+      "name": "Celestant-Prime Hammer of Sigmar",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gardus_steel_soul",
+      "name": "Gardus Steel Soul",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "knight_arcanum",
+      "name": "Knight-Arcanum",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_azyros",
+      "name": "Knight-Azyros",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_judicator_with_gryph_hounds",
+      "name": "Knight-Judicator with Gryph Hounds",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_questor",
+      "name": "Knight-Questor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_relictor",
+      "name": "Knight-Relictor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_vexillor",
+      "name": "Knight-Vexillor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lorai_child_of_the_abyss",
+      "name": "Lorai Child of the Abyss",
+      "faction": "Stormcast Eternals",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "lord_celestant",
+      "name": "Lord-Celestant",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_commander_bastian_carthalos",
+      "name": "Lord-Commander Bastian Carthalos",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "lord_imperatant",
+      "name": "Lord-Imperatant",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_relictor",
+      "name": "Lord-Relictor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_terminos",
+      "name": "Lord-Terminos",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_veritant",
+      "name": "Lord-Veritant",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "neave_blacktalon",
+      "name": "Neave Blacktalon",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tornus_the_redeemed",
+      "name": "Tornus the Redeemed",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "yndrasta_the_celestial_spear",
+      "name": "Yndrasta the Celestial Spear",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "hamilcar_bear_eater",
+      "name": "Hamilcar Bear-Eater",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gavriel_sureheart",
+      "name": "Gavriel Sureheart",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_heraldor",
+      "name": "Knight-Heraldor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_incantor",
+      "name": "Knight-Incantor",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_venator",
+      "name": "Knight-Venator",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_zephyros",
+      "name": "Knight-Zephyros",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_arcanum",
+      "name": "Lord-Arcanum",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_castellant",
+      "name": "Lord-Castellant",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_exorcist",
+      "name": "Lord-Exorcist",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_ordinator",
+      "name": "Lord-Ordinator",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "drakesworn_templar",
+      "name": "Drakesworn Templar",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ionus_cryptborn_warden_of_lost_souls",
+      "name": "Ionus Cryptborn Warden of Lost Souls",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "iridan_the_witness",
+      "name": "Iridan the Witness",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "karazai_the_scarred",
+      "name": "Karazai the Scarred",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "knight_draconis",
+      "name": "Knight-Draconis",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "krondys_son_of_dracothion",
+      "name": "Krondys Son of Dracothion",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_celestant_on_stardrake",
+      "name": "Lord-Celestant on Stardrake",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_vigilant_on_morrgryph",
+      "name": "Lord-Vigilant on Morrgryph",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_iridan_the_witness",
+      "name": "Scourge of Aqshy Iridan the Witness",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_iridan_the_witness",
+      "name": "Scourge of Ghyran Iridan the Witness",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "aventis_firestrike_magister_of_hammerhal",
+      "name": "Aventis Firestrike Magister of Hammerhal",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_arcanum_on_tauralon",
+      "name": "Lord-Arcanum on Tauralon",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "aetherwings",
+      "name": "Aetherwings",
+      "faction": "Stormcast Eternals",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gryph_hounds",
+      "name": "Gryph-hounds",
+      "faction": "Stormcast Eternals",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_concussors",
+      "name": "Dracothian Guard Concussors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_concussors_1_model",
+      "name": "Dracothian Guard Concussors (1 model)",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_desolators",
+      "name": "Dracothian Guard Desolators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_desolators_1_model",
+      "name": "Dracothian Guard Desolators (1 model)",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_fulminators",
+      "name": "Dracothian Guard Fulminators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_fulminators_1_model",
+      "name": "Dracothian Guard Fulminators (1 model)",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_tempestors",
+      "name": "Dracothian Guard Tempestors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dracothian_guard_tempestors_1_model",
+      "name": "Dracothian Guard Tempestors (1 model)",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormstrike_palladors",
+      "name": "Stormstrike Palladors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanguard_palladors_with_shock_handaxes",
+      "name": "Vanguard-Palladors with Shock Handaxes",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanguard_palladors_with_starstrike_javelins",
+      "name": "Vanguard-Palladors with Starstrike Javelins",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_stormstrike_palladors",
+      "name": "Scourge of Aqshy Stormstrike Palladors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "evocators_on_celestial_dracolines",
+      "name": "Evocators on Celestial Dracolines",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "annihilators",
+      "name": "Annihilators",
+      "faction": "Stormcast Eternals",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "annihilators_with_meteoric_grandhammers",
+      "name": "Annihilators with Meteoric Grandhammers",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "liberators",
+      "name": "Liberators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "neave_s_companions",
+      "name": "Neave\u2019s Companions",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "praetors",
+      "name": "Praetors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "prosecutors",
+      "name": "Prosecutors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "questor_soulsworn",
+      "name": "Questor Soulsworn",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "reclusians",
+      "name": "Reclusians",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormcoven",
+      "name": "Stormcoven",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanguard_hunters",
+      "name": "Vanguard-Hunters",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanguard_raptors_with_hurricane_crossbows",
+      "name": "Vanguard-Raptors with Hurricane Crossbows",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanguard_raptors_with_longstrike_crossbows",
+      "name": "Vanguard-Raptors with Longstrike Crossbows",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanquishers",
+      "name": "Vanquishers",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vigilors",
+      "name": "Vigilors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vindictors",
+      "name": "Vindictors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "castigators",
+      "name": "Castigators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "decimators",
+      "name": "Decimators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "domitan_s_stormcoven",
+      "name": "Domitan\u2019s Stormcoven",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "evocators",
+      "name": "Evocators",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "judicators_with_boltstorm_crossbows",
+      "name": "Judicators with Boltstorm Crossbows",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "judicators_with_skybolt_bows",
+      "name": "Judicators with Skybolt Bows",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "protectors",
+      "name": "Protectors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "retributors",
+      "name": "Retributors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "sequitors",
+      "name": "Sequitors",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "steelheart_s_champions",
+      "name": "Steelheart\u2019s Champions",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormsire_s_cursebreakers",
+      "name": "Stormsire\u2019s Cursebreakers",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_farstriders",
+      "name": "The Farstriders",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "xandire_s_truthseekers",
+      "name": "Xandire\u2019s Truthseekers",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormdrake_guard",
+      "name": "Stormdrake Guard",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormdrake_guard_1_model",
+      "name": "Stormdrake Guard (1 model)",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormstrike_chariot",
+      "name": "Stormstrike Chariot",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "celestar_ballista",
+      "name": "Celestar Ballista",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stormreach_portal",
+      "name": "Stormreach Portal",
+      "faction": "Stormcast Eternals",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "celestian_vortex",
+      "name": "Celestian Vortex",
+      "faction": "Stormcast Eternals",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "everblaze_comet",
+      "name": "Everblaze Comet",
+      "faction": "Stormcast Eternals",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Stormcast Eternals",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Stormcast Eternals",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Stormcast Eternals",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

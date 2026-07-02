@@ -1,0 +1,100 @@
+{
+  "units": [
+    {
+      "id": "maniak_weirdnob",
+      "name": "Maniak Weirdnob",
+      "faction": "Bonesplitterz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_big_boss",
+      "name": "Savage Big Boss",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wardokk",
+      "name": "Wardokk",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wurrgog_prophet",
+      "name": "Wurrgog Prophet",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kragnos_the_end_of_empires",
+      "name": "Kragnos the End of Empires",
+      "faction": "Bonesplitterz",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "savage_boarboy_maniaks",
+      "name": "Savage Boarboy Maniaks",
+      "faction": "Bonesplitterz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_boarboys",
+      "name": "Savage Boarboys",
+      "faction": "Bonesplitterz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_big_stabbas",
+      "name": "Savage Big Stabbas",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_orruk_arrowboys",
+      "name": "Savage Orruk Arrowboys",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_orruk_morboys",
+      "name": "Savage Orruk Morboys",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "savage_orruks",
+      "name": "Savage Orruks",
+      "faction": "Bonesplitterz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hedkrakka_s_madmob",
+      "name": "Hedkrakka\u2019s Madmob",
+      "faction": "Bonesplitterz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    }
+  ]
+}

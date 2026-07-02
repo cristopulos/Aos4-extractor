@@ -8,7 +8,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Kurnothi Princeling's Bow",
+          "name": "Kurnothi Princeling\u2019s Bow",
           "range": "18\"",
           "attack": "3",
           "to_hit": 3,
@@ -39,7 +39,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Arch-Revenant's Glaive",
+          "name": "Arch-Revenant\u2019s Glaive",
           "range": null,
           "attack": "5",
           "to_hit": 3,
@@ -147,7 +147,7 @@
           "crit_hit": null
         },
         {
-          "name": "Wardroth Beetle's Antlers",
+          "name": "Wardroth Beetle\u2019s Antlers",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -176,7 +176,7 @@
           "crit_hit": null
         },
         {
-          "name": "Carnelian Greatspite's Mandibles",
+          "name": "Carnelian Greatspite\u2019s Mandibles",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -269,7 +269,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Kurnotheal's Wrath",
+          "name": "Kurnotheal\u2019s Wrath",
           "range": "12\"",
           "attack": "1",
           "to_hit": 2,
@@ -279,7 +279,7 @@
           "crit_hit": null
         },
         {
-          "name": "Kurnotheal's Wrath and Lashing Vines",
+          "name": "Kurnotheal\u2019s Wrath and Lashing Vines",
           "range": null,
           "attack": "6",
           "to_hit": 3,
@@ -362,7 +362,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Seeker's Sickle",
+          "name": "Seeker\u2019s Sickle",
           "range": null,
           "attack": "3",
           "to_hit": 3,
@@ -374,7 +374,7 @@
           }
         },
         {
-          "name": "Dragonspite's Mandibles",
+          "name": "Dragonspite\u2019s Mandibles",
           "range": null,
           "attack": "3",
           "to_hit": 4,
@@ -405,7 +405,7 @@
           }
         },
         {
-          "name": "Dragonspite's Mandibles",
+          "name": "Dragonspite\u2019s Mandibles",
           "range": null,
           "attack": "3",
           "to_hit": 4,
@@ -449,7 +449,7 @@
     },
     {
       "id": "kurnoth_s_heralds",
-      "name": "Kurnoth's Heralds",
+      "name": "Kurnoth\u2019s Heralds",
       "faction": "Sylvaneth",
       "save": 5,
       "ward": null,
@@ -634,7 +634,7 @@
           "crit_hit": null
         },
         {
-          "name": "Warden's Bow",
+          "name": "Warden\u2019s Bow",
           "range": "18\"",
           "attack": "2",
           "to_hit": 3,
@@ -676,7 +676,7 @@
     },
     {
       "id": "skaeth_s_wild_hunt",
-      "name": "Skaeth's Wild Hunt",
+      "name": "Skaeth\u2019s Wild Hunt",
       "faction": "Sylvaneth",
       "save": 6,
       "ward": null,
@@ -705,7 +705,7 @@
     },
     {
       "id": "ylthari_s_guardians",
-      "name": "Ylthari's Guardians",
+      "name": "Ylthari\u2019s Guardians",
       "faction": "Sylvaneth",
       "save": 5,
       "ward": null,

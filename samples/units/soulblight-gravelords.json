@@ -1,0 +1,460 @@
+{
+  "units": [
+    {
+      "id": "belladamma_volga_first_of_the_vyrkos",
+      "name": "Belladamma Volga First of the Vyrkos",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vampire_lord_on_nightmare_steed",
+      "name": "Vampire Lord on Nightmare Steed",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wight_king_on_skeleton_steed",
+      "name": "Wight King on Skeleton Steed",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wight_lord_on_skeletal_steed",
+      "name": "Wight Lord on Skeletal Steed",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blades_of_the_hollow_king",
+      "name": "Blades of the Hollow King",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "ivya_volga_the_outcast",
+      "name": "Ivya Volga The Outcast",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kritza_the_rat_prince",
+      "name": "Kritza the Rat Prince",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "lady_annika_the_thirsting_blade",
+      "name": "Lady Annika the Thirsting Blade",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "radukar_the_wolf",
+      "name": "Radukar the Wolf",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sekhar_fang_of_nulahmia",
+      "name": "Sekhar Fang of Nulahmia",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vampire_lord",
+      "name": "Vampire Lord",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wight_king",
+      "name": "Wight King",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "cado_ezechiar_the_hollow_king",
+      "name": "Cado Ezechiar The Hollow King",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "gorslav_the_gravekeeper",
+      "name": "Gorslav the Gravekeeper",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_sekhar_fang_of_nulahmia",
+      "name": "Scourge of Ghyran Sekhar Fang of Nulahmia",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "torgillius_the_chamberlain",
+      "name": "Torgillius the Chamberlain",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "watch_captain_halgrim",
+      "name": "Watch Captain Halgrim",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "lauka_vai_mother_of_nightmares",
+      "name": "Lauka Vai Mother of Nightmares",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mannfred_von_carstein_mortarch_of_night",
+      "name": "Mannfred von Carstein Mortarch of Night",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "nagash_supreme_lord_of_the_undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "neferata_mortarch_of_blood",
+      "name": "Neferata Mortarch of Blood",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "prince_vhordrai",
+      "name": "Prince Vhordrai",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "radukar_the_beast",
+      "name": "Radukar the Beast",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vengorian_lord",
+      "name": "Vengorian Lord",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vampire_lord_on_zombie_dragon",
+      "name": "Vampire Lord on Zombie Dragon",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "coven_throne",
+      "name": "Coven Throne",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortis_engine",
+      "name": "Mortis Engine",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodseeker_palanquin",
+      "name": "Bloodseeker Palanquin",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "dire_wolves",
+      "name": "Dire Wolves",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "fell_bats",
+      "name": "Fell Bats",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vargskyr",
+      "name": "Vargskyr",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "barrow_knights",
+      "name": "Barrow Knights",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blood_knights",
+      "name": "Blood Knights",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "askurgan_trueblades",
+      "name": "Askurgan Trueblades",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "barrow_guard",
+      "name": "Barrow Guard",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "deadwalker_zombies",
+      "name": "Deadwalker Zombies",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "deathrattle_skeletons",
+      "name": "Deathrattle Skeletons",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vargheists",
+      "name": "Vargheists",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kosargi_nightguard",
+      "name": "Kosargi Nightguard",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vyrkos_blood_born",
+      "name": "Vyrkos Blood-born",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_crimson_court",
+      "name": "The Crimson Court",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_exiled_dead",
+      "name": "The Exiled Dead",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_sepulchral_guard",
+      "name": "The Sepulchral Guard",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_sons_of_velmorn",
+      "name": "The Sons of Velmorn",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "zondara_s_gravebreakers",
+      "name": "Zondara\u2019s Gravebreakers",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "revenant_draconith",
+      "name": "Revenant Draconith",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "terrorgheist",
+      "name": "Terrorgheist",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "corpse_cart",
+      "name": "Corpse Cart",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_corpse_cart",
+      "name": "Scourge of Ghyran Corpse Cart",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "cursed_sepulchre",
+      "name": "Cursed Sepulchre",
+      "faction": "Soulblight Gravelords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hand_of_nagash",
+      "name": "Hand of Nagash",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sanguine_swarm",
+      "name": "Sanguine Swarm",
+      "faction": "Soulblight Gravelords",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "unholy_reliquary",
+      "name": "Unholy Reliquary",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Soulblight Gravelords",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Soulblight Gravelords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

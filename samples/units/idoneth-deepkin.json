@@ -1,0 +1,252 @@
+{
+  "units": [
+    {
+      "id": "akhelian_king",
+      "name": "Akhelian King",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "volturnos_high_king_of_the_deep",
+      "name": "Volturnos High King of the Deep",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "akhelian_thrallmaster",
+      "name": "Akhelian Thrallmaster",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ikon_of_the_sea",
+      "name": "Ikon of the Sea",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ikon_of_the_storm",
+      "name": "Ikon of the Storm",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "isharann_soulrender",
+      "name": "Isharann Soulrender",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "isharann_soulscryer",
+      "name": "Isharann Soulscryer",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "isharann_tidecaster",
+      "name": "Isharann Tidecaster",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lotann_warden_of_the_soul_ledgers",
+      "name": "Lotann Warden of the Soul Ledgers",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mathaela_oracle_of_the_abyss",
+      "name": "Mathaela Oracle of the Abyss",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_isharann_tidecaster",
+      "name": "Scourge of Aqshy Isharann Tidecaster",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_akhelian_thrallmaster",
+      "name": "Scourge of Ghyran Akhelian Thrallmaster",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "eidolon_of_mathlann_aspect_of_the_sea",
+      "name": "Eidolon of Mathlann Aspect of the Sea",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "eidolon_of_mathlann_aspect_of_the_storm",
+      "name": "Eidolon of Mathlann Aspect of the Storm",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "akhelian_allopex",
+      "name": "Akhelian Allopex",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "akhelian_ishlaen_guard",
+      "name": "Akhelian Ishlaen Guard",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "akhelian_morrsarr_guard",
+      "name": "Akhelian Morrsarr Guard",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "namarti_reavers",
+      "name": "Namarti Reavers",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "namarti_thralls",
+      "name": "Namarti Thralls",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_namarti_reavers",
+      "name": "Scourge of Aqshy Namarti Reavers",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_namarti_thralls",
+      "name": "Scourge of Ghyran Namarti Thralls",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cyreni_s_razors",
+      "name": "Cyreni\u2019s Razors",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "elathain_s_soulraid",
+      "name": "Elathain\u2019s Soulraid",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "akhelian_leviadon",
+      "name": "Akhelian Leviadon",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "abyssal_tendril",
+      "name": "Abyssal Tendril",
+      "faction": "Idoneth Deepkin",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "incarnate_of_the_deep",
+      "name": "Incarnate of the Deep",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "gloomtide_shipwreck",
+      "name": "Gloomtide Shipwreck",
+      "faction": "Idoneth Deepkin",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Idoneth Deepkin",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Idoneth Deepkin",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

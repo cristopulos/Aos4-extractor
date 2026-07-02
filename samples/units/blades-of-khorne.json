@@ -1,0 +1,380 @@
+{
+  "units": [
+    {
+      "id": "karanak",
+      "name": "Karanak",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scyla_anfingrimm",
+      "name": "Scyla Anfingrimm",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_khorne_on_juggernaut",
+      "name": "Lord of Khorne on Juggernaut",
+      "faction": "Blades of Khorne",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skullmaster_herald_of_khorne",
+      "name": "Skullmaster Herald of Khorne",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodmaster_herald_of_khorne",
+      "name": "Bloodmaster Herald of Khorne",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodsecrator",
+      "name": "Bloodsecrator",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bloodstoker",
+      "name": "Bloodstoker",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "deathbringer",
+      "name": "Deathbringer",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mighty_lord_of_khorne",
+      "name": "Mighty Lord of Khorne",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "realmgore_ritualist",
+      "name": "Realmgore Ritualist",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skullgrinder",
+      "name": "Skullgrinder",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skulltaker",
+      "name": "Skulltaker",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "slaughterpriest",
+      "name": "Slaughterpriest",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "khul_ascended",
+      "name": "Khul Ascended",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "korghos_khul",
+      "name": "Korghos Khul",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "skarr_bloodwrath",
+      "name": "Skarr Bloodwrath",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_mighty_lord_of_khorne",
+      "name": "Scourge of Ghyran Mighty Lord of Khorne",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "valkia_the_bloody",
+      "name": "Valkia The Bloody",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodthirster_of_insensate_rage",
+      "name": "Bloodthirster of Insensate Rage",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "bloodthirster_of_unfettered_fury",
+      "name": "Bloodthirster of Unfettered Fury",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "skarbrand",
+      "name": "Skarbrand",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "wrath_of_khorne_bloodthirster",
+      "name": "Wrath of Khorne Bloodthirster",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "herald_of_khorne_on_blood_throne",
+      "name": "Herald of Khorne on Blood Throne",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "flesh_hounds",
+      "name": "Flesh Hounds",
+      "faction": "Blades of Khorne",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodcrushers",
+      "name": "Bloodcrushers",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mighty_skullcrushers",
+      "name": "Mighty Skullcrushers",
+      "faction": "Blades of Khorne",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_bloodcrushers",
+      "name": "Scourge of Ghyran Bloodcrushers",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blood_warriors",
+      "name": "Blood Warriors",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bloodletters",
+      "name": "Bloodletters",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bloodreavers",
+      "name": "Bloodreavers",
+      "faction": "Blades of Khorne",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "claws_of_karanak",
+      "name": "Claws of Karanak",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skullreapers",
+      "name": "Skullreapers",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "wrathmongers",
+      "name": "Wrathmongers",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_blood_warriors",
+      "name": "Scourge of Aqshy Blood Warriors",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_bloodletters",
+      "name": "Scourge of Aqshy Bloodletters",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "garrek_s_reavers",
+      "name": "Garrek\u2019s Reavers",
+      "faction": "Blades of Khorne",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gorechosen_of_dromm",
+      "name": "Gorechosen of Dromm",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kamandora_s_blades",
+      "name": "Kamandora\u2019s Blades",
+      "faction": "Blades of Khorne",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "magore_s_fiends",
+      "name": "Magore\u2019s Fiends",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "khorgorath",
+      "name": "Khorgorath",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skull_cannon",
+      "name": "Skull Cannon",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "skull_altar",
+      "name": "Skull Altar",
+      "faction": "Blades of Khorne",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bleeding_icon",
+      "name": "Bleeding Icon",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hexgorger_skulls",
+      "name": "Hexgorger Skulls",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wrath_axe",
+      "name": "Wrath-Axe",
+      "faction": "Blades of Khorne",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Blades of Khorne",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

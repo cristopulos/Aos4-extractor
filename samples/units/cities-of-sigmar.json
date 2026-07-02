@@ -1,0 +1,692 @@
+{
+  "units": [
+    {
+      "id": "erasmus_zonn_the_enlightened_one",
+      "name": "Erasmus Zonn the Enlightened One",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_cavalier_marshal",
+      "name": "Freeguild Cavalier-Marshal",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "alchemite_warforger",
+      "name": "Alchemite Warforger",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "amethyst_knellmage",
+      "name": "Amethyst Knellmage",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "aqshian_pyrocaster",
+      "name": "Aqshian Pyrocaster",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "callis_and_toll",
+      "name": "Callis and Toll",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_marshal_and_relic_envoy",
+      "name": "Freeguild Marshal and Relic Envoy",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fusil_major_on_ogor_warhulk",
+      "name": "Fusil-Major on Ogor Warhulk",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "galen_and_doralia_ven_denst",
+      "name": "Galen and Doralia ven Denst",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "jorvan_kreel_heir_of_the_kraken",
+      "name": "Jorvan Kreel Heir of the Kraken",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mallus_forgepriest",
+      "name": "Mallus Forgepriest",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "pontifex_zenestra_matriarch_of_the_great_wheel",
+      "name": "Pontifex Zenestra Matriarch of the Great Wheel",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "grombrindal_the_white_dwarf",
+      "name": "Grombrindal, The White Dwarf",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": 3,
+      "weapons": []
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "battlemage",
+      "name": "Battlemage",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "black_ark_fleetmaster",
+      "name": "Black Ark Fleetmaster",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bren_tylis_the_renegade_saint",
+      "name": "Bren Tylis The Renegade Saint",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cogsmith",
+      "name": "Cogsmith",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "drasher_vorn_the_rampaging_beast",
+      "name": "Drasher Vorn The Rampaging Beast",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "drolf_ironhead_the_grizzled_explorer",
+      "name": "Drolf Ironhead The Grizzled Explorer",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "edmark_valoran_the_manticore_knight",
+      "name": "Edmark Valoran The Manticore Knight",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "inara_sion_the_cleansing_blade",
+      "name": "Inara Sion The Cleansing Blade",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "jacobus_vyne_the_jade_wizard",
+      "name": "Jacobus Vyne The Jade Wizard",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "runelord",
+      "name": "Runelord",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_alchemite_warforger",
+      "name": "Scourge of Aqshy Alchemite Warforger",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_pontifex_zenestra_matriarch_of_the_great_wheel",
+      "name": "Scourge of Aqshy Pontifex Zenestra Matriarch of the Great Wheel",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_pontifex_zenestra_matriarch_of_the_great_wheel",
+      "name": "Scourge of Ghyran Pontifex Zenestra Matriarch of the Great Wheel",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "sorceress",
+      "name": "Sorceress",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "warden_king",
+      "name": "Warden King",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tahlia_vedra_lioness_of_the_parch",
+      "name": "Tahlia Vedra Lioness of the Parch",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "battlemage_on_griffon",
+      "name": "Battlemage on Griffon",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dreadlord_on_black_dragon",
+      "name": "Dreadlord on Black Dragon",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_marshal_on_griffon",
+      "name": "Freeguild Marshal on Griffon",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "sorceress_on_black_dragon",
+      "name": "Sorceress on Black Dragon",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cannonade_cogfort",
+      "name": "Cannonade Cogfort",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "conqueror_cogfort",
+      "name": "Conqueror Cogfort",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_iron_march_immolator_cogfort",
+      "name": "The Iron March Immolator Cogfort",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_iron_march_linebreaker_cogfort",
+      "name": "The Iron March Linebreaker Cogfort",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "battlemage_on_celestial_hurricanum",
+      "name": "Battlemage on Celestial Hurricanum",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "battlemage_on_luminark_of_hysh",
+      "name": "Battlemage on Luminark of Hysh",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "steam_tank_commander",
+      "name": "Steam Tank Commander",
+      "faction": "Cities of Sigmar",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_cavaliers",
+      "name": "Freeguild Cavaliers",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dark_riders",
+      "name": "Dark Riders",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "drakespawn_knights",
+      "name": "Drakespawn Knights",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_freeguild_cavaliers",
+      "name": "Scourge of Ghyran Freeguild Cavaliers",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "allies_of_the_free_cities_auric_hearthguard",
+      "name": "Allies of the Free Cities Auric Hearthguard",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "allies_of_the_free_cities_vanari_auralan_sentinels",
+      "name": "Allies of the Free Cities Vanari Auralan Sentinels",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "allies_of_the_free_cities_vanari_auralan_sentinels",
+      "name": "Allies of the Free Cities Vanari Auralan Sentinels",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "allies_of_the_free_cities_vulkyn_flameseekers",
+      "name": "Allies of the Free Cities Vulkyn Flameseekers",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_command_corps_adjutants",
+      "name": "Freeguild Command Corps Adjutants",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_command_corps_auxiliaries",
+      "name": "Freeguild Command Corps Auxiliaries",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_command_corps_whisperblade",
+      "name": "Freeguild Command Corps Whisperblade",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_fusiliers",
+      "name": "Freeguild Fusiliers",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_gallants",
+      "name": "Freeguild Gallants",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_grenadiers",
+      "name": "Freeguild Grenadiers",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "freeguild_steelhelms",
+      "name": "Freeguild Steelhelms",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "toll_s_companions",
+      "name": "Toll\u2019s Companions",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "wildercorps_hunters",
+      "name": "Wildercorps Hunters",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "black_ark_corsairs",
+      "name": "Black Ark Corsairs",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "black_guard",
+      "name": "Black Guard",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bleakswords",
+      "name": "Bleakswords",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "darkshards",
+      "name": "Darkshards",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dreadspears",
+      "name": "Dreadspears",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "executioners",
+      "name": "Executioners",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "flagellants",
+      "name": "Flagellants",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hammerers",
+      "name": "Hammerers",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ironbreakers",
+      "name": "Ironbreakers",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "irondrakes",
+      "name": "Irondrakes",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "longbeards",
+      "name": "Longbeards",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "brethren_of_the_bolt",
+      "name": "Brethren of the Bolt",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hexbane_s_hunters",
+      "name": "Hexbane\u2019s Hunters",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gate_gargants",
+      "name": "Gate Gargants",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kharibdyss",
+      "name": "Kharibdyss",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "war_hydra",
+      "name": "War Hydra",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ironweld_great_cannon",
+      "name": "Ironweld Great Cannon",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "celestial_hurricanum",
+      "name": "Celestial Hurricanum",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "drakespawn_chariot",
+      "name": "Drakespawn Chariot",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gyrobomber",
+      "name": "Gyrobomber",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gyrocopter",
+      "name": "Gyrocopter",
+      "faction": "Cities of Sigmar",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "luminark_of_hysh",
+      "name": "Luminark of Hysh",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourgerunner_chariot",
+      "name": "Scourgerunner Chariot",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "steam_tank",
+      "name": "Steam Tank",
+      "faction": "Cities of Sigmar",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dawners_triumph",
+      "name": "Dawners Triumph",
+      "faction": "Cities of Sigmar",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wisper",
+      "name": "Wisper",
+      "faction": "Cities of Sigmar",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Cities of Sigmar",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

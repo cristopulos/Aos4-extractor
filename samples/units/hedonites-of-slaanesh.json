@@ -1,0 +1,340 @@
+{
+  "units": [
+    {
+      "id": "contorted_epitome",
+      "name": "Contorted Epitome",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "infernal_enrapturess_herald_of_slaanesh",
+      "name": "Infernal Enrapturess Herald of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_hubris",
+      "name": "Lord of Hubris",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_hysteria",
+      "name": "Lord of Hysteria",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_of_pain",
+      "name": "Lord of Pain",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "shardspeaker_of_slaanesh",
+      "name": "Shardspeaker of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "sigvald_prince_of_slaanesh",
+      "name": "Sigvald Prince of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 3,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "syll_esske_the_vengeful_allegiance",
+      "name": "Syll\u2019Esske the Vengeful Allegiance",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "the_masque",
+      "name": "The Masque",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "thricefold_discord",
+      "name": "Thricefold Discord",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "viceleader_herald_of_slaanesh",
+      "name": "Viceleader Herald of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_infernal_enrapturess_herald_of_slaanesh",
+      "name": "Scourge of Aqshy Infernal Enrapturess Herald of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_syll_esske_the_vengeful_allegiance",
+      "name": "Scourge of Ghyran Syll\u2019Esske the Vengeful Allegiance",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "dexcessa_the_talon_of_slaanesh",
+      "name": "Dexcessa The Talon of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "keeper_of_secrets",
+      "name": "Keeper of Secrets",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "shalaxi_helbane",
+      "name": "Shalaxi Helbane",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "synessa_the_voice_of_slaanesh",
+      "name": "Synessa the Voice of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "bladebringer_herald_on_hellflayer",
+      "name": "Bladebringer Herald on Hellflayer",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bladebringer_herald_on_seeker_chariot",
+      "name": "Bladebringer Herald on Seeker Chariot",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "glutos_orscollion_lord_of_gluttony",
+      "name": "Glutos Orscollion Lord of Gluttony",
+      "faction": "Hedonites of Slaanesh",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bladebringer_herald_on_exalted_chariot",
+      "name": "Bladebringer Herald on Exalted Chariot",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "fiends",
+      "name": "Fiends",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "blissbarb_seekers",
+      "name": "Blissbarb Seekers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "seekers",
+      "name": "Seekers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "slickblade_seekers",
+      "name": "Slickblade Seekers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hellstriders",
+      "name": "Hellstriders",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_blissbarb_seekers",
+      "name": "Scourge of Aqshy Blissbarb Seekers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "blissbarb_archers",
+      "name": "Blissbarb Archers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "daemonettes",
+      "name": "Daemonettes",
+      "faction": "Hedonites of Slaanesh",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "myrmidesh_painbringers",
+      "name": "Myrmidesh Painbringers",
+      "faction": "Hedonites of Slaanesh",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "slaangor_fiendbloods",
+      "name": "Slaangor Fiendbloods",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "symbaresh_twinsouls",
+      "name": "Symbaresh Twinsouls",
+      "faction": "Hedonites of Slaanesh",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_slaangor_fiendbloods",
+      "name": "Scourge of Ghyran Slaangor Fiendbloods",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_dread_pageant",
+      "name": "The Dread Pageant",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_thricefold_discord",
+      "name": "The Thricefold Discord",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hellflayer",
+      "name": "Hellflayer",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "seeker_chariot",
+      "name": "Seeker Chariot",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "exalted_chariot",
+      "name": "Exalted Chariot",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "fane_of_slaanesh",
+      "name": "Fane of Slaanesh",
+      "faction": "Hedonites of Slaanesh",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "dreadful_visage",
+      "name": "Dreadful Visage",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mesmerising_mirror",
+      "name": "Mesmerising Mirror",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wheels_of_excruciation",
+      "name": "Wheels of Excruciation",
+      "faction": "Hedonites of Slaanesh",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "units": [
+    {
+      "id": "abhorrant_archregent",
+      "name": "Abhorrant Archregent",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "abhorrant_cardinal",
+      "name": "Abhorrant Cardinal",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "abhorrant_ghoul_king",
+      "name": "Abhorrant Ghoul King",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "abhorrant_gorewarden",
+      "name": "Abhorrant Gorewarden",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_haunter_courtier",
+      "name": "Crypt Haunter Courtier",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_infernal_courtier",
+      "name": "Crypt Infernal Courtier",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "grand_justice_gormayne",
+      "name": "Grand Justice Gormayne",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "high_falconer_felgryn",
+      "name": "High Falconer Felgryn",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "marrowscroll_herald",
+      "name": "Marrowscroll Herald",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "royal_decapitator",
+      "name": "Royal Decapitator",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_abhorrant_ghoul_king",
+      "name": "Scourge of Ghyran Abhorrant Ghoul King",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_abhorrant_gorewarden",
+      "name": "Scourge of Ghyran Abhorrant Gorewarden",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_ghast_courtier",
+      "name": "Crypt Ghast Courtier",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "abhorrant_ghoul_king_on_royal_terrorgheist",
+      "name": "Abhorrant Ghoul King on Royal Terrorgheist",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "abhorrant_ghoul_king_on_royal_zombie_dragon",
+      "name": "Abhorrant Ghoul King on Royal Zombie Dragon",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "nagash_supreme_lord_of_the_undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "faction": "Flesh-eater Courts",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "ushoran_mortarch_of_delusion",
+      "name": "Ushoran Mortarch of Delusion",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "varghulf_courtier",
+      "name": "Varghulf Courtier",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "morbheg_knights",
+      "name": "Morbheg Knights",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_flayers",
+      "name": "Crypt Flayers",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_flayers_2_models",
+      "name": "Crypt Flayers (2 models)",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_ghouls",
+      "name": "Crypt Ghouls",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_horrors",
+      "name": "Crypt Horrors",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "crypt_horrors_2_models",
+      "name": "Crypt Horrors (2 models)",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "cryptguard",
+      "name": "Cryptguard",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "royal_beastflayers",
+      "name": "Royal Beastflayers",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_grymwatch",
+      "name": "The Grymwatch",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_skinnerkin",
+      "name": "The Skinnerkin",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "royal_terrorgheist",
+      "name": "Royal Terrorgheist",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "royal_zombie_dragon",
+      "name": "Royal Zombie Dragon",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "charnel_throne",
+      "name": "Charnel Throne",
+      "faction": "Flesh-eater Courts",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cadaverous_barricade",
+      "name": "Cadaverous Barricade",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "chalice_of_ushoran",
+      "name": "Chalice of Ushoran",
+      "faction": "Flesh-eater Courts",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "corpsemare_stampede",
+      "name": "Corpsemare Stampede",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Flesh-eater Courts",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Flesh-eater Courts",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

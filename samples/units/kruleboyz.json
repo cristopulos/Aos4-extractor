@@ -8,7 +8,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Great Gnashtoof's Jaws",
+          "name": "Great Gnashtoof\u2019s Jaws",
           "range": null,
           "attack": "5",
           "to_hit": 4,
@@ -51,7 +51,7 @@
           }
         },
         {
-          "name": "Great Gnashtoof's Jaws",
+          "name": "Great Gnashtoof\u2019s Jaws",
           "range": null,
           "attack": "5",
           "to_hit": 4,
@@ -91,7 +91,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Stab-grot's Shiv",
+          "name": "Stab-grot\u2019s Shiv",
           "range": null,
           "attack": "2",
           "to_hit": 4,
@@ -178,7 +178,7 @@
           }
         },
         {
-          "name": "Mirebrute's Clubs",
+          "name": "Mirebrute\u2019s Clubs",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -197,7 +197,7 @@
       "ward": 6,
       "weapons": [
         {
-          "name": "Killabeak's Stinger",
+          "name": "Killabeak\u2019s Stinger",
           "range": null,
           "attack": "1",
           "to_hit": 3,
@@ -221,7 +221,7 @@
           }
         },
         {
-          "name": "Killabeak's Talons and Beak",
+          "name": "Killabeak\u2019s Talons and Beak",
           "range": null,
           "attack": "7",
           "to_hit": 4,
@@ -252,7 +252,7 @@
           }
         },
         {
-          "name": "Vulcha's Stinger",
+          "name": "Vulcha\u2019s Stinger",
           "range": null,
           "attack": "1",
           "to_hit": 3,
@@ -264,7 +264,7 @@
           }
         },
         {
-          "name": "Vulcha's Talons and Beak",
+          "name": "Vulcha\u2019s Talons and Beak",
           "range": null,
           "attack": "7",
           "to_hit": 4,
@@ -324,7 +324,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Sludgeraker's Bite",
+          "name": "Sludgeraker\u2019s Bite",
           "range": null,
           "attack": "1",
           "to_hit": 3,
@@ -346,7 +346,7 @@
           }
         },
         {
-          "name": "Sludgeraker's Talons",
+          "name": "Sludgeraker\u2019s Talons",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -365,7 +365,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Sloppklaw's Talons",
+          "name": "Sloppklaw\u2019s Talons",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -387,7 +387,7 @@
           }
         },
         {
-          "name": "Sloppklaw's Bite",
+          "name": "Sloppklaw\u2019s Bite",
           "range": null,
           "attack": "1",
           "to_hit": 4,
@@ -418,7 +418,7 @@
           }
         },
         {
-          "name": "Sloppklaw's Bite and Talons",
+          "name": "Sloppklaw\u2019s Bite and Talons",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -549,7 +549,7 @@
     },
     {
       "id": "da_kunnin_krew",
-      "name": "Da Kunnin' Krew",
+      "name": "Da Kunnin\u2019 Krew",
       "faction": "Kruleboyz",
       "save": 5,
       "ward": null,
@@ -570,7 +570,7 @@
     },
     {
       "id": "daggok_s_stab_ladz",
-      "name": "Daggok's Stab-ladz",
+      "name": "Daggok\u2019s Stab-ladz",
       "faction": "Kruleboyz",
       "save": 5,
       "ward": null,
@@ -630,7 +630,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Sloggoth's Claws",
+          "name": "Sloggoth\u2019s Claws",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -640,7 +640,7 @@
           "crit_hit": null
         },
         {
-          "name": "Nets and Snatcha-stikks",
+          "name": "Nets and Snatcha\u2011stikks",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -702,7 +702,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Trickster's Staff",
+          "name": "The Trickster\u2019s Staff",
           "range": null,
           "attack": "3",
           "to_hit": 3,

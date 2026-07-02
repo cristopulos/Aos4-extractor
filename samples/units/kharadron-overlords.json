@@ -95,7 +95,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "The Magnate's Charter",
+          "name": "The Magnate\u2019s Charter",
           "range": "12\"",
           "attack": "6",
           "to_hit": 3,
@@ -105,7 +105,7 @@
           "crit_hit": null
         },
         {
-          "name": "Grungsson's Boast",
+          "name": "Grungsson\u2019s Boast",
           "range": "18\"",
           "attack": "1",
           "to_hit": 3,
@@ -115,7 +115,7 @@
           "crit_hit": null
         },
         {
-          "name": "Brokk's Aethermatic Saw",
+          "name": "Brokk\u2019s Aethermatic Saw",
           "range": null,
           "attack": "5",
           "to_hit": 3,
@@ -175,7 +175,7 @@
           "crit_hit": null
         },
         {
-          "name": "Grunnsson's Axe",
+          "name": "Grunnsson\u2019s Axe",
           "range": null,
           "attack": "4",
           "to_hit": 3,
@@ -522,7 +522,7 @@
           "crit_hit": null
         },
         {
-          "name": "Skywarden's Skypike",
+          "name": "Skywarden\u2019s Skypike",
           "range": null,
           "attack": "2",
           "to_hit": 3,
@@ -605,7 +605,7 @@
     },
     {
       "id": "thundrik_s_profiteers",
-      "name": "Thundrik's Profiteers",
+      "name": "Thundrik\u2019s Profiteers",
       "faction": "Kharadron Overlords",
       "save": 4,
       "ward": null,
@@ -639,7 +639,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
@@ -804,7 +805,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Trickster's Staff",
+          "name": "The Trickster\u2019s Staff",
           "range": null,
           "attack": "3",
           "to_hit": 3,
@@ -831,7 +832,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]

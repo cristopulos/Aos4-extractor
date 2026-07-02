@@ -1,0 +1,460 @@
+{
+  "units": [
+    {
+      "id": "droggz_da_sunchompa",
+      "name": "Droggz Da Sunchompa",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "loonboss_on_giant_cave_squig",
+      "name": "Loonboss on Giant Cave Squig",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "snarlboss",
+      "name": "Snarlboss",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scuttleboss_on_gigantic_spider",
+      "name": "Scuttleboss on Gigantic Spider",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fungoid_cave_shaman",
+      "name": "Fungoid Cave-Shaman",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "loonboss",
+      "name": "Loonboss",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "rabble_rowza",
+      "name": "Rabble-Rowza",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skragrott_the_loonking",
+      "name": "Skragrott the Loonking",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "squigboss_with_gnasha_squig",
+      "name": "Squigboss with Gnasha-Squig",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "webspinner_shaman",
+      "name": "Webspinner Shaman",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "loonboss_with_giant_cave_squig",
+      "name": "Loonboss with Giant Cave Squig",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "madcap_shaman",
+      "name": "Madcap Shaman",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mollog",
+      "name": "Mollog",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dankhold_troggboss",
+      "name": "Dankhold Troggboss",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kragnos_the_end_of_empires",
+      "name": "Kragnos the End of Empires",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "loonboss_on_mangler_squigs",
+      "name": "Loonboss on Mangler Squigs",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "trugg_the_troggoth_king",
+      "name": "Trugg the Troggoth King",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "webspinner_shaman_on_arachnarok_spider",
+      "name": "Webspinner Shaman on Arachnarok Spider",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "frazzlegit_shaman_on_war_wheela",
+      "name": "Frazzlegit Shaman on War-Wheela",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "snarlboss_on_war_wheela",
+      "name": "Snarlboss on War-Wheela",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "squig_herd",
+      "name": "Squig Herd",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "boingrot_bounderz",
+      "name": "Boingrot Bounderz",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "snarlfang_riders",
+      "name": "Snarlfang Riders",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "snarlpack_cavalry",
+      "name": "Snarlpack Cavalry",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "spider_riders",
+      "name": "Spider Riders",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "squig_hoppers",
+      "name": "Squig Hoppers",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "wolfgit_retinue",
+      "name": "Wolfgit Retinue",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "rippa_s_snarlfangs",
+      "name": "Rippa\u2019s Snarlfangs",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "fellwater_troggoths",
+      "name": "Fellwater Troggoths",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gobbapalooza",
+      "name": "Gobbapalooza",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "loonsmasha_fanatics",
+      "name": "Loonsmasha Fanatics",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "moonclan_shootas",
+      "name": "Moonclan Shootas",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "moonclan_stabbas",
+      "name": "Moonclan Stabbas",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "rockgut_troggoths",
+      "name": "Rockgut Troggoths",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "sneaky_snufflers",
+      "name": "Sneaky Snufflers",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "sporesplatta_fanatics",
+      "name": "Sporesplatta Fanatics",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_loonsmasha_fanatics",
+      "name": "Scourge of Ghyran Loonsmasha Fanatics",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_sporesplatta_fanatics",
+      "name": "Scourge of Ghyran Sporesplatta Fanatics",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "borgit_s_beastgrabbaz",
+      "name": "Borgit\u2019s Beastgrabbaz",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "grinkrak_s_looncourt",
+      "name": "Grinkrak\u2019s Looncourt",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "zarbag_s_gitz",
+      "name": "Zarbag\u2019s Gitz",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "arachnarok_spider_with_flinger",
+      "name": "Arachnarok Spider with Flinger",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "arachnarok_spider_with_spiderfang_warparty",
+      "name": "Arachnarok Spider with Spiderfang Warparty",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dankhold_troggoth",
+      "name": "Dankhold Troggoth",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mangler_squigs",
+      "name": "Mangler Squigs",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skitterstrand_arachnarok",
+      "name": "Skitterstrand Arachnarok",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "aleguzzler_gargant",
+      "name": "Aleguzzler Gargant",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "doom_diver_catapult",
+      "name": "Doom Diver Catapult",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "sunsteala_wheelas",
+      "name": "Sunsteala Wheelas",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bad_moon_loonshrine",
+      "name": "Bad Moon Loonshrine",
+      "faction": "Gloomspite Gitz",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "malevolent_moon",
+      "name": "Malevolent Moon",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mork_s_mighty_mushroom",
+      "name": "Mork\u2019s Mighty Mushroom",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scrapskuttle_s_arachnacauldron",
+      "name": "Scrapskuttle\u2019s Arachnacauldron",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scuttletide",
+      "name": "Scuttletide",
+      "faction": "Gloomspite Gitz",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Gloomspite Gitz",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Gloomspite Gitz",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Gloomspite Gitz",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

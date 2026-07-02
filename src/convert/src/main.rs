@@ -13,6 +13,7 @@ use models::UnitDatabase;
 fn print_usage() {
     eprintln!("Usage: convert --input-dir <DIR> --output <FILE>");
     eprintln!("       convert --input-dir <DIR> --dry-run");
+    eprintln!("       convert --input-dir <DIR> --output <FILE> --output-summary");
 }
 
 fn main() {
@@ -21,6 +22,7 @@ fn main() {
     let mut input_dir: Option<String> = None;
     let mut output: Option<String> = None;
     let mut dry_run = false;
+    let mut output_summary = false;
 
     let mut i = 1;
     while i < args.len() {
@@ -39,6 +41,9 @@ fn main() {
             }
             "--dry-run" => {
                 dry_run = true;
+            }
+            "--output-summary" => {
+                output_summary = true;
             }
             "-h" | "--help" => {
                 print_usage();
@@ -87,6 +92,27 @@ fn main() {
         });
         println!("Wrote {} units to {}", db.units.len(), output_path);
     }
+
+    if output_summary {
+        print_faction_summary(&db.units);
+    }
+}
+
+fn print_faction_summary(units: &[models::Unit]) {
+    let mut counts: std::collections::BTreeMap<String, usize> = std::collections::BTreeMap::new();
+    for unit in units {
+        *counts.entry(unit.faction.clone()).or_insert(0) += 1;
+    }
+    println!("\nPer-faction unit counts:");
+    println!("  {:<30} {:>5}", "Faction", "Units");
+    println!("  {}", "-".repeat(37));
+    let mut total = 0;
+    for (faction, count) in &counts {
+        println!("  {:<30} {:>5}", faction, count);
+        total += count;
+    }
+    println!("  {}", "-".repeat(37));
+    println!("  {:<30} {:>5}", "TOTAL", total);
 }
 
 #[derive(Debug)]
@@ -132,13 +158,13 @@ fn validate_unit(unit: &models::Unit) {
     for weapon in &unit.weapons {
         if weapon.to_hit < 2 || weapon.to_hit > 6 {
             eprintln!(
-                "Warning: unit '{}' weapon '{}' has out-of-range to_hit {}",
+                "Warning: unit '{}' weapon '{}' has out-of-range to_hit {} (valid: 2-6)",
                 unit.id, weapon.name, weapon.to_hit
             );
         }
         if weapon.to_wound < 2 || weapon.to_wound > 6 {
             eprintln!(
-                "Warning: unit '{}' weapon '{}' has out-of-range to_wound {}",
+                "Warning: unit '{}' weapon '{}' has out-of-range to_wound {} (valid: 2-6)",
                 unit.id, weapon.name, weapon.to_wound
             );
         }

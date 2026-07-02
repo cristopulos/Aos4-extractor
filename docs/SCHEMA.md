@@ -14,7 +14,7 @@ This document defines the exact JSON schema used by the application to load unit
 |-------|------|----------|-------------|
 | `id` | `string` | Yes | Unique lowercase snake_case identifier. Example: `clawlord_on_gnawbeast` |
 | `name` | `string` | Yes | Human-readable unit name. Example: `Clawlord on Gnaw-beast` |
-| `faction` | `string` | Yes | Faction name. Example: `Skaven`, `Nighthaunt` |
+| `faction` | `string` | Yes | Faction name. Example: `Skaven`, `Nighthaunt`. This value comes from the `name` field in `factions.toml` — not from the HTML filename. |
 | `save` | `integer` | Yes | Save characteristic as a number (strip the `+`). Example: `4` for `4+` |
 | `ward` | `integer \| null` | Yes | Ward save as a number, or `null` if the unit has no ward. Example: `5` for `5+`, `null` for `None` |
 | `weapons` | `array<Weapon>` | Yes | List of weapon profiles. Can be empty `[]` but must be present. |
@@ -134,12 +134,12 @@ When converting from Wahapedia markdown to this schema, apply these rules consis
 
 ## Intermediate File Naming
 
-When producing intermediate JSON files, name them after the faction:
+When producing intermediate JSON files, name them after the faction **slug** from `factions.toml`:
 - `skaven.json`
 - `nighthaunt.json`
 - `kruleboyz.json`
-- `kharadron_overlords.json`
-- `slaves_to_darkness.json`
+- `kharadron-overlords.json`
+- `slaves-to-darkness.json`
 - `sylvaneth.json`
 
 Place them in: `samples/units/`

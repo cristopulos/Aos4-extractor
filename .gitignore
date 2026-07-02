@@ -13,6 +13,12 @@ __pycache__/
 # Rust build artifacts
 src/convert/target/
 
+# Merged output (build artifact — deploy target is ../resources/units.json)
+units.json
+
+# Download state file
+samples/sources/.download_state.json
+
 # IDE / OS
 .vscode/
 .idea/

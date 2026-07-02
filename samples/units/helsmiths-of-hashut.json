@@ -1,0 +1,196 @@
+{
+  "units": [
+    {
+      "id": "ashen_elder",
+      "name": "Ashen Elder",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "daemonsmith",
+      "name": "Daemonsmith",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "war_despot",
+      "name": "War Despot",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_war_despot",
+      "name": "Scourge of Ghyran War Despot",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "daemonsmith_on_infernal_taurus",
+      "name": "Daemonsmith on Infernal Taurus",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "urak_taar_the_first_daemonsmith",
+      "name": "Urak Taar the First Daemonsmith",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_daemonsmith_on_infernal_taurus",
+      "name": "Scourge of Aqshy Daemonsmith on Infernal Taurus",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "anointed_sentinels",
+      "name": "Anointed Sentinels",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bull_centaurs",
+      "name": "Bull Centaurs",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_anointed_sentinels",
+      "name": "Scourge of Aqshy Anointed Sentinels",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hobgrotz_vandalz",
+      "name": "Hobgrotz Vandalz",
+      "faction": "Helsmiths of Hashut",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "infernal_cohort_with_hashutite_blades",
+      "name": "Infernal Cohort with Hashutite Blades",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "infernal_cohort_with_hashutite_spears",
+      "name": "Infernal Cohort with Hashutite Spears",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "infernal_razers_with_blunderbusses",
+      "name": "Infernal Razers with Blunderbusses",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "infernal_razers_with_flamehurlers",
+      "name": "Infernal Razers with Flamehurlers",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_infernal_cohort_with_hashutite_blades",
+      "name": "Scourge of Ghyran Infernal Cohort with Hashutite Blades",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_blood_of_the_bull",
+      "name": "The Blood of the Bull",
+      "faction": "Helsmiths of Hashut",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "deathshrieker_rocket_battery",
+      "name": "Deathshrieker Rocket Battery",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dominator_engine_with_bane_maces",
+      "name": "Dominator Engine with Bane Maces",
+      "faction": "Helsmiths of Hashut",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dominator_engine_with_immolation_cannons",
+      "name": "Dominator Engine with Immolation Cannons",
+      "faction": "Helsmiths of Hashut",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tormentor_bombard",
+      "name": "Tormentor Bombard",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Helsmiths of Hashut",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Helsmiths of Hashut",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

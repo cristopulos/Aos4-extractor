@@ -1,0 +1,316 @@
+{
+  "units": [
+    {
+      "id": "lyrior_uthralle_warden_of_ymetrica",
+      "name": "Lyrior Uthralle Warden of Ymetrica",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_lord_regent_on_lightcourser",
+      "name": "Vanari Lord Regent on Lightcourser",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "alarith_stonemage",
+      "name": "Alarith Stonemage",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ellania_and_ellathor_eclipsian_warsages",
+      "name": "Ellania and Ellathor Eclipsian Warsages",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "hurakan_windmage",
+      "name": "Hurakan Windmage",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scinari_calligrave",
+      "name": "Scinari Calligrave",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scinari_cathallar",
+      "name": "Scinari Cathallar",
+      "faction": "Lumineth Realm-lords",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scinari_enlightener",
+      "name": "Scinari Enlightener",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scinari_loreseeker",
+      "name": "Scinari Loreseeker",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_light_of_eltharion",
+      "name": "The Light of Eltharion",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "vanari_bannerblade",
+      "name": "Vanari Bannerblade",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_lord_regent",
+      "name": "Vanari Lord Regent",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_alarith_stonemage",
+      "name": "Scourge of Aqshy Alarith Stonemage",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_scinari_loreseeker",
+      "name": "Scourge of Aqshy Scinari Loreseeker",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_the_light_of_eltharion",
+      "name": "Scourge of Ghyran The Light of Eltharion",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_vanari_bannerblade",
+      "name": "Scourge of Ghyran Vanari Bannerblade",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "thyrielle_s_zephyrites",
+      "name": "Thyrielle\u2019s Zephyrites",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "archmage_teclis_and_celennar_spirit_of_hysh",
+      "name": "Archmage Teclis and Celennar, Spirit of Hysh",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "avalenor_the_stoneheart_king",
+      "name": "Avalenor The Stoneheart King",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "sevireth_lord_of_the_seventh_wind",
+      "name": "Sevireth Lord of the Seventh Wind",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "hurakan_windchargers",
+      "name": "Hurakan Windchargers",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_dawnriders",
+      "name": "Vanari Dawnriders",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "alarith_stoneguard",
+      "name": "Alarith Stoneguard",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_auralan_sentinels",
+      "name": "Vanari Auralan Sentinels",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_auralan_wardens",
+      "name": "Vanari Auralan Wardens",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "vanari_bladelords",
+      "name": "Vanari Bladelords",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ydrilan_riverblades",
+      "name": "Ydrilan Riverblades",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "myari_s_purifiers",
+      "name": "Myari\u2019s Purifiers",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "alarith_spirit_of_the_mountain",
+      "name": "Alarith Spirit of the Mountain",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hurakan_spirit_of_the_wind",
+      "name": "Hurakan Spirit of the Wind",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "vanari_starshard_ballista",
+      "name": "Vanari Starshard Ballista",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "shrine_luminor",
+      "name": "Shrine Luminor",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hyshian_twinstones",
+      "name": "Hyshian Twinstones",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "rune_of_petrification",
+      "name": "Rune of Petrification",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sanctum_of_amyntok",
+      "name": "Sanctum of Amyntok",
+      "faction": "Lumineth Realm-lords",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Lumineth Realm-lords",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

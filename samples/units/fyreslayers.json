@@ -1,0 +1,252 @@
+{
+  "units": [
+    {
+      "id": "auric_flamekeeper",
+      "name": "Auric Flamekeeper",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runefather",
+      "name": "Auric Runefather",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runemaster",
+      "name": "Auric Runemaster",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runesmiter",
+      "name": "Auric Runesmiter",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runeson",
+      "name": "Auric Runeson",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "battlesmith",
+      "name": "Battlesmith",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "doomseeker",
+      "name": "Doomseeker",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "grimhold_exile",
+      "name": "Grimhold Exile",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "grimwrath_berzerker",
+      "name": "Grimwrath Berzerker",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "grombrindal_the_white_dwarf",
+      "name": "Grombrindal, The White Dwarf",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 3,
+      "weapons": []
+    },
+    {
+      "id": "auric_runefather_on_magmadroth",
+      "name": "Auric Runefather on Magmadroth",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runesmiter_on_magmadroth",
+      "name": "Auric Runesmiter on Magmadroth",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_runeson_on_magmadroth",
+      "name": "Auric Runeson on Magmadroth",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_auric_runeson_on_magmadroth",
+      "name": "Scourge of Aqshy Auric Runeson on Magmadroth",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_auric_runeson_on_magmadroth",
+      "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+      "faction": "Fyreslayers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "auric_hearthguard",
+      "name": "Auric Hearthguard",
+      "faction": "Fyreslayers",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hearthguard_berzerker_with_berzerker_broadaxes",
+      "name": "Hearthguard Berzerker with Berzerker Broadaxes",
+      "faction": "Fyreslayers",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "hearthguard_berzerkers_with_flamestrike_poleaxes",
+      "name": "Hearthguard Berzerkers with Flamestrike Poleaxes",
+      "faction": "Fyreslayers",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vulkite_berzerkers_with_bladed_slingshields",
+      "name": "Vulkite Berzerkers with Bladed Slingshields",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vulkite_berzerkers_with_fyresteel_weapons",
+      "name": "Vulkite Berzerkers with Fyresteel Weapons",
+      "faction": "Fyreslayers",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vulkyn_flameseekers",
+      "name": "Vulkyn Flameseekers",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_vulkyn_flameseekers",
+      "name": "Scourge of Aqshy Vulkyn Flameseekers",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "the_chosen_axes",
+      "name": "The Chosen Axes",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "magmic_battleforge",
+      "name": "Magmic Battleforge",
+      "faction": "Fyreslayers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "molten_infernoth",
+      "name": "Molten Infernoth",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "runic_fyrewall",
+      "name": "Runic Fyrewall",
+      "faction": "Fyreslayers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "zharrgron_flame_spitter",
+      "name": "Zharrgron Flame-spitter",
+      "faction": "Fyreslayers",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Fyreslayers",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Fyreslayers",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Fyreslayers",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "units": [
+    {
+      "id": "arch_kavalos_zandtos",
+      "name": "Arch-Kavalos Zandtos",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "liege_kavalos",
+      "name": "Liege-Kavalos",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "katakros_mortarch_of_the_necropolis",
+      "name": "Katakros Mortarch of the Necropolis",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "liege_mortek",
+      "name": "Liege-Mortek",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortisan_boneshaper",
+      "name": "Mortisan Boneshaper",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortisan_ossifector",
+      "name": "Mortisan Ossifector",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortisan_soulmason",
+      "name": "Mortisan Soulmason",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortisan_soulreaper",
+      "name": "Mortisan Soulreaper",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "vokmortian_master_of_the_bone_tithe",
+      "name": "Vokmortian Master of the Bone-tithe",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_mortisan_boneshaper",
+      "name": "Scourge of Ghyran Mortisan Boneshaper",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "arkhan_the_black_mortarch_of_sacrament",
+      "name": "Arkhan the Black Mortarch of Sacrament",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "nagash_supreme_lord_of_the_undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "the_grand_necromystic",
+      "name": "The Grand Necromystic",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "liege_kavalos_on_war_chariot",
+      "name": "Liege-Kavalos on War Chariot",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "teratic_cohort",
+      "name": "Teratic Cohort",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kavalos_deathriders",
+      "name": "Kavalos Deathriders",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "immortis_guard",
+      "name": "Immortis Guard",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "morghast_archai",
+      "name": "Morghast Archai",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "morghast_harbingers",
+      "name": "Morghast Harbingers",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortek_guard",
+      "name": "Mortek Guard",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortek_triaxes",
+      "name": "Mortek Triaxes",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortis_reapers",
+      "name": "Mortis Reapers",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "necropolis_stalkers",
+      "name": "Necropolis Stalkers",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_mortek_guard",
+      "name": "Scourge of Ghyran Mortek Guard",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kainan_s_reapers",
+      "name": "Kainan\u2019s Reapers",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "thanatek_s_tithe",
+      "name": "Thanatek\u2019s Tithe",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "gothizzar_harvester",
+      "name": "Gothizzar Harvester",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "kavalos_war_chariot",
+      "name": "Kavalos War Chariot",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "mortek_crawler",
+      "name": "Mortek Crawler",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "bone_tithe_nexus",
+      "name": "Bone-tithe Nexus",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bone_tithe_shrieker",
+      "name": "Bone-tithe Shrieker",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "nightmare_predator",
+      "name": "Nightmare Predator",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "soulstealer_carrion",
+      "name": "Soulstealer Carrion",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Ossiarch Bonereapers",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    }
+  ]
+}

@@ -20,7 +20,7 @@
           }
         },
         {
-          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "name": "Ethereal Steed\u2019s Ghostly Hooves and Teeth",
           "range": null,
           "attack": "3",
           "to_hit": 5,
@@ -53,7 +53,7 @@
           }
         },
         {
-          "name": "Kyllaron's Ghostly Hooves and Teeth",
+          "name": "Kyllaron\u2019s Ghostly Hooves and Teeth",
           "range": null,
           "attack": "3",
           "to_hit": 5,
@@ -236,7 +236,7 @@
           }
         },
         {
-          "name": "Culler's Sickle",
+          "name": "Culler\u2019s Sickle",
           "range": null,
           "attack": "3",
           "to_hit": 4,
@@ -434,7 +434,7 @@
           }
         },
         {
-          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "name": "Ethereal Steed\u2019s Ghostly Hooves and Teeth",
           "range": null,
           "attack": "3",
           "to_hit": 5,
@@ -455,7 +455,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Ethereal Steed's Ghostly Hooves and Teeth",
+          "name": "Ethereal Steed\u2019s Ghostly Hooves and Teeth",
           "range": null,
           "attack": "2",
           "to_hit": 5,
@@ -563,7 +563,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Soulhunter's Crossbow",
+          "name": "Soulhunter\u2019s Crossbow",
           "range": "16\"",
           "attack": "2",
           "to_hit": 4,
@@ -713,7 +713,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Hunter's Glaive",
+          "name": "Hunter\u2019s Glaive",
           "range": null,
           "attack": "2",
           "to_hit": 4,
@@ -728,7 +728,7 @@
     },
     {
       "id": "the_headsmen_s_curse",
-      "name": "The Headsmen's Curse",
+      "name": "The Headsmen\u2019s Curse",
       "faction": "Nighthaunt",
       "save": 5,
       "ward": 5,
@@ -820,7 +820,7 @@
           }
         },
         {
-          "name": "Relic Bearers' Claws and Ethereal Steeds' Hooves",
+          "name": "Relic Bearers\u2019 Claws and Ethereal Steeds\u2019 Hooves",
           "range": null,
           "attack": "14",
           "to_hit": 4,
@@ -832,7 +832,7 @@
           }
         },
         {
-          "name": "Wraith's Spectral Weapons",
+          "name": "Wraith\u2019s Spectral Weapons",
           "range": null,
           "attack": "5",
           "to_hit": 3,
@@ -853,7 +853,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Wraith's Spectral Weapons",
+          "name": "Wraith\u2019s Spectral Weapons",
           "range": null,
           "attack": "5",
           "to_hit": 3,
@@ -865,7 +865,7 @@
           }
         },
         {
-          "name": "Black Coach's Iron-shod Wheels",
+          "name": "Black Coach\u2019s Iron-shod Wheels",
           "range": null,
           "attack": "8",
           "to_hit": 4,
@@ -931,7 +931,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Trickster's Staff",
+          "name": "The Trickster\u2019s Staff",
           "range": null,
           "attack": "3",
           "to_hit": 3,

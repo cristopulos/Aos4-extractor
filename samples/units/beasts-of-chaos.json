@@ -1,0 +1,212 @@
+{
+  "units": [
+    {
+      "id": "beastlord",
+      "name": "Beastlord",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "doombull",
+      "name": "Doombull",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "great_bray_shaman",
+      "name": "Great Bray-Shaman",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dragon_ogor_shaggoth",
+      "name": "Dragon Ogor Shaggoth",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "beasts_of_chaos_chaos_spawn",
+      "name": "Beasts of Chaos Chaos Spawn",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "chaos_warhounds",
+      "name": "Chaos Warhounds",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cockatrice",
+      "name": "Cockatrice",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "razorgor",
+      "name": "Razorgor",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "centigors",
+      "name": "Centigors",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "dragon_ogors",
+      "name": "Dragon Ogors",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bestigors",
+      "name": "Bestigors",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bullgors",
+      "name": "Bullgors",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gors",
+      "name": "Gors",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ungor_raiders",
+      "name": "Ungor Raiders",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ungors",
+      "name": "Ungors",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "grashrak_s_despoilers",
+      "name": "Grashrak\u2019s Despoilers",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "chaos_gargant",
+      "name": "Chaos Gargant",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "cygor",
+      "name": "Cygor",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ghorgon",
+      "name": "Ghorgon",
+      "faction": "Beasts of Chaos",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "jabberslythe",
+      "name": "Jabberslythe",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "tuskgor_chariots",
+      "name": "Tuskgor Chariots",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "herdstone",
+      "name": "Herdstone",
+      "faction": "Beasts of Chaos",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "doomblast_dirgehorn",
+      "name": "Doomblast Dirgehorn",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "ravening_direflock",
+      "name": "Ravening Direflock",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "wildfire_taurus",
+      "name": "Wildfire Taurus",
+      "faction": "Beasts of Chaos",
+      "save": 6,
+      "ward": 6,
+      "weapons": []
+    }
+  ]
+}

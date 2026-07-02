@@ -1,0 +1,356 @@
+{
+  "units": [
+    {
+      "id": "ripperdactyl_chief",
+      "name": "Ripperdactyl Chief",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_scar_veteran_on_aggradon",
+      "name": "Saurus Scar-Veteran on Aggradon",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "terradon_chief",
+      "name": "Terradon Chief",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_saurus_scar_veteran_on_aggradon",
+      "name": "Scourge of Aqshy Saurus Scar-Veteran on Aggradon",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_astrolith_bearer",
+      "name": "Saurus Astrolith Bearer",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_oldblood",
+      "name": "Saurus Oldblood",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skink_starpriest",
+      "name": "Skink Starpriest",
+      "faction": "Seraphon",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skink_starseer",
+      "name": "Skink Starseer",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "slann_starmaster",
+      "name": "Slann Starmaster",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "sunblood_pack",
+      "name": "Sunblood Pack",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_aqshy_slann_starmaster",
+      "name": "Scourge of Aqshy Slann Starmaster",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "saurus_oldblood_on_carnosaur",
+      "name": "Saurus Oldblood on Carnosaur",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_scar_veteran_on_carnosaur",
+      "name": "Saurus Scar-Veteran on Carnosaur",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skink_oracle_on_troglodon",
+      "name": "Skink Oracle on Troglodon",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stegadon_chief",
+      "name": "Stegadon Chief",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "scourge_of_ghyran_saurus_oldblood_on_carnosaur",
+      "name": "Scourge of Ghyran Saurus Oldblood on Carnosaur",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "lord_kroak",
+      "name": "Lord Kroak",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": 4,
+      "weapons": []
+    },
+    {
+      "id": "spawn_of_chotec",
+      "name": "Spawn of Chotec",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "terrawings",
+      "name": "Terrawings",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "aggradon_lancers",
+      "name": "Aggradon Lancers",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "raptadon_chargers",
+      "name": "Raptadon Chargers",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "raptadon_hunters",
+      "name": "Raptadon Hunters",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ripperdactyl_riders",
+      "name": "Ripperdactyl Riders",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "ripperdactyl_riders_2_models",
+      "name": "Ripperdactyl Riders (2 models)",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "terradon_riders",
+      "name": "Terradon Riders",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "terradon_riders_2_models",
+      "name": "Terradon Riders (2 models)",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "hunters_of_huanchi_with_dartpipes",
+      "name": "Hunters of Huanchi with Dartpipes",
+      "faction": "Seraphon",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "hunters_of_huanchi_with_starstone_bolas",
+      "name": "Hunters of Huanchi with Starstone Bolas",
+      "faction": "Seraphon",
+      "save": 6,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "kroxigor",
+      "name": "Kroxigor",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "kroxigor_warspawned",
+      "name": "Kroxigor Warspawned",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_guard",
+      "name": "Saurus Guard",
+      "faction": "Seraphon",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "saurus_warriors",
+      "name": "Saurus Warriors",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "skinks",
+      "name": "Skinks",
+      "faction": "Seraphon",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_jaws_of_itzl",
+      "name": "The Jaws of Itzl",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "the_starblood_stalkers",
+      "name": "The Starblood Stalkers",
+      "faction": "Seraphon",
+      "save": 6,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bastiladon_with_ark_of_sotek",
+      "name": "Bastiladon with Ark of Sotek",
+      "faction": "Seraphon",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "bastiladon_with_solar_engine",
+      "name": "Bastiladon with Solar Engine",
+      "faction": "Seraphon",
+      "save": 2,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "engine_of_the_gods",
+      "name": "Engine of the Gods",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "stegadon",
+      "name": "Stegadon",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "realmshaper_engine",
+      "name": "Realmshaper Engine",
+      "faction": "Seraphon",
+      "save": 4,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Seraphon",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": 5,
+      "weapons": []
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Seraphon",
+      "save": 3,
+      "ward": null,
+      "weapons": []
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Seraphon",
+      "save": 5,
+      "ward": 3,
+      "weapons": []
+    }
+  ]
+}

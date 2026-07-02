@@ -27,7 +27,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Daemonic Mount's Mighty Hooves",
+          "name": "Daemonic Mount\u2019s Mighty Hooves",
           "range": null,
           "attack": "3",
           "to_hit": 5,
@@ -64,11 +64,12 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
-          "name": "Karkadrak's Claws and Horn",
+          "name": "Karkadrak\u2019s Claws and Horn",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -95,11 +96,12 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
-          "name": "Warsteed's Hooves",
+          "name": "Warsteed\u2019s Hooves",
           "range": null,
           "attack": "2",
           "to_hit": 5,
@@ -118,7 +120,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Drakocephalus's Fangs",
+          "name": "Drakocephalus\u2019s Fangs",
           "range": null,
           "attack": "3",
           "to_hit": 4,
@@ -155,11 +157,12 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
-          "name": "Disc's Teeth and Horns",
+          "name": "Disc\u2019s Teeth and Horns",
           "range": null,
           "attack": "2",
           "to_hit": 4,
@@ -188,7 +191,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Singri's Warbow",
+          "name": "Singri\u2019s Warbow",
           "range": "18\"",
           "attack": "2",
           "to_hit": 3,
@@ -200,7 +203,7 @@
           }
         },
         {
-          "name": "Warsteed's Hooves",
+          "name": "Warsteed\u2019s Hooves",
           "range": null,
           "attack": "2",
           "to_hit": 5,
@@ -237,7 +240,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -277,7 +281,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -298,7 +303,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -319,7 +325,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -359,7 +366,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
@@ -390,7 +398,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -440,7 +449,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -453,7 +463,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Thanatorg's Claws and Fangs",
+          "name": "The Thanatorg\u2019s Claws and Fangs",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -482,7 +492,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Dorghar's Heads",
+          "name": "Dorghar\u2019s Heads",
           "range": null,
           "attack": "3",
           "to_hit": 3,
@@ -492,7 +502,7 @@
           "crit_hit": null
         },
         {
-          "name": "Dorghar's Claws and Tails",
+          "name": "Dorghar\u2019s Claws and Tails",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -515,7 +525,7 @@
     },
     {
       "id": "be_lakor_the_dark_master",
-      "name": "Be'lakor the Dark Master",
+      "name": "Be\u2019lakor the Dark Master",
       "faction": "Slaves to Darkness",
       "save": 4,
       "ward": 6,
@@ -552,7 +562,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "Gorbolga the Accurs'd",
+          "name": "Gorbolga the Accurs\u2019d",
           "range": null,
           "attack": "5",
           "to_hit": 3,
@@ -562,7 +572,7 @@
           "crit_hit": null
         },
         {
-          "name": "The Thanatorg's Claws and Fangs",
+          "name": "The Thanatorg\u2019s Claws and Fangs",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -589,11 +599,12 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
-          "name": "Manticore's Claws and Fangs",
+          "name": "Manticore\u2019s Claws and Fangs",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -612,7 +623,7 @@
       "ward": null,
       "weapons": [
         {
-          "name": "Manticore's Claws and Fangs",
+          "name": "Manticore\u2019s Claws and Fangs",
           "range": null,
           "attack": "6",
           "to_hit": 4,
@@ -768,7 +779,7 @@
           "crit_hit": null
         },
         {
-          "name": "Warsteed's Hooves",
+          "name": "Warsteed\u2019s Hooves",
           "range": null,
           "attack": "2",
           "to_hit": 5,
@@ -817,7 +828,7 @@
           "crit_hit": null
         },
         {
-          "name": "Warsteed's Hooves",
+          "name": "Warsteed\u2019s Hooves",
           "range": null,
           "attack": "2",
           "to_hit": 5,
@@ -844,11 +855,12 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         },
         {
-          "name": "Steed's Tearing Fangs",
+          "name": "Steed\u2019s Tearing Fangs",
           "range": null,
           "attack": "3",
           "to_hit": 4,
@@ -867,7 +879,7 @@
       "ward": 6,
       "weapons": [
         {
-          "name": "Juggernaut's Brazen Hooves",
+          "name": "Juggernaut\u2019s Brazen Hooves",
           "range": null,
           "attack": "2",
           "to_hit": 4,
@@ -885,7 +897,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -906,7 +919,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1005,7 +1019,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1055,7 +1070,8 @@
           "rend": 0,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1076,7 +1092,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1169,7 +1186,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1234,7 +1252,7 @@
     },
     {
       "id": "khagra_s_ravagers",
-      "name": "Khagra's Ravagers",
+      "name": "Khagra\u2019s Ravagers",
       "faction": "Slaves to Darkness",
       "save": 3,
       "ward": null,
@@ -1317,7 +1335,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1360,7 +1379,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1381,7 +1401,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1592,7 +1613,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": {
-            "type": "mortal_wounds"
+            "type": "mortal_wounds",
+            "value": null
           }
         }
       ]
@@ -1625,7 +1647,7 @@
           "crit_hit": null
         },
         {
-          "name": "Chaos Steeds' Trampling Hooves",
+          "name": "Chaos Steeds\u2019 Trampling Hooves",
           "range": null,
           "attack": "4",
           "to_hit": 5,
@@ -1684,7 +1706,7 @@
           "crit_hit": null
         },
         {
-          "name": "Gorebeast's Crushing Fists",
+          "name": "Gorebeast\u2019s Crushing Fists",
           "range": null,
           "attack": "4",
           "to_hit": 4,
@@ -1713,7 +1735,7 @@
           "crit_hit": null
         },
         {
-          "name": "Steeds' Poisoned Tongues",
+          "name": "Steeds\u2019 Poisoned Tongues",
           "range": null,
           "attack": "4",
           "to_hit": 3,
@@ -1808,7 +1830,7 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Trickster's Staff",
+          "name": "The Trickster\u2019s Staff",
           "range": null,
           "attack": "3",
           "to_hit": 3,

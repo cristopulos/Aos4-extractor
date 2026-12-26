@@ -2,7 +2,7 @@
 """Download Wahapedia AoS4 warscroll HTML files for factions listed in factions.toml.
 
 Reads factions.toml, fetches `https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html`
-for each faction where done=false, and saves to samples/sources/<slug>.html.
+for each faction without local HTML, and saves to samples/sources/<slug>.html.
 
 Features:
   - Polite 2-second delay between requests
@@ -19,6 +19,7 @@ Requires Python 3.11+ (stdlib tomllib, urllib).
 from __future__ import annotations
 
 import os
+import re
 import sys
 import time
 import json
@@ -39,6 +40,8 @@ USER_AGENT = (
 DELAY_SECONDS = 2.0
 MAX_RETRIES = 3
 BACKOFF_BASE = 2.0  # seconds, doubled each retry
+# Reprints units from other Chaos factions, see factions.toml.
+IGNORED_SLUGS = {"legion-of-the-first-prince"}
 
 
 def load_factions() -> list[dict]:
@@ -87,8 +90,13 @@ def download_one(slug: str, output_path: str, force: bool = False) -> bool:
                         time.sleep(BACKOFF_BASE * (2 ** (attempt - 1)))
                     continue
                 html = resp.read()
-                with open(output_path, "wb") as f:
+                if b"datasheet" not in html:
+                    print(f"  FAIL  {slug:30s} response is not a warscroll page", file=sys.stderr)
+                    return False
+                tmp_path = output_path + ".tmp"
+                with open(tmp_path, "wb") as f:
                     f.write(html)
+                os.replace(tmp_path, output_path)
                 size_kb = len(html) / 1024
                 print(f"  OK    {slug:30s} ({size_kb:.0f} KB)")
                 return True
@@ -131,17 +139,12 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
             print(f"Error: slug '{slug_filter}' not found in factions.toml", file=sys.stderr)
             return 1
 
-    # Filter to pending (done=false) unless a specific slug is given
-    if slug_filter:
-        pending = targets
-    else:
-        pending = [f for f in targets if not f.get("done", False)]
-
+    pending = [f for f in targets if f.get("page", True)]
     if not pending:
-        print("No pending factions to download (all done=true).")
+        print("Nothing to download (page = false in factions.toml).")
         return 0
 
-    print(f"Downloading {len(pending)} faction(s) from Wahapedia...")
+    print(f"Checking {len(pending)} faction(s) from Wahapedia...")
     print(f"  Base URL: {BASE_URL.format(slug='<slug>')}")
     print(f"  Delay: {DELAY_SECONDS}s between requests")
     print()
@@ -150,7 +153,7 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
     failures = 0
     skipped = 0
 
-    for i, fc in enumerate(pending):
+    for fc in pending:
         slug = fc["slug"]
         html_file = fc.get("html_file") or f"{slug}.html"
         output_path = os.path.join(SOURCES_DIR, html_file)
@@ -163,7 +166,7 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
             continue
 
         # Polite delay between requests (skip on first)
-        if i > 0:
+        if successes or failures:
             time.sleep(DELAY_SECONDS)
 
         success = download_one(slug, output_path, force=force)
@@ -176,6 +179,10 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
 
     save_state(state)
 
+    unlisted = unlisted_factions(factions)
+    if unlisted:
+        print(f"\n  WARNING: on Wahapedia but not in factions.toml: {', '.join(unlisted)}", file=sys.stderr)
+
     print()
     print(f"Download complete: {successes} ok, {skipped} skipped, {failures} failed")
     if failures:
@@ -185,10 +192,21 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
     return 0
 
 
+def unlisted_factions(factions: list[dict]) -> list[str]:
+    """Faction slugs linked from downloaded pages but absent from factions.toml."""
+    linked: set[str] = set()
+    for fname in os.listdir(SOURCES_DIR):
+        if fname.endswith(".html"):
+            with open(os.path.join(SOURCES_DIR, fname), encoding="utf-8") as f:
+                linked.update(re.findall(r"/aos4/factions/([a-z0-9-]+)", f.read()))
+    return sorted(linked - {f["slug"] for f in factions} - IGNORED_SLUGS)
+
+
 def run_retry_failed(factions: list[dict]) -> int:
     """Re-download factions that previously failed."""
     state = load_state()
     failed_slugs = [s for s, v in state.items() if v.get("status") == "failed"]
+    html_files = {f["slug"]: f.get("html_file") or f"{f['slug']}.html" for f in factions}
     if not failed_slugs:
         print("No previously failed downloads to retry.")
         return 0
@@ -198,7 +216,7 @@ def run_retry_failed(factions: list[dict]) -> int:
     failures = 0
 
     for i, slug in enumerate(failed_slugs):
-        html_file = f"{slug}.html"
+        html_file = html_files.get(slug, f"{slug}.html")
         output_path = os.path.join(SOURCES_DIR, html_file)
         if i > 0:
             time.sleep(DELAY_SECONDS)
@@ -240,7 +258,7 @@ def main():
         elif arg in ("-h", "--help"):
             print(f"Usage: {sys.argv[0]} [--all] [--force] [--slug <slug>] [--retry-failed]")
             print()
-            print("  --all            Download all pending factions (default)")
+            print("  --all            Download every faction without local HTML (default)")
             print("  --force          Re-download even if file exists")
             print("  --slug <slug>    Download a single faction")
             print("  --retry-failed   Re-try factions that previously failed")

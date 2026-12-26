@@ -6,7 +6,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gory Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "abhorrant_cardinal",
@@ -14,7 +26,19 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cursed Crosier",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "abhorrant_ghoul_king",
@@ -22,7 +46,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bloodstained Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "abhorrant_gorewarden",
@@ -30,7 +66,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gory Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_haunter_courtier",
@@ -38,7 +86,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Massive Bone Club and Rancid Talons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_infernal_courtier",
@@ -46,7 +106,30 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Piercing Death Screech",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Skewering Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grand_justice_gormayne",
@@ -54,7 +137,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gore-streaked Gavel",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "high_falconer_felgryn",
@@ -62,7 +157,30 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Carrion Flock",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Filthy Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "marrowscroll_herald",
@@ -70,7 +188,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bone Scythe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "royal_decapitator",
@@ -78,7 +208,39 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Headsman\u2019s Axe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_royal_decapitator",
+      "name": "Scourge of Aqshy Royal Decapitator",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Headsman\u2019s Axe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_abhorrant_ghoul_king",
@@ -86,7 +248,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blood-stained Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_abhorrant_gorewarden",
@@ -94,7 +268,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gory Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_ghast_courtier",
@@ -102,7 +288,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bone Club and Filthy Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "abhorrant_ghoul_king_on_royal_terrorgheist",
@@ -110,7 +308,58 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Death Shriek",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Gory Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Terrorgheist\u2019s Fanged Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        },
+        {
+          "name": "Terrorgheist\u2019s Skeletal Talons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "abhorrant_ghoul_king_on_royal_zombie_dragon",
@@ -118,7 +367,56 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Baneful Breath",
+          "range": "10\"",
+          "attack": "D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Gory Talons and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Draconic Jaws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
+        },
+        {
+          "name": "Draconic Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "nagash_supreme_lord_of_the_undead",
@@ -126,7 +424,30 @@
       "faction": "Flesh-eater Courts",
       "save": 3,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Alakanash, the Staff of Power",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Zefet-nebtar, the Mortis Blade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "ushoran_mortarch_of_delusion",
@@ -134,7 +455,30 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sceptre of the Carrion King",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Monstrous Talons",
+          "range": null,
+          "attack": "8",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "varghulf_courtier",
@@ -142,7 +486,61 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Immense Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Dagger-like Fangs",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_varghulf_courtier",
+      "name": "Scourge of Aqshy Varghulf Courtier",
+      "faction": "Flesh-eater Courts",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Immense Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Dagger-like Fangs",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "morbheg_knights",
@@ -150,7 +548,30 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Nightshrieker\u2019s Claws and Teeth",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Grisly Lance",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_flayers",
@@ -158,7 +579,30 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Death Scream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Piercing Talons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_flayers_2_models",
@@ -166,7 +610,30 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Death Scream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Piercing Talons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_ghouls",
@@ -174,7 +641,21 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sharpened Teeth and Filthy Claws",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_horrors",
@@ -182,7 +663,21 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Club and Septic Talons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "crypt_horrors_2_models",
@@ -190,7 +685,21 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Club and Septic Talons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "cryptguard",
@@ -198,7 +707,21 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cursed Weapon",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "royal_beastflayers",
@@ -206,7 +729,19 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Beastflayer Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_grymwatch",
@@ -214,7 +749,34 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Knightly Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Great Halberd",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_skinnerkin",
@@ -222,7 +784,21 @@
       "faction": "Flesh-eater Courts",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Butchering Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "royal_terrorgheist",
@@ -230,7 +806,47 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Death Shriek",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Fanged Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        },
+        {
+          "name": "Skeletal Talons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "royal_zombie_dragon",
@@ -238,7 +854,45 @@
       "faction": "Flesh-eater Courts",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Baneful Breath",
+          "range": "10\"",
+          "attack": "D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Draconic Jaws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
+        },
+        {
+          "name": "Draconic Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "charnel_throne",
@@ -270,7 +924,21 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Corpsemare Trample",
+          "range": null,
+          "attack": "6",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -278,7 +946,41 @@
       "faction": "Flesh-eater Courts",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -286,7 +988,19 @@
       "faction": "Flesh-eater Courts",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -294,7 +1008,52 @@
       "faction": "Flesh-eater Courts",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

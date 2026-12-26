@@ -6,7 +6,44 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Daemonbane",
+          "range": null,
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Lyrior\u2019s Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Farael\u2019s Horns and Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "vanari_lord_regent_on_lightcourser",
@@ -14,7 +51,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Regent\u2019s Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Lightcourser\u2019s Horns and Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "alarith_stonemage",
@@ -22,7 +85,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Staff of the High Peaks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "ellania_and_ellathor_eclipsian_warsages",
@@ -30,7 +105,43 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blazing Sunbolt",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Altairi",
+          "range": null,
+          "attack": "5",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Dianaer",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hurakan_windmage",
@@ -38,7 +149,30 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Windblast Vortex",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Aspiragillum",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scinari_calligrave",
@@ -46,7 +180,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Calligrave Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scinari_cathallar",
@@ -54,7 +200,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Despairing Touch",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scinari_enlightener",
@@ -62,7 +220,30 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Crescent Staff",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Enlightener Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scinari_loreseeker",
@@ -70,7 +251,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Eclipsian Staff",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Loreseeker Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_light_of_eltharion",
@@ -78,7 +285,43 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": 4,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Searing Darts of Light",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Fangsword of Eltharion",
+          "range": null,
+          "attack": "5",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -3,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Celennari Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_bannerblade",
@@ -86,7 +329,22 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bannerblade\u2019s Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_lord_regent",
@@ -94,7 +352,22 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Regent\u2019s Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_alarith_stonemage",
@@ -102,7 +375,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Staff of the High Peaks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_scinari_loreseeker",
@@ -110,7 +395,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Eclipsian Staff",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Loreseeker Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_the_light_of_eltharion",
@@ -118,7 +429,43 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": 4,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Searing Darts of Light",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Fangsword of Eltharion",
+          "range": null,
+          "attack": "5",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -3,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Celennari Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_vanari_bannerblade",
@@ -126,15 +473,22 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "thyrielle_s_zephyrites",
-      "name": "Thyrielle\u2019s Zephyrites",
-      "faction": "Lumineth Realm-lords",
-      "save": 5,
-      "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bannerblade\u2019s Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "archmage_teclis_and_celennar_spirit_of_hysh",
@@ -142,7 +496,44 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Lunar Staff",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Sword of Teclis",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Celennar\u2019s Moonbright Talons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "avalenor_the_stoneheart_king",
@@ -150,7 +541,30 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Geomantic Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Firestealer Hammers",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "sevireth_lord_of_the_seventh_wind",
@@ -158,7 +572,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Enathrai, the Howling Death",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -3,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Swirling Shards",
+          "range": null,
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hurakan_windchargers",
@@ -166,7 +606,43 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Windcharger Bow",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Windcharger Blade",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Treerunner\u2019s Claws",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "vanari_dawnriders",
@@ -174,7 +650,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Dawnrider Lance and Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Stallion\u2019s Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "alarith_stoneguard",
@@ -182,7 +684,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Stoneguard Hammers",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_auralan_sentinels",
@@ -190,7 +704,32 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Auralan Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Sentinel Blade",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_auralan_wardens",
@@ -198,7 +737,22 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Warden Pike and Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_bladelords",
@@ -206,7 +760,22 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sunmetal Blade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "ydrilan_riverblades",
@@ -214,7 +783,30 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ythara Darts",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Ydrilan Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "myari_s_purifiers",
@@ -222,7 +814,76 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Auralan Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Purifier Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "thyrielle_s_zephyrites",
+      "name": "Thyrielle\u2019s Zephyrites",
+      "faction": "Lumineth Realm-lords",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Slipstream Bow",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Windblast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Zephyrite Weapons",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "alarith_spirit_of_the_mountain",
@@ -230,7 +891,30 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Geomantic Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Stoneheart Worldhammer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hurakan_spirit_of_the_wind",
@@ -238,7 +922,33 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bow of the Wind\u2019s Vengeance",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Swirling Shards",
+          "range": null,
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vanari_starshard_ballista",
@@ -246,7 +956,32 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Starshard Bolts",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Arming Swords",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "shrine_luminor",
@@ -262,7 +997,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Crackling Energy",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "rune_of_petrification",
@@ -286,7 +1033,41 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -294,7 +1075,19 @@
       "faction": "Lumineth Realm-lords",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -302,15 +1095,52 @@
       "faction": "Lumineth Realm-lords",
       "save": 3,
       "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "gotrek_gurnisson",
-      "name": "Gotrek Gurnisson",
-      "faction": "Lumineth Realm-lords",
-      "save": 5,
-      "ward": 3,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

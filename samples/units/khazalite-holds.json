@@ -1,0 +1,1264 @@
+{
+  "units": [
+    {
+      "id": "auric_flamekeeper",
+      "name": "Auric Flamekeeper",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Brazier Axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_runefather",
+      "name": "Auric Runefather",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_runesmiter",
+      "name": "Auric Runesmiter",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Latch-axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_runeson",
+      "name": "Auric Runeson",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gotrek_gurnisson",
+      "name": "Gotrek Gurnisson",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 3,
+      "weapons": [
+        {
+          "name": "Zangrom-Thaz",
+          "range": null,
+          "attack": "8",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "grimhold_exile",
+      "name": "Grimhold Exile",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fyre-rune Hammers",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "hjulda_drakkblud",
+      "name": "Hjulda Drakkblud",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Azangrom",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "ormyr_and_ashtongue",
+      "name": "Ormyr and Ashtongue",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Ormyr\u2019s Double-bladed Axe and Punchblade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Ashtongue\u2019s Maw and Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "runewright",
+      "name": "Runewright",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Runic Forgehammers",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "thrynn",
+      "name": "Thrynn",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Grudgehammer and Runic Axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_runemaster",
+      "name": "Auric Runemaster",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Brazier Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "battlesmith",
+      "name": "Battlesmith",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Ancestral Battle-axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "doomseeker",
+      "name": "Doomseeker",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Doomseeker Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "grimwrath_berzerker",
+      "name": "Grimwrath Berzerker",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fyrestorm Greataxe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "grombrindal_the_white_dwarf",
+      "name": "Grombrindal, The White Dwarf",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 3,
+      "weapons": [
+        {
+          "name": "Rune Axe of Grimnir",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_runefather_on_magmadroth",
+      "name": "Auric Runefather on Magmadroth",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Maw, Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "auric_runesmiter_on_magmadroth",
+      "name": "Auric Runesmiter on Magmadroth",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Latch-axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Maw, Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "auric_runeson_on_magmadroth",
+      "name": "Auric Runeson on Magmadroth",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Maw, Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_auric_runeson_on_magmadroth",
+      "name": "Scourge of Aqshy Auric Runeson on Magmadroth",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_auric_runeson_on_magmadroth",
+      "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "high_kyng_valankrom",
+      "name": "High Kyng Valankrom",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Forge-spark Lightning",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": true
+        },
+        {
+          "name": "Bharadreng",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Karak War Council\u2019s Armoury",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "thrynn_on_war_throne",
+      "name": "Thrynn on War Throne",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Forge-spark Lightning",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": true
+        },
+        {
+          "name": "Thrynn\u2019s Runeweapons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Karak War Council\u2019s Armoury",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "auric_hearthguard",
+      "name": "Auric Hearthguard",
+      "faction": "Khazalite Holds",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Magmapike",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Magmapike",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "clangunners_with_thrundok_rifles",
+      "name": "Clangunners with Thrundok Rifles",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Thrundok Rifle",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rifle Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "clangunners_with_thrundrin_shotcannons",
+      "name": "Clangunners with Thrundrin Shotcannons",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Thrundrin Shotcannon",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Shotcannon Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "clanshields",
+      "name": "Clanshields",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Kromdron Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "hearthguard_berzerkers",
+      "name": "Hearthguard Berzerkers",
+      "faction": "Khazalite Holds",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Broadaxe or Flamestrike Poleaxe",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "valayan_guardians_with_rune_axes_and_shields",
+      "name": "Valayan Guardians with Rune Axes and Shields",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": 4,
+      "weapons": [
+        {
+          "name": "Valayan Rune Axe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "valayan_guardians_with_runic_halberds",
+      "name": "Valayan Guardians with Runic Halberds",
+      "faction": "Khazalite Holds",
+      "save": 4,
+      "ward": 4,
+      "weapons": [
+        {
+          "name": "Valayan Runic Halberd",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "vulkyn_flameseekers",
+      "name": "Vulkyn Flameseekers",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Kyndledroth\u2019s Fangs",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_vulkyn_flameseekers",
+      "name": "Scourge of Aqshy Vulkyn Flameseekers",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Emberteeth",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "vulkite_berzerkers_with_bladed_slingshields",
+      "name": "Vulkite Berzerkers with Bladed Slingshields",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "vulkite_berzerkers_with_fyresteel_weapons",
+      "name": "Vulkite Berzerkers with Fyresteel Weapons",
+      "faction": "Khazalite Holds",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "the_chosen_axes",
+      "name": "The Chosen Axes",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gholems_of_gazul",
+      "name": "Gholems of Gazul",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gazulite Great Hammer",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gholems_of_valaya",
+      "name": "Gholems of Valaya",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Valayan Great Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "oathkeeper_cannon",
+      "name": "Oathkeeper Cannon",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Oathkeeper Shot",
+          "range": "24\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Oathkeeper Crew Tools",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "stonebreaker_mortar",
+      "name": "Stonebreaker Mortar",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Stonebreaker Shot",
+          "range": "30\"",
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Stonebreaker Crew Tools",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "magmic_battleforge",
+      "name": "Magmic Battleforge",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "molten_infernoth",
+      "name": "Molten Infernoth",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Raging Torrents of Lava",
+          "range": "8\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Molten Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "runic_fyrewall",
+      "name": "Runic Fyrewall",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": 6,
+      "weapons": []
+    },
+    {
+      "id": "zharrgron_flame_spitter",
+      "name": "Zharrgron Flame-spitter",
+      "faction": "Khazalite Holds",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Magma Blast",
+          "range": "12\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "mask_of_the_deceiver",
+      "name": "Mask of The Deceiver",
+      "faction": "Khazalite Holds",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Khazalite Holds",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    }
+  ]
+}

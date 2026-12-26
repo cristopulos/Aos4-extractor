@@ -17,7 +17,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Ethereal Steed\u2019s Ghostly Hooves and Teeth",
@@ -29,7 +30,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -50,7 +52,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Kyllaron\u2019s Ghostly Hooves and Teeth",
@@ -62,7 +65,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -83,7 +87,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -104,7 +109,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -125,7 +131,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Talons and Flensing Knives",
@@ -137,7 +144,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -158,7 +166,8 @@
           "damage": "3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -179,7 +188,8 @@
           "damage": "D6",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Staff of Midnight",
@@ -191,7 +201,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -212,7 +223,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -233,7 +245,8 @@
           "damage": "D6",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Culler\u2019s Sickle",
@@ -245,7 +258,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -261,12 +275,13 @@
           "range": null,
           "attack": "3",
           "to_hit": 4,
-          "to_wound": 4,
+          "to_wound": 3,
           "rend": 0,
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -287,7 +302,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -308,7 +324,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -327,7 +344,10 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         },
         {
           "name": "Ancient Chill Dagger",
@@ -339,7 +359,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -360,7 +381,8 @@
           "damage": "3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -379,7 +401,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Alakanash, the Staff of Power",
@@ -389,7 +412,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "D6",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -410,7 +434,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -431,7 +456,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Ethereal Steed\u2019s Ghostly Hooves and Teeth",
@@ -443,7 +469,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -464,7 +491,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         },
         {
           "name": "Spectral Scythe",
@@ -476,7 +504,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -497,7 +526,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -518,7 +548,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Ghastflails",
@@ -530,7 +561,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -551,7 +583,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -572,7 +605,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Wicked Sidearm",
@@ -584,7 +618,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -605,7 +640,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -626,7 +662,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -647,7 +684,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -668,7 +706,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Flaming Weapons",
@@ -680,7 +719,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -701,7 +741,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -718,11 +759,34 @@
           "attack": "2",
           "to_hit": 4,
           "to_wound": 3,
-          "rend": -2,
+          "rend": -1,
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_spirit_hosts",
+      "name": "Scourge of Aqshy Spirit Hosts",
+      "faction": "Nighthaunt",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Spectral Claws and Daggers",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         }
       ]
     },
@@ -743,7 +807,8 @@
           "damage": "D6",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Tool of Judgement",
@@ -753,7 +818,10 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         }
       ]
     },
@@ -772,7 +840,10 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         },
         {
           "name": "Ancient Chill Dagger",
@@ -784,7 +855,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Malignant Weapon",
@@ -796,7 +868,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -817,7 +890,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Relic Bearers\u2019 Claws and Ethereal Steeds\u2019 Hooves",
@@ -829,7 +903,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         },
         {
           "name": "Wraith\u2019s Spectral Weapons",
@@ -841,13 +916,14 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
     {
-      "id": "scourge_of_ghyran_black_coach",
-      "name": "Scourge of Ghyran Black Coach",
+      "id": "scourge_of_aqshy_black_coach",
+      "name": "Scourge of Aqshy Black Coach",
       "faction": "Nighthaunt",
       "save": 5,
       "ward": 5,
@@ -862,7 +938,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Black Coach\u2019s Iron-shod Wheels",
@@ -874,7 +951,43 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_ghyran_black_coach",
+      "name": "Scourge of Ghyran Black Coach",
+      "faction": "Nighthaunt",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Wraiths\u2019 Spectral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Black Coach\u2019s Iron-shod Wheels",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
         }
       ]
     },
@@ -911,7 +1024,8 @@
           "damage": "4",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -922,6 +1036,48 @@
       "save": 4,
       "ward": 6,
       "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Nighthaunt",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -938,7 +1094,61 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Nighthaunt",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     }

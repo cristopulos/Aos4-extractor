@@ -6,7 +6,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Savage Maws and Goreslick Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scyla_anfingrimm",
@@ -14,7 +26,21 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Brutal Fists",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "lord_of_khorne_on_juggernaut",
@@ -22,7 +48,30 @@
       "faction": "Blades of Khorne",
       "save": 2,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wrathforged Axe",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Juggernaut\u2019s Brazen Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "skullmaster_herald_of_khorne",
@@ -30,7 +79,32 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blade of Blood",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Juggernaut\u2019s Brass Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "bloodmaster_herald_of_khorne",
@@ -38,7 +112,21 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blade of Blood",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodsecrator",
@@ -46,7 +134,19 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ensorcelled Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodstoker",
@@ -54,7 +154,19 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Torture Blade and Blood Whip",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "deathbringer",
@@ -62,7 +174,21 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Kingslayer Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mighty_lord_of_khorne",
@@ -70,7 +196,30 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Flesh Hound\u2019s Blood\u2011dark Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Axe of Khorne",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "realmgore_ritualist",
@@ -78,7 +227,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ritual Athame",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "skullgrinder",
@@ -86,7 +247,19 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Brazen Anvil",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "skulltaker",
@@ -94,7 +267,19 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Slayer Sword",
+          "range": null,
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "slaughterpriest",
@@ -102,7 +287,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bloodbathed Weapon",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "khul_ascended",
@@ -110,7 +307,22 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Axe of Khorne",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "korghos_khul",
@@ -118,7 +330,33 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Axe of Khorne",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Grizzlemaw's Blood-dark Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "skarr_bloodwrath",
@@ -126,7 +364,21 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Bloodstorm Blades",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_mighty_lord_of_khorne",
@@ -134,7 +386,30 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Axe of Khorne",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Flesh Hound\u2019s Blood\u2011dark Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "valkia_the_bloody",
@@ -142,7 +417,19 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Slaupnir",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodthirster_of_insensate_rage",
@@ -150,7 +437,19 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Great Axe of Khorne",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodthirster_of_unfettered_fury",
@@ -158,7 +457,30 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Lash of Khorne",
+          "range": "8\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mighty Axe of Khorne",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "skarbrand",
@@ -166,7 +488,33 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Slaughter",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Carnage",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "8",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "wrath_of_khorne_bloodthirster",
@@ -174,7 +522,30 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hellfire Breath",
+          "range": "8\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mighty Axe of Khorne and Bloodflail",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "herald_of_khorne_on_blood_throne",
@@ -182,7 +553,22 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blade of Blood and Hellblades",
+          "range": null,
+          "attack": "7",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "flesh_hounds",
@@ -190,7 +576,19 @@
       "faction": "Blades of Khorne",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blood-dark Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "bloodcrushers",
@@ -198,7 +596,33 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Juggernaut\u2019s Brass Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Bloodcrusher Hellblade",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mighty_skullcrushers",
@@ -206,7 +630,30 @@
       "faction": "Blades of Khorne",
       "save": 2,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gorebathed Glaive or Axe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Juggernaut\u2019s Brazen Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_bloodcrushers",
@@ -214,7 +661,33 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bloodcrusher Hellblade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Juggernaut\u2019s Brass Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "blood_warriors",
@@ -222,7 +695,21 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Goreweapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodletters",
@@ -230,7 +717,22 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hellblade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloodreavers",
@@ -238,7 +740,19 @@
       "faction": "Blades of Khorne",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Reaver Blades and Axes",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "claws_of_karanak",
@@ -246,7 +760,21 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Weapons of the Hunt",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "skullreapers",
@@ -254,7 +782,21 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Daemonforged Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "wrathmongers",
@@ -262,7 +804,21 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wrath-flails",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_blood_warriors",
@@ -270,7 +826,21 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Goreweapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_bloodletters",
@@ -278,7 +848,22 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hellblade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "garrek_s_reavers",
@@ -286,7 +871,19 @@
       "faction": "Blades of Khorne",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Reaver Blades and Axes",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gorechosen_of_dromm",
@@ -294,7 +891,22 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Weapons of Wrath",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kamandora_s_blades",
@@ -302,7 +914,19 @@
       "faction": "Blades of Khorne",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bloodied Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "magore_s_fiends",
@@ -310,7 +934,30 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Goreaxe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Blood-dark Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "khorgorath",
@@ -318,7 +965,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Claws and Fangs",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "skull_cannon",
@@ -326,7 +985,44 @@
       "faction": "Blades of Khorne",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Burning Skulls",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Gnashing Maw",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Hellblades",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "skull_altar",
@@ -350,7 +1046,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Stream of Molten Blood",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "wrath_axe",
@@ -358,7 +1066,19 @@
       "faction": "Blades of Khorne",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wrath-axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -366,7 +1086,41 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -374,7 +1128,52 @@
       "faction": "Blades of Khorne",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

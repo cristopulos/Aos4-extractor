@@ -12,7 +12,7 @@ This document defines the exact JSON schema used by the application to load unit
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `id` | `string` | Yes | Unique lowercase snake_case identifier. Example: `clawlord_on_gnawbeast` |
+| `id` | `string` | Yes | Unique lowercase snake_case identifier. Example: `clawlord_on_gnaw_beast` |
 | `name` | `string` | Yes | Human-readable unit name. Example: `Clawlord on Gnaw-beast` |
 | `faction` | `string` | Yes | Faction name. Example: `Skaven`, `Nighthaunt`. This value comes from the `name` field in `factions.toml` — not from the HTML filename. |
 | `save` | `integer` | Yes | Save characteristic as a number (strip the `+`). Example: `4` for `4+` |
@@ -26,7 +26,7 @@ This document defines the exact JSON schema used by the application to load unit
 3. Trim leading/trailing underscores
 
 Examples:
-- `Clawlord on Gnaw-beast` → `clawlord_on_gnawbeast`
+- `Clawlord on Gnaw-beast` → `clawlord_on_gnaw_beast`
 - `Kelthannor, the Forest Prince` → `kelthannor_the_forest_prince`
 - `Killaboss' Boss-stikka` → `killaboss_boss_stikka`
 - `Brokk Grungsson, Lord-Magnate of Barak-Nar` → `brokk_grungsson_lord_magnate_of_barak_nar`
@@ -43,6 +43,7 @@ Examples:
 | `rend` | `integer` | Yes | Rend value. **Must be negative or zero.** `-1`, `-2`, `0`. `0` means no rend. |
 | `damage` | `string` | Yes | Damage as a dice expression or number. Examples: `"1"`, `"D3"`, `"D6"`, `"D3+3"` |
 | `crit_hit` | `CritHit \| null` | Yes | Critical hit effect, or `null` if none/not mentioned |
+| `companion` | `boolean` | No | `true` if the weapon has the Companion ability, so friendly bonuses skip it. Missing means `false` |
 
 ### `crit_hit` Object
 
@@ -50,7 +51,7 @@ Examples:
 |--------|-------------------|-------------|
 | `"auto_wound"` | None | Critical hit (6) auto-wounds |
 | `"extra_hit"` | None | Critical hit (6) counts as 2 hits |
-| `"mortal_wounds"` | `value: string \| null` | Critical hit (6) deals mortal wounds instead of normal damage. `value` is a dice expression (e.g., `"D6"`, `"2"`). Use `null` for a crit that bypasses wound/save but deals no bonus damage. |
+| `"mortal_wounds"` | None | Critical hit (6) deals the weapon's damage as mortal damage, skipping wound and save. A legacy `value` field is ignored. |
 
 ## Complete Example
 
@@ -58,7 +59,7 @@ Examples:
 {
   "units": [
     {
-      "id": "clawlord_on_gnawbeast",
+      "id": "clawlord_on_gnaw_beast",
       "name": "Clawlord on Gnaw-beast",
       "faction": "Skaven",
       "save": 4,
@@ -72,7 +73,8 @@ Examples:
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warpforged Halberd",
@@ -82,7 +84,8 @@ Examples:
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gnaw-beast's Chisel Fangs",
@@ -92,7 +95,8 @@ Examples:
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -111,7 +115,8 @@ Examples:
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     }
@@ -154,6 +159,6 @@ Before submitting a converted faction JSON:
 - [ ] `ward` is either an integer between 2 and 7, or `null`
 - [ ] Every weapon has `name`, `range`, `attack`, `to_hit`, `to_wound`, `rend`, `damage`, `crit_hit`
 - [ ] `rend` is 0 or a negative integer
-- [ ] `attack` and `damage` are strings (even plain numbers like `"1"`)
+- [ ] `attack` and `damage` are strings holding a number or a D3/D6 expression (`"1"`, `"2D6"`, `"D3+3"`)
 - [ ] `range` is either a string or `null`
 - [ ] The top-level object is `{ "units": [ ... ] }`

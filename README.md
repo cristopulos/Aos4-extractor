@@ -4,10 +4,10 @@ Standalone extraction pipeline for converting Wahapedia HTML warscroll pages int
 
 ## What's inside
 
-- **`factions.toml`** — Single source of truth: lists all factions with slug, display name, grand alliance, and done-status. Adding a faction = adding one block.
+- **`factions.toml`** — Single source of truth: lists all factions with slug, display name, and grand alliance. Adding a faction = adding one block.
 - **`src/scrape_faction.py`** — Python script (BeautifulSoup) that parses Wahapedia HTML into per-faction intermediate JSON. Supports single-file, batch (`--all`), and validation (`--validate`) modes.
-- **`src/download_sources.py`** — Automated HTTP downloader. Fetches Wahapedia warscroll HTML for all pending factions with polite delays and retry logic.
-- **`src/run_pipeline.py`** — One-command orchestrator: download → clean → scrape → validate → merge → deploy.
+- **`src/download_sources.py`** — Automated HTTP downloader. Fetches Wahapedia warscroll HTML for every faction without local HTML, with polite delays and retry logic.
+- **`src/run_pipeline.py`** — One-command orchestrator: download → scrape → validate → merge → compare → deploy → verify.
 - **`src/convert/`** — Rust CLI tool that merges all intermediate JSON files into a single `units.json` with per-faction summary output.
 - **`docs/SCHEMA.md`** — JSON schema reference for unit and weapon data.
 - **`samples/units/`** — Intermediate JSON outputs (one file per faction, slug-named).
@@ -29,29 +29,37 @@ From the `aos4-extractor/` directory:
 python3 src/run_pipeline.py
 ```
 
-This runs the full pipeline:
-1. **Download** HTML for all pending factions from Wahapedia
-2. **Clean** the intermediate JSON directory (prevents old/new filename mixing)
-3. **Scrape** each HTML file into intermediate JSON
-4. **Validate** all intermediates against the schema
-5. **Merge** all intermediates into a single `units.json`
-6. **Deploy** the merged file to the app's `resources/units.json`
-7. **Verify** by running `cargo test` in the app
+After a new battlescroll or battletome, re-download every page first:
+
+```bash
+python3 src/run_pipeline.py --refresh
+```
+
+Steps:
+1. **Download** pages that are missing locally (all of them with `--refresh`)
+2. **Scrape** each page into `samples/units/<slug>.json`
+3. **Validate** stats, dice expressions, and that most units in a faction have weapons
+4. **Merge** everything into a single `units.json`
+5. **Compare** with the app's current data: lists added, removed and changed units
+6. **Deploy** to the app's `resources/units.json`
+7. **Verify** with `cargo test` in the app, restoring the previous data on failure
+
+The run stops at the first failed step with a non-zero exit code, and the app keeps its current data. It also stops if a faction loses more than 20% of its units or weapons.
 
 ### Common Options
 
 ```bash
-# Skip download (use existing HTML files in samples/sources/)
-python3 src/run_pipeline.py --skip-download
+python3 src/run_pipeline.py --skip-deploy      # preview the changes only
+python3 src/run_pipeline.py --skip-download    # offline, cached pages only
+python3 src/run_pipeline.py --validate-only    # stop after validation
+python3 src/run_pipeline.py --allow-shrink     # accept a large, real loss of units
+python3 src/run_pipeline.py --app-root <path>  # app is not in ../
+```
 
-# Skip deploy (leave merged JSON in aos4-extractor/units.json)
-python3 src/run_pipeline.py --skip-deploy
+### Tests
 
-# Scrape + validate only, no merge/deploy
-python3 src/run_pipeline.py --validate-only
-
-# Override app root directory
-python3 src/run_pipeline.py --app-root /path/to/Rolling\ tool
+```bash
+python3 -m unittest discover tests
 ```
 
 ## Adding a New Faction
@@ -62,11 +70,12 @@ python3 src/run_pipeline.py --app-root /path/to/Rolling\ tool
    slug = "new-faction-slug"
    name = "New Faction Name"
    alliance = "Order"
-   done = false
    ```
 2. Run `python3 src/run_pipeline.py`
-3. Review the output for warnings (0-unit factions, stat fallbacks)
-4. Done.
+3. Review the listed changes and any skipped weapons.
+
+The downloader warns about factions that Wahapedia links to but `factions.toml` lacks.
+Set `page = false` for entries without a Wahapedia page; their JSON in `samples/units/` is kept as is.
 
 The `slug` must match the Wahapedia URL slug: `https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html`
 
@@ -75,7 +84,7 @@ The `slug` must match the Wahapedia URL slug: `https://wahapedia.ru/aos4/faction
 ### Download HTML sources
 
 ```bash
-# All pending factions
+# All factions without local HTML
 python3 src/download_sources.py --all
 
 # Single faction
@@ -118,11 +127,11 @@ The merger:
 - Validates each file against the shared `Unit`/`Weapon` models
 - Warns on out-of-range stats (to_hit/to_wound outside 2-6, positive rend, invalid save/ward)
 - Sorts files alphabetically
-- Detects and renames duplicate IDs (`u1` → `u1_2`)
+- Renames duplicate IDs (`u1` → `u1_2`), e.g. for units shared by several factions
 
 ## Factions
 
-See `factions.toml` for the complete list. Currently 28 factions tracked (legion-of-the-first-prince excluded as it reprints duplicates from parent Chaos factions).
+See `factions.toml` for the complete list. Currently 29 factions tracked (legion-of-the-first-prince excluded as it reprints duplicates from parent Chaos factions).
 
 ## JSON Schema
 

@@ -58,8 +58,8 @@ class FactionConfig:
     slug: str
     name: str
     alliance: str
-    done: bool
     html_file: str = ""
+    page: bool = True
 
     @property
     def source_html_path(self) -> str:
@@ -97,8 +97,8 @@ def load_factions() -> list[FactionConfig]:
                 slug=entry["slug"],
                 name=entry["name"],
                 alliance=entry["alliance"],
-                done=entry.get("done", False),
                 html_file=entry.get("html_file", ""),
+                page=entry.get("page", True),
             )
         )
     return factions
@@ -187,6 +187,10 @@ def parse_crit(name_text: str) -> dict | None:
     return None
 
 
+def is_companion(name_text: str) -> bool:
+    return any("companion" in tags.lower() for tags in re.findall(r"\[(.*?)\]", name_text))
+
+
 # Known weapon overrides for weapons whose stats are described in an ability
 # block rather than the stat table (colspan "See below" pattern).
 # Keyed by weapon name; each value is a dict of stat overrides.
@@ -216,6 +220,7 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
     name_text = name_td.get_text(separator=" ", strip=True)
     weapon_name = re.sub(r"\s*\[.*?\]\s*", "", name_text).strip()
     crit = parse_crit(name_text)
+    companion = is_companion(name_text)
 
     stat_cells = stats_row.find_all("td", recursive=False)
     cell_texts = [cell.get_text(separator=" ", strip=True) for cell in stat_cells]
@@ -235,6 +240,7 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
             "rend": override.get("rend", 0),
             "damage": override.get("damage", "1"),
             "crit_hit": crit,
+            "companion": companion,
         }
         return result
 
@@ -287,6 +293,7 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
         "rend": rend_val,
         "damage": damage,
         "crit_hit": crit,
+        "companion": companion,
     }
 
 
@@ -295,18 +302,24 @@ def extract_weapons(datasheet, report: ScrapeReport) -> list[dict]:
     tables = datasheet.find_all("table", class_="wTable")
     for table in tables:
         current_type = None
-        for tbody in table.find_all("tbody", recursive=False):
-            header_row = tbody.find("tr", class_=lambda c: c and "wsHeaderRow" in c)
-            if header_row:
-                header_text = header_row.get_text(separator=" ", strip=True)
-                if "RANGED" in header_text.upper():
+        # Raw Wahapedia HTML puts header rows directly under <table>, while a
+        # browser-saved page wraps them in <tbody>. Accept both layouts.
+        for block in table.find_all(["tr", "tbody"], recursive=False):
+            header_row = (
+                block
+                if block.name == "tr"
+                else block.find("tr", class_="wsHeaderRow", recursive=False)
+            )
+            if header_row and "wsHeaderRow" in header_row.get("class", []):
+                header_text = header_row.get_text(separator=" ", strip=True).upper()
+                if "RANGED" in header_text:
                     current_type = "ranged"
-                elif "MELEE" in header_text.upper():
+                elif "MELEE" in header_text:
                     current_type = "melee"
                 continue
-            if current_type is None:
+            if block.name != "tbody" or current_type is None:
                 continue
-            weapon = parse_weapon_data_tbody(tbody, current_type, report)
+            weapon = parse_weapon_data_tbody(block, current_type, report)
             if weapon:
                 weapons.append(weapon)
     return weapons
@@ -359,10 +372,18 @@ def scrape_faction(fc: FactionConfig) -> ScrapeReport:
     units = parse_html_file(html_path, fc.name, report)
     report.units_extracted = len(units)
 
-    os.makedirs(UNITS_DIR, exist_ok=True)
     out_path = fc.output_json_path
-    with open(out_path, "w", encoding="utf-8") as f:
+    if not units:
+        report.warn(f"no units found, keeping existing {os.path.basename(out_path)}")
+        return report
+
+    # Write beside the target, then rename, so an interrupted run never leaves
+    # a truncated file behind.
+    os.makedirs(UNITS_DIR, exist_ok=True)
+    tmp_path = out_path + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump({"units": units}, f, indent=2)
+    os.replace(tmp_path, out_path)
 
     status = "OK"
     if report.units_dropped_no_save > 0:
@@ -381,6 +402,10 @@ def scrape_faction(fc: FactionConfig) -> ScrapeReport:
 # ---------------------------------------------------------------------------
 
 ID_PATTERN = re.compile(r"^[a-z0-9_]+$")
+# Dice expressions the app can roll. Anything else silently becomes 1 there.
+DICE_PATTERN = re.compile(r"^(\d+|\d*D[36]([+-]\d+)?)$")
+# Terrain and manifestations have no weapons, but most units in a faction do.
+MAX_WEAPONLESS_RATIO = 0.5
 
 
 def validate_intermediate(filepath: str) -> list[str]:
@@ -423,10 +448,18 @@ def validate_intermediate(filepath: str) -> list[str]:
             rend = weapon.get("rend")
             if not isinstance(rend, int) or rend > 0:
                 errors.append(f"{wctx}: rend {rend} must be <= 0")
-            if not isinstance(weapon.get("attack"), str) or not weapon["attack"]:
-                errors.append(f"{wctx}: attack must be non-empty string")
-            if not isinstance(weapon.get("damage"), str) or not weapon["damage"]:
-                errors.append(f"{wctx}: damage must be non-empty string")
+            for wf in ("attack", "damage"):
+                if not DICE_PATTERN.match(str(weapon.get(wf, ""))):
+                    errors.append(f"{wctx}: {wf} {weapon.get(wf)!r} is not a dice expression")
+
+    weaponless = sum(1 for unit in units if not unit.get("weapons"))
+    if not units:
+        errors.append(f"{filepath}: no units")
+    elif weaponless / len(units) > MAX_WEAPONLESS_RATIO:
+        errors.append(
+            f"{filepath}: {weaponless} of {len(units)} units have no weapons "
+            "(has the page layout changed?)"
+        )
 
     return errors
 
@@ -486,7 +519,7 @@ def run_single(html_path: str) -> int:
 
 
 def run_all() -> int:
-    """Batch mode: scrape all factions where done=false (or HTML present)."""
+    """Batch mode: scrape every faction with source HTML. Returns exit code."""
     factions = load_factions()
     os.makedirs(UNITS_DIR, exist_ok=True)
 
@@ -495,11 +528,14 @@ def run_all() -> int:
     total_units = 0
     total_warnings = 0
     reports: list[ScrapeReport] = []
+    missing: list[str] = []
 
     for fc in factions:
         html_path = fc.source_html_path
         if not os.path.isfile(html_path):
             skipped += 1
+            if fc.page:
+                missing.append(fc.slug)
             continue
         report = scrape_faction(fc)
         reports.append(report)
@@ -517,8 +553,10 @@ def run_all() -> int:
         print(f"\n  WARNING: {len(zero_factions)} faction(s) produced 0 units:", file=sys.stderr)
         for r in zero_factions:
             print(f"    - {r.faction}", file=sys.stderr)
+    if missing:
+        print(f"\n  WARNING: no source HTML for: {', '.join(missing)}", file=sys.stderr)
 
-    return 0
+    return 1 if zero_factions or missing else 0
 
 
 def main():

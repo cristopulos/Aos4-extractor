@@ -6,7 +6,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Brazier Axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "auric_runefather",
@@ -14,7 +26,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "auric_runemaster",
@@ -22,7 +46,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Brazier Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "auric_runesmiter",
@@ -30,7 +66,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Latch-axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "auric_runeson",
@@ -38,7 +86,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "battlesmith",
@@ -46,7 +106,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ancestral Battle-axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "doomseeker",
@@ -54,7 +126,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Doomseeker Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grimhold_exile",
@@ -62,7 +146,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fyre-rune Hammers",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grimwrath_berzerker",
@@ -70,7 +166,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fyrestorm Greataxe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grombrindal_the_white_dwarf",
@@ -78,7 +186,21 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 3,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rune Axe of Grimnir",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "auric_runefather_on_magmadroth",
@@ -86,7 +208,52 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "auric_runesmiter_on_magmadroth",
@@ -94,7 +261,52 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Latch-axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "auric_runeson_on_magmadroth",
@@ -102,7 +314,52 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_auric_runeson_on_magmadroth",
@@ -110,7 +367,52 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_auric_runeson_on_magmadroth",
@@ -118,7 +420,52 @@
       "faction": "Fyreslayers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Ancestral Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmadroth\u2019s Claws and Horns",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Magmadroth\u2019s Blazing Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "auric_hearthguard",
@@ -126,7 +473,30 @@
       "faction": "Fyreslayers",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Magmapike",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Magmapike",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hearthguard_berzerker_with_berzerker_broadaxes",
@@ -134,7 +504,19 @@
       "faction": "Fyreslayers",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Berzerker Broadaxe",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hearthguard_berzerkers_with_flamestrike_poleaxes",
@@ -142,7 +524,22 @@
       "faction": "Fyreslayers",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Flamestrike Poleaxe",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vulkite_berzerkers_with_bladed_slingshields",
@@ -150,7 +547,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vulkite_berzerkers_with_fyresteel_weapons",
@@ -158,7 +567,19 @@
       "faction": "Fyreslayers",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vulkyn_flameseekers",
@@ -166,7 +587,33 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Emberteeth",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_vulkyn_flameseekers",
@@ -174,7 +621,33 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Emberteeth",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "the_chosen_axes",
@@ -182,7 +655,30 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Latchkey Grandaxe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "magmic_battleforge",
@@ -198,7 +694,33 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Raging Torrents of Lava",
+          "range": "8\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Molten Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "runic_fyrewall",
@@ -214,7 +736,21 @@
       "faction": "Fyreslayers",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Magma Blast",
+          "range": "18\"",
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -222,7 +758,41 @@
       "faction": "Fyreslayers",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -230,7 +800,19 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -238,7 +820,52 @@
       "faction": "Fyreslayers",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "gotrek_gurnisson",
@@ -246,7 +873,22 @@
       "faction": "Fyreslayers",
       "save": 5,
       "ward": 3,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Zangrom-az",
+          "range": null,
+          "attack": "8",
+          "to_hit": 2,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     }
   ]
 }

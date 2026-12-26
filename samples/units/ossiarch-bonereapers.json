@@ -6,7 +6,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Dark Lance",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Kavalos Steed\u2019s Hooves, Teeth and Barbed Tails",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "liege_kavalos",
@@ -14,7 +37,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Commander\u2019s Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Kavalos Steed\u2019s Hooves, Teeth and Barbed Tails",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "katakros_mortarch_of_the_necropolis",
@@ -22,7 +68,43 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Inda-Khaat",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "The Shield Immortis",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Retinue Blades",
+          "range": null,
+          "attack": "10",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "liege_mortek",
@@ -30,7 +112,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Commander\u2019s Weapon",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortisan_boneshaper",
@@ -38,7 +132,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ossified Talons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortisan_ossifector",
@@ -46,7 +152,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ossified Talons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortisan_soulmason",
@@ -54,7 +172,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Soulmason\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortisan_soulreaper",
@@ -62,7 +192,21 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Soulreaper Scythe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "vokmortian_master_of_the_bone_tithe",
@@ -70,7 +214,61 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gaze of Death",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Staff of Retribution",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_vokmortian_master_of_the_bone_tithe",
+      "name": "Scourge of Aqshy Vokmortian Master of the Bone-tithe",
+      "faction": "Ossiarch Bonereapers",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Gaze of Death",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Staff of Retribution",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_mortisan_boneshaper",
@@ -78,7 +276,21 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ossified Talons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "arkhan_the_black_mortarch_of_sacrament",
@@ -86,7 +298,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Zefet-kar and Khenash-an",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Razarak\u2019s Ebon Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "nagash_supreme_lord_of_the_undead",
@@ -94,7 +329,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Alakanash, the Staff of Power",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Zefet-nebtar, the Mortis Blade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_grand_necromystic",
@@ -102,7 +360,32 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bludgeoning Strikes",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Petrified Spinesaw",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "6",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "liege_kavalos_on_war_chariot",
@@ -110,7 +393,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Commander\u2019s Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Chariot Steeds\u2019 Fangs and Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "teratic_cohort",
@@ -118,7 +424,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cohort Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kavalos_deathriders",
@@ -126,7 +444,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Kavalos Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Kavalos Steed\u2019s Hooves and Teeth",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "immortis_guard",
@@ -134,7 +475,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Dread Halberd",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "morghast_archai",
@@ -142,7 +495,21 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Spirit Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "morghast_harbingers",
@@ -150,7 +517,21 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Spirit Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortek_guard",
@@ -158,7 +539,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Nadirite Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortek_triaxes",
@@ -166,7 +559,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Osseous Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Nadirite Dagger",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mortis_reapers",
@@ -174,7 +590,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Reaper\u2019s Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "necropolis_stalkers",
@@ -182,7 +610,39 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Stalker Blades",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_mortis_reapers",
+      "name": "Scourge of Aqshy Mortis Reapers",
+      "faction": "Ossiarch Bonereapers",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Reaper\u2019s Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_mortek_guard",
@@ -190,7 +650,21 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Nadirite Blade or Spear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kainan_s_reapers",
@@ -198,7 +672,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Soulreaper Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Nadirite Weapon",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "thanatek_s_tithe",
@@ -206,7 +703,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Weapons of the Tithe-reapers",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gothizzar_harvester",
@@ -214,7 +723,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Soulcrusher Weapons",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kavalos_war_chariot",
@@ -222,7 +743,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Charioteers\u2019 Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Chariot Steeds\u2019 Fangs and Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mortek_crawler",
@@ -230,7 +774,32 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Dread Catapult",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Attendants\u2019 Crawler Tools",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bone_tithe_nexus",
@@ -238,7 +807,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Almighty Obsidian Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bone_tithe_shrieker",
@@ -246,7 +827,30 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Soul-rending Shriek",
+          "range": "12\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Soul-rending Shriek",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "nightmare_predator",
@@ -254,7 +858,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Lacerating Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "soulstealer_carrion",
@@ -262,7 +878,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Spectral Claws and Beak",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -270,7 +898,41 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -278,7 +940,19 @@
       "faction": "Ossiarch Bonereapers",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -286,7 +960,52 @@
       "faction": "Ossiarch Bonereapers",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

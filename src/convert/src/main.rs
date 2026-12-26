@@ -1,4 +1,4 @@
-use std::collections::HashMap;
+use std::collections::HashSet;
 use std::env;
 use std::error::Error;
 use std::fs;
@@ -194,7 +194,7 @@ fn validate_unit(unit: &models::Unit) {
 fn merge_units_from_dir(input_dir: &str) -> Result<Vec<models::Unit>, ConvertError> {
     let path = Path::new(input_dir);
     let mut all_units = Vec::new();
-    let mut id_counts: HashMap<String, usize> = HashMap::new();
+    let mut used_ids: HashSet<String> = HashSet::new();
 
     if !path.is_dir() {
         return Err(ConvertError::NotADirectory(input_dir.to_string()));
@@ -217,16 +217,15 @@ fn merge_units_from_dir(input_dir: &str) -> Result<Vec<models::Unit>, ConvertErr
 
         for mut unit in db.units {
             validate_unit(&unit);
-            let count = id_counts.entry(unit.id.clone()).or_insert(0);
-            *count += 1;
-            if *count > 1 {
-                let new_id = format!("{}_{}", unit.id, count);
-                eprintln!(
-                    "Warning: duplicate id '{}', renaming to '{}'",
-                    unit.id, new_id
-                );
+            if used_ids.contains(&unit.id) {
+                // Shared units (e.g. mercenary cogforts) appear in many factions.
+                let new_id = (2..)
+                    .map(|n| format!("{}_{}", unit.id, n))
+                    .find(|id| !used_ids.contains(id))
+                    .expect("unbounded range");
                 unit.id = new_id;
             }
+            used_ids.insert(unit.id.clone());
             all_units.push(unit);
         }
     }

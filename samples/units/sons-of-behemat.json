@@ -6,7 +6,43 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Menhir Club: Calamitous Sweep",
+          "range": null,
+          "attack": "16",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Menhir Club: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gatebreaker_mega_gargant",
@@ -14,7 +50,54 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hurled Boulder",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Fortcrusha Flail: Calamitous Sweep",
+          "range": null,
+          "attack": "16",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Fortcrusha Flail: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "king_brodd",
@@ -22,7 +105,43 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Obelisk of Tor Crania: Calamitous Sweep",
+          "range": null,
+          "attack": "20",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Obelisk of Tor Crania: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kragnos_the_end_of_empires",
@@ -30,7 +149,43 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hooves of Wrack and Ruin",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "The Dread Mace",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Tuskbreaker",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kraken_eater_mega_gargant",
@@ -38,7 +193,63 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Shipwrecka Warclub: Calamitous Sweep",
+          "range": null,
+          "attack": "16",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Shipwrecka Warclub: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "ma_maegran_chooser_of_the_mighty",
+      "name": "Ma Maegran Chooser Of The Mighty",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Spear of Krum Kalda",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "warstomper_mega_gargant",
@@ -46,7 +257,98 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Titanic Boulderclub: Calamitous Sweep",
+          "range": null,
+          "attack": "16",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Titanic Boulderclub: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_gatebreaker_mega_gargant",
+      "name": "Scourge of Aqshy Gatebreaker Mega-Gargant",
+      "faction": "Sons of Behemat",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hurled Boulder",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Fortcrusha Flail: Calamitous Sweep",
+          "range": null,
+          "attack": "16",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Fortcrusha Flail: Crushing Blow",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Almighty Stomp",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_kraken_eater_mega_gargant",
@@ -54,7 +356,103 @@
       "faction": "Sons of Behemat",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hurled Debris",
+          "range": "24\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Spine-shattering Stomp",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Shipwrecka Warclub",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Death Grip",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "ancient_ghyrochs",
+      "name": "Ancient Ghyrochs",
+      "faction": "Sons of Behemat",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Mighty Horns and Hooves",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "boss_stompers",
+      "name": "Boss-Stompers",
+      "faction": "Sons of Behemat",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Stomper\u2019s Clubs",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "\u2019Eadbutt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mancrusher_gargant",
@@ -62,15 +460,136 @@
       "faction": "Sons of Behemat",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Throwin\u2019 Rocks",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Gigantic Weapon",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "\u2019Eadbutt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
-      "id": "mancrusher_mob",
-      "name": "Mancrusher Mob",
+      "id": "rock_hurlers",
+      "name": "Rock-hurlers",
       "faction": "Sons of Behemat",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hurlin\u2019 Rocks",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Massive Club and Rocks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "\u2019Eadbutt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_mancrusher_gargant",
+      "name": "Scourge of Aqshy Mancrusher Gargant",
+      "faction": "Sons of Behemat",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Throwin\u2019 Rocks",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 5,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "\u2019Eadbutt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mighty Kick",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Massive Club",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -78,7 +597,41 @@
       "faction": "Sons of Behemat",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -86,7 +639,52 @@
       "faction": "Sons of Behemat",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

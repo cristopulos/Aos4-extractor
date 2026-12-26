@@ -6,7 +6,32 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rod of Radiance",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Glyphwing\u2019s Heads",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3+1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "freeguild_cavalier_marshal",
@@ -14,7 +39,41 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Dragoon Pistol",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Master-forged Cavalier Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Warhorse\u2019s Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "alchemite_warforger",
@@ -22,7 +81,19 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Tongstaff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "amethyst_knellmage",
@@ -30,7 +101,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Amethyst Scythe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "aqshian_pyrocaster",
@@ -38,7 +121,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Burning Fists",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "callis_and_toll",
@@ -46,7 +141,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Flintlock Pistols",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Azyrite Blades",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_marshal_and_relic_envoy",
@@ -54,7 +172,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Duelling Pistols",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Master-forged Weapon",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "fusil_major_on_ogor_warhulk",
@@ -62,7 +203,32 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Long Fusil",
+          "range": "24\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Warhulk\u2019s Mace",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "galen_and_doralia_ven_denst",
@@ -70,7 +236,41 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Anti-thaumic Crossbow",
+          "range": "18\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Spell-banishing Pistol",
+          "range": "10\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Consecrated Blade",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "jorvan_kreel_heir_of_the_kraken",
@@ -78,7 +278,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ranger Blades",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mallus_forgepriest",
@@ -86,7 +298,21 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Meteoric Warhammer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "pontifex_zenestra_matriarch_of_the_great_wheel",
@@ -94,7 +320,30 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 4,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sceptre of the Wheel",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Acolytes\u2019 Club and Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grombrindal_the_white_dwarf",
@@ -102,7 +351,21 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": 3,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rune Axe of Grimnir",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "assassin",
@@ -110,7 +373,22 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Poison-coated Blades",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "battlemage",
@@ -118,7 +396,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wizard\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "black_ark_fleetmaster",
@@ -126,7 +416,22 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wicked Cutlass and Murder Hook",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bren_tylis_the_renegade_saint",
@@ -134,7 +439,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hand-and-a-half Sword",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "cogsmith",
@@ -142,7 +459,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cogsmith\u2019s Firearms",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Gun Butt and Cog Axe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "drasher_vorn_the_rampaging_beast",
@@ -150,7 +490,21 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Feral Claws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "drolf_ironhead_the_grizzled_explorer",
@@ -158,7 +512,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Snaplock Crossbow",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Runic Axes",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "edmark_valoran_the_manticore_knight",
@@ -166,7 +543,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Knightly Battleaxe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "inara_sion_the_cleansing_blade",
@@ -174,7 +563,34 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Purified Water Blast",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Blade of Flowing Waters",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "jacobus_vyne_the_jade_wizard",
@@ -182,7 +598,30 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Vineroot Staff",
+          "range": "9\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Enchanted Sickle",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "runelord",
@@ -190,7 +629,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rune Staff and Forgehammer",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_alchemite_warforger",
@@ -198,7 +649,19 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Tongstaff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_pontifex_zenestra_matriarch_of_the_great_wheel",
@@ -206,7 +669,30 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 4,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sceptre of the Wheel",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Acolytes\u2019 Club and Axe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_pontifex_zenestra_matriarch_of_the_great_wheel",
@@ -214,7 +700,19 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 4,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sceptre of the Wheel and Acolytes\u2019 Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "sorceress",
@@ -222,7 +720,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Witchstaff",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "warden_king",
@@ -230,7 +740,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Runic Hammer",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "tahlia_vedra_lioness_of_the_parch",
@@ -238,7 +760,44 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Weapon of Office",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Infernadine\u2019s Leonine Jaws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Infernadine\u2019s Scorpid Stinger",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "battlemage_on_griffon",
@@ -246,7 +805,41 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Amber Spear",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Beaststaff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Griffon\u2019s Razor Claws and Twin Beaks",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "dreadlord_on_black_dragon",
@@ -254,7 +847,52 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Black Dragon\u2019s Noxious Breath",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Dreadlord\u2019s Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Black Dragon\u2019s Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Black Dragon\u2019s\u00a0Jaws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "freeguild_marshal_on_griffon",
@@ -262,7 +900,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Marshal\u2019s Armaments",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Griffon\u2019s Razor Claws and Deadly Beak",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "sorceress_on_black_dragon",
@@ -270,7 +931,52 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Black Dragon\u2019s Noxious Breath",
+          "range": "10\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Cruel Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Black Dragon\u2019s Claws",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Black Dragon\u2019s Jaws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "cannonade_cogfort",
@@ -278,7 +984,52 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "conqueror_cogfort",
@@ -286,7 +1037,41 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "the_iron_march_immolator_cogfort",
@@ -294,7 +1079,52 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "the_iron_march_linebreaker_cogfort",
@@ -302,7 +1132,41 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "battlemage_on_celestial_hurricanum",
@@ -310,7 +1174,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wizard\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Warhorses\u2019 Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "battlemage_on_luminark_of_hysh",
@@ -318,7 +1205,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Wizard\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Warhorses\u2019 Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "steam_tank_commander",
@@ -326,7 +1236,63 @@
       "faction": "Cities of Sigmar",
       "save": 2,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Steam Cannon",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Steam Gun",
+          "range": "12\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Commander\u2019s Rifle",
+          "range": "18\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Commander\u2019s Sword",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Wheels",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "freeguild_cavaliers",
@@ -334,7 +1300,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cavalier Weapon",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Warhorse\u2019s Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "dark_riders",
@@ -342,7 +1331,43 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Repeater Crossbow",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Barbed Spear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Dark Steed\u2019s Vicious Bite",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "drakespawn_knights",
@@ -350,7 +1375,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Barbed Lance",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Drakespawn\u2019s Ferocious Jaws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_freeguild_cavaliers",
@@ -358,15 +1406,65 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Cavalier Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Warhorse\u2019s Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "allies_of_the_free_cities_auric_hearthguard",
       "name": "Allies of the Free Cities Auric Hearthguard",
       "faction": "Cities of Sigmar",
       "save": 6,
-      "ward": null,
-      "weapons": []
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Magmapike",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Magmapike",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "allies_of_the_free_cities_vanari_auralan_sentinels",
@@ -374,23 +1472,89 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Auralan Bow",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Sentinel Blades",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
-      "id": "allies_of_the_free_cities_vanari_auralan_sentinels",
-      "name": "Allies of the Free Cities Vanari Auralan Sentinels",
+      "id": "allies_of_the_free_cities_vanari_auralan_wardens",
+      "name": "Allies of the Free Cities Vanari Auralan Wardens",
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Warden Pike and Blade",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "allies_of_the_free_cities_vulkyn_flameseekers",
       "name": "Allies of the Free Cities Vulkyn Flameseekers",
       "faction": "Cities of Sigmar",
       "save": 5,
-      "ward": null,
-      "weapons": []
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Kyndledroth's Fangs",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "freeguild_command_corps_adjutants",
@@ -398,7 +1562,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Adjutant Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_command_corps_auxiliaries",
@@ -406,7 +1582,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Assortment of Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_command_corps_whisperblade",
@@ -414,7 +1602,22 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Enchanted Rapier",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_fusiliers",
@@ -422,7 +1625,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fusil-cannon",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Bayonet",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_gallants",
@@ -430,7 +1656,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Weapons of Gallantry",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_grenadiers",
@@ -438,7 +1676,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ruin-sweeper Arsenal",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Grenadier Bardiche",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "freeguild_steelhelms",
@@ -446,7 +1707,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Freeguild Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "toll_s_companions",
@@ -454,7 +1727,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Exotic Assortment of Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "wildercorps_hunters",
@@ -462,7 +1747,41 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Hunting Crossbow",
+          "range": "15\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Wildercorps Hunting Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Trailhound\u2019s Ferocious Bite",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "black_ark_corsairs",
@@ -470,7 +1789,30 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Repeater Handbow",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Vicious Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "black_guard",
@@ -478,7 +1820,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ebon Halberd",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bleakswords",
@@ -486,7 +1840,21 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Darkling Sword",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "darkshards",
@@ -494,7 +1862,30 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Master-crafted Repeater Crossbow",
+          "range": "15\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Cruel Dagger",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "dreadspears",
@@ -502,7 +1893,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Darkling Spear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "executioners",
@@ -510,7 +1913,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Executioner\u2019s Draich",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "flagellants",
@@ -518,7 +1933,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Castigating Flails and Clubs",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hammerers",
@@ -526,7 +1953,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gromril Great Hammer",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "ironbreakers",
@@ -534,7 +1973,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ironbreaker Weapon",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "irondrakes",
@@ -542,7 +1993,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Drakegun",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Plated Fists",
+          "range": null,
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "longbeards",
@@ -550,7 +2024,19 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Venerable Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "brethren_of_the_bolt",
@@ -558,7 +2044,22 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Brethren Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hexbane_s_hunters",
@@ -566,7 +2067,41 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blackpowder Pistols",
+          "range": "8\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crossbow Launcher",
+          "range": "15\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Witch Hunter Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gate_gargants",
@@ -574,7 +2109,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Scattershot Cannon",
+          "range": "10\"",
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Massive Warmaul",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "kharibdyss",
@@ -582,7 +2140,19 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fanged Tentacles and Spiked Tail",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "war_hydra",
@@ -590,7 +2160,30 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fiery Breath",
+          "range": "10\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Razor-sharp Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "ironweld_great_cannon",
@@ -598,7 +2191,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Great Cannon",
+          "range": "24\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Tools and Sidearms",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "celestial_hurricanum",
@@ -606,7 +2222,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Warhorses\u2019 Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "drakespawn_chariot",
@@ -614,7 +2242,30 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Barbed Spear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Drakespawn\u2019s Ferocious Jaws",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "gyrobomber",
@@ -622,7 +2273,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Clattergun",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rotor Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gyrocopter",
@@ -630,7 +2304,30 @@
       "faction": "Cities of Sigmar",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gyrocopter Guns",
+          "range": "12\"",
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rotor Blades",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "luminark_of_hysh",
@@ -638,7 +2335,19 @@
       "faction": "Cities of Sigmar",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Warhorses\u2019 Steel\u2011shod Hooves",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourgerunner_chariot",
@@ -646,7 +2355,41 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ravager Harpoon",
+          "range": "16\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Hook Spear",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Dark Steeds\u2019 Vicious Bites",
+          "range": null,
+          "attack": "4",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "steam_tank",
@@ -654,7 +2397,41 @@
       "faction": "Cities of Sigmar",
       "save": 2,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Steam Cannon",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Steam Gun",
+          "range": "12\"",
+          "attack": "2D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Wheels",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "dawners_triumph",
@@ -670,7 +2447,19 @@
       "faction": "Cities of Sigmar",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Vulpine Fangs",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -678,15 +2467,19 @@
       "faction": "Cities of Sigmar",
       "save": 5,
       "ward": 5,
-      "weapons": []
-    },
-    {
-      "id": "gotrek_gurnisson",
-      "name": "Gotrek Gurnisson",
-      "faction": "Cities of Sigmar",
-      "save": 5,
-      "ward": 3,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     }
   ]
 }

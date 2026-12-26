@@ -6,7 +6,33 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Grim Rotsword or Plague Scythe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Daemonic Mount\u2019s Flyblown Bite",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "horticulous_slimux",
@@ -14,7 +40,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Lopping Shears",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mulch\u2019s Slime-encrusted Jaws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "lord_of_afflictions",
@@ -22,7 +71,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Festerspike",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rot Fly\u2019s Mouthparts and Sting",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "belga_the_cystwitch",
@@ -30,7 +102,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Thrice-tainted Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "cankerborn",
@@ -38,7 +122,22 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blightblades",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gelgus_pust_the_prince_of_sores",
@@ -46,7 +145,21 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Malady and Contagion",
+          "range": null,
+          "attack": "7",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gutrot_spume",
@@ -54,7 +167,22 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rot-pocked Axe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "lord_of_blights",
@@ -62,7 +190,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bubotic Hammer",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "lord_of_plagues",
@@ -70,7 +210,22 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Plague-ridden Great Blade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "poxbringer_herald_of_nurgle",
@@ -78,7 +233,22 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Corrupted Balesword",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "rotbringer_sorcerer",
@@ -86,7 +256,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rotwood Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "shaman_foulhoof",
@@ -94,7 +276,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rotstave",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "sloppity_bilepiper_herald_of_nurgle",
@@ -102,7 +296,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Marotter",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "spoilpox_scrivener_herald_of_nurgle",
@@ -110,7 +316,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Disgusting Sneezes",
+          "range": "7\"",
+          "attack": "D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Distended Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "doktor_festus",
@@ -118,7 +347,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Plague Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "epidemius_tallyman_of_nurgle",
@@ -126,7 +367,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Mound of Nurglings",
+          "range": null,
+          "attack": "10",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Epidemius\u2019s Balesword",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "bloab_rotspawned",
@@ -134,7 +398,41 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Bilespurter\u2019s Vile Bile",
+          "range": "7\"",
+          "attack": "7",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Harvestman\u2019s Scythe",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Bilespurter\u2019s Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "festus_the_leechlord",
@@ -142,7 +440,35 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gnarled Plague Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Gathoblyt\u2019s Fanged Maw",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "great_unclean_one",
@@ -150,7 +476,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Noxious Bile",
+          "range": "7\"",
+          "attack": "D3+3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Colossal Blight Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "morbidex_twiceborn",
@@ -158,7 +507,41 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Tripletongue\u2019s Slabrous Tongues",
+          "range": "7\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Fleshreaper Scythe",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Tripletongue\u2019s Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "orghotts_daemonspew",
@@ -166,7 +549,41 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Whippermaw\u2019s Grasping Tongue",
+          "range": "7\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D6",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "The Rotaxes",
+          "range": null,
+          "attack": "7",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Whippermaw\u2019s Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "rotigus",
@@ -174,7 +591,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Fanged Maws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Gnarlrod",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_glottkin",
@@ -182,7 +622,41 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ghurk\u2019s Tentacle",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Ghurk\u2019s Lamprey Maw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Otto\u2019s Scythe",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_rotigus",
@@ -190,7 +664,43 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gnarlrod",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Fanged Maw",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Host of Nurglings",
+          "range": null,
+          "attack": "10",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": true
+        }
+      ]
     },
     {
       "id": "beast_of_nurgle",
@@ -198,7 +708,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Filthy Claws and Slobbering Maw",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "nurglings",
@@ -206,7 +728,21 @@
       "faction": "Maggotkin of Nurgle",
       "save": 6,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Tiny Razor-sharp Teeth",
+          "range": null,
+          "attack": "5",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "plague_drones",
@@ -214,7 +750,33 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Noxious Plaguesword",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Rot Fly\u2019s Mouthparts and Sting",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "pusgoyle_blightlords",
@@ -222,7 +784,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Flyrider\u2019s Arsenal",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rot Fly\u2019s Mouthparts and Sting",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "pusgoyle_blightlords_1_model",
@@ -230,7 +815,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 4,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Rot Fly\u2019s Mouthparts and Sting",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Flyrider\u2019s Arsenal",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "sloven_knights",
@@ -238,7 +846,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Entropic Bludgeons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Foetid Nag\u2019s Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_sloven_knights",
@@ -246,7 +877,30 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Entropic Bludgeons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Foetid Nag\u2019s Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 5,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "pestigors",
@@ -254,7 +908,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Corroded Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "plaguebearers",
@@ -262,7 +928,22 @@
       "faction": "Maggotkin of Nurgle",
       "save": 6,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Plaguesword",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "pox_wretches",
@@ -270,7 +951,21 @@
       "faction": "Maggotkin of Nurgle",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Decaying Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "putrid_blightkings",
@@ -278,7 +973,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Pox-blighted Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "rotmire_creed",
@@ -286,7 +993,32 @@
       "faction": "Maggotkin of Nurgle",
       "save": 6,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Contagion Blowpipes",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Bilewood Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "rotswords",
@@ -294,7 +1026,21 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ruined Master-crafted Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "scourge_of_aqshy_putrid_blightkings",
@@ -302,7 +1048,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 6,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Pox-blighted Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "grandfather_s_gardeners",
@@ -310,15 +1068,42 @@
       "faction": "Maggotkin of Nurgle",
       "save": 6,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Gardening Tools",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "the_wurmspat",
       "name": "The Wurmspat",
       "faction": "Maggotkin of Nurgle",
       "save": 4,
-      "ward": 5,
-      "weapons": []
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Blighted Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "feculent_gnarlmaw",
@@ -326,7 +1111,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Maggot-infested Mouth",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_conqueror_cogfort",
@@ -334,7 +1131,41 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -342,7 +1173,19 @@
       "faction": "Maggotkin of Nurgle",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -350,7 +1193,52 @@
       "faction": "Maggotkin of Nurgle",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

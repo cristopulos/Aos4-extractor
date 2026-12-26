@@ -49,6 +49,9 @@ pub struct Weapon {
     pub rend: i8,
     pub damage: String,
     pub crit_hit: Option<CritEffect>,
+    /// Ignores friendly bonuses to its rolls and characteristics.
+    #[serde(default)]
+    pub companion: bool,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]

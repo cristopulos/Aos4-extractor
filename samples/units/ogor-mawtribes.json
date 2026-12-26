@@ -6,47 +6,84 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Skullshatter Crossbow and Impaling Spear",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3+1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Hacker-axe and Meatblade",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "butcher",
       "name": "Butcher",
       "faction": "Ogor Mawtribes",
       "save": 5,
-      "ward": null,
-      "weapons": []
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Butcher\u2019s Tools",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
-      "id": "firebelly",
-      "name": "Firebelly",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
-      "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "icebrow_hunter",
-      "name": "Icebrow Hunter",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
-      "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "slaughtermaster",
-      "name": "Slaughtermaster",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
-      "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "tyrant",
-      "name": "Tyrant",
+      "id": "grell_firefist",
+      "name": "Grell Firefist",
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Blastbelch",
+          "range": "12\"",
+          "attack": "D3+2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Maneater Cleaver",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
     },
     {
       "id": "mantrapper",
@@ -54,7 +91,137 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Mantrap Launcher",
+          "range": "15\"",
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Mantrapper\u2019s Hunting Knife",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "tyrant",
+      "name": "Tyrant",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Tyrant\u2019s Meatcleavers",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "firebelly",
+      "name": "Firebelly",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Fire Breath",
+          "range": "8\"",
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Basalt Hammer",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "icebrow_hunter",
+      "name": "Icebrow Hunter",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Great Throwing Spear and\u00a0Crossbow",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Culling Club",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "slaughtermaster",
+      "name": "Slaughtermaster",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Stump Blades",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gorlok_blackpowder",
@@ -62,7 +229,32 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Grunderbuss",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Great Cutlass",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "hrothgorn_mantrapper",
@@ -70,7 +262,30 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Trap Launcher",
+          "range": "12\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Hunting Knife",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "frostlord_on_stonehorn",
@@ -78,7 +293,30 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Frost Spear",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Stonehorn\u2019s Rock-hard Horns and Hooves",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "frostlord_on_thundertusk",
@@ -86,7 +324,41 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ice Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Frost Spear",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Thundertusk\u2019s Colossal Tusks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "huskard_on_stonehorn",
@@ -94,7 +366,41 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Chaintrap, Harpoon Launcher or Blood Vulture",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Huskard\u2019s Punches and Kicks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Stonehorn\u2019s Rock-hard Horns and Hooves",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "huskard_on_thundertusk",
@@ -102,7 +408,52 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Chaintrap, Harpoon Launcher or Blood Vulture",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Ice Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Huskard\u2019s Punches and Kicks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Thundertusk\u2019s Colossal Tusks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "kragnos_the_end_of_empires",
@@ -110,7 +461,259 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Dread Mace",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -3,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Tuskbreaker",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "D3",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Hooves of Wrack and Ruin",
+          "range": null,
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "morga_the_mighty_overtyrant",
+      "name": "Morga The Mighty Overtyrant",
+      "faction": "Ogor Mawtribes",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "The Meatfist Masher",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Grutta\u2019s Horn and Hooves",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "tyrant_on_glutthorn",
+      "name": "Tyrant on Glutthorn",
+      "faction": "Ogor Mawtribes",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Tyrant\u2019s Meatcleavers",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Glutthorn\u2019s Horn and Hooves",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_frostlord_on_thundertusk",
+      "name": "Scourge of Aqshy Frostlord on Thundertusk",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ice Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Frost Spear",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Thundertusk\u2019s Colossal Tusks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_huskard_on_thundertusk",
+      "name": "Scourge of Aqshy Huskard on Thundertusk",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Ice Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Chaintrap",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Harpoon Launcher",
+          "range": "18\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Blood Vulture",
+          "range": "24\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Punches and Kicks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Thundertusk\u2019s Colossal Tusks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "redd_the_maw_high_slaughtermaster",
+      "name": "Redd the Maw High Slaughtermaster",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Redd\u2019s Ladle",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mawseeker Acolytes\u2019 Blades and Gorger\u2019s Claws",
+          "range": null,
+          "attack": "8",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "frost_sabres",
@@ -118,7 +721,92 @@
       "faction": "Ogor Mawtribes",
       "save": 6,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Tusks and Claws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "maulbeast_cavalry",
+      "name": "Maulbeast Cavalry",
+      "faction": "Ogor Mawtribes",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Gutbiter Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Maulbeast\u2019s Horns and Fangs",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "maulbeast_raiders",
+      "name": "Maulbeast Raiders",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hunter Crossbow and Blood Vulture",
+          "range": "15\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Punches and Kicks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Maulbeast\u2019s Horns and Fangs",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mournfang_pack",
@@ -126,7 +814,172 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Mournfang Rider Weapon",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Mournfang\u2019s Tusks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "cleavers",
+      "name": "Cleavers",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Cleaver\u2019s Tools",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gluttons",
+      "name": "Gluttons",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Glutton Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gorger_mawpack",
+      "name": "Gorger Mawpack",
+      "faction": "Ogor Mawtribes",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Club, Claws and Jaws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "gutseers",
+      "name": "Gutseers",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Gutseer\u2019s Tools",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "hunters_with_sabrefangs",
+      "name": "Hunters with Sabrefangs",
+      "faction": "Ogor Mawtribes",
+      "save": 5,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hunter\u2019s Crossbow",
+          "range": "15\"",
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Skinning Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Sabrefang\u2019s Tusks and Claws",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "ironguts",
+      "name": "Ironguts",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Irongut Weapon",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "gnoblars",
@@ -134,31 +987,50 @@
       "faction": "Ogor Mawtribes",
       "save": 6,
       "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "gorger_mawpack",
-      "name": "Gorger Mawpack",
-      "faction": "Ogor Mawtribes",
-      "save": 6,
-      "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Sharp Stuff",
+          "range": "8\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Motley Assortment of Weapons",
+          "range": null,
+          "attack": "1",
+          "to_hit": 5,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "icefall_yhetees",
       "name": "Icefall Yhetees",
       "faction": "Ogor Mawtribes",
       "save": 6,
-      "ward": 6,
-      "weapons": []
-    },
-    {
-      "id": "ironguts",
-      "name": "Ironguts",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Claws and Ice\u2011encrusted Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "leadbelchers",
@@ -166,7 +1038,30 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Leadbelcher Gun",
+          "range": "15\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Bludgeoning Blows",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": 0,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "maneaters",
@@ -174,15 +1069,30 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "ogor_gluttons",
-      "name": "Ogor Gluttons",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
-      "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Pistols or Throwing Weapons",
+          "range": "10\"",
+          "attack": "1",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Maneater Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "stonehorn_beastriders",
@@ -190,7 +1100,41 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Chaintrap, Harpoon Launcher or Blood Vulture",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Punches and Kicks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Stonehorn\u2019s Rock-hard Horns and Hooves",
+          "range": null,
+          "attack": "7",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "thundertusk_beastriders",
@@ -198,7 +1142,52 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Chaintrap, Harpoon Launcher or Blood Vulture",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Ice Blast",
+          "range": "12\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3+2",
+          "crit_hit": null,
+          "companion": true
+        },
+        {
+          "name": "Punches and Kicks",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Thundertusk\u2019s Colossal Tusks",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "gnoblar_scraplauncher",
@@ -206,7 +1195,32 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Piles of Old Scrap",
+          "range": "18\"",
+          "attack": "12",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Rhinox\u2019s Sharp Horns and Crew\u2019s Weapons",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "ironblaster",
@@ -214,7 +1228,41 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ironblaster Cannon Shot",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Clubbers",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rhinox\u2019s Sharp Horns",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_gnoblar_scraplauncher",
@@ -222,7 +1270,32 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Scrap Lobber",
+          "range": "18\"",
+          "attack": "12",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Rhinox\u2019s Sharp Horns and Crew\u2019s Weapons",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "scourge_of_ghyran_ironblaster",
@@ -230,19 +1303,68 @@
       "faction": "Ogor Mawtribes",
       "save": 4,
       "ward": null,
-      "weapons": []
-    },
-    {
-      "id": "great_mawpot",
-      "name": "Great Mawpot",
-      "faction": "Ogor Mawtribes",
-      "save": 5,
-      "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Ironblaster Cannon",
+          "range": "18\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "5",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Clubber",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rhinox\u2019s Sharp Horns",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mawpit",
       "name": "Mawpit",
+      "faction": "Ogor Mawtribes",
+      "save": 4,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Ever-hungry Pit",
+          "range": null,
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "great_mawpot",
+      "name": "Great Mawpot",
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": null,
@@ -254,7 +1376,41 @@
       "faction": "Ogor Mawtribes",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -262,7 +1418,19 @@
       "faction": "Ogor Mawtribes",
       "save": 5,
       "ward": 5,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "The Trickster\u2019s Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
     },
     {
       "id": "outlaw_cannonade_cogfort",
@@ -270,7 +1438,52 @@
       "faction": "Ogor Mawtribes",
       "save": 3,
       "ward": null,
-      "weapons": []
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     }
   ]
 }

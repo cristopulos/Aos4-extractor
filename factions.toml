@@ -4,11 +4,13 @@
 #   - slug:        URL slug on Wahapedia (https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html)
 #   - name:        Human-readable faction name — becomes the `faction` field in every unit JSON
 #   - alliance:    Grand Alliance (Order/Chaos/Death/Destruction/Special)
-#   - done:        true if this faction has already been scraped and its intermediate JSON is current
 #   - html_file:   Optional override for the source HTML filename (default: <slug>.html)
 #                  Used for legacy files that don't match the slug (e.g. "WarscrollsSkaven.html")
 #
-# To add a new faction: add one [[factions]] block, set done = false, then run:
+#   - page:        Optional. false = Wahapedia has no page for this entry, so its committed
+#                  samples/units/<slug>.json is maintained by hand (default: true)
+#
+# To add a new faction: add one [[factions]] block, then run:
 #   python3 src/run_pipeline.py
 #
 # legion-of-the-first-prince is intentionally excluded — it reprints units from
@@ -18,173 +20,151 @@
 slug = "beasts-of-chaos"
 name = "Beasts of Chaos"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "blades-of-khorne"
 name = "Blades of Khorne"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "bonesplitterz"
 name = "Bonesplitterz"
 alliance = "Destruction"
-done = true
 
 [[factions]]
 slug = "cities-of-sigmar"
 name = "Cities of Sigmar"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "daughters-of-khaine"
 name = "Daughters of Khaine"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "disciples-of-tzeentch"
 name = "Disciples of Tzeentch"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "endless-spells"
 name = "Endless Spells"
 alliance = "Special"
-done = true
 html_file = "Endless Spells.html"
+page = false
 
 [[factions]]
 slug = "flesh-eater-courts"
 name = "Flesh-eater Courts"
 alliance = "Death"
-done = true
 
 [[factions]]
 slug = "fyreslayers"
 name = "Fyreslayers"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "gloomspite-gitz"
 name = "Gloomspite Gitz"
 alliance = "Destruction"
-done = true
 
 [[factions]]
 slug = "hedonites-of-slaanesh"
 name = "Hedonites of Slaanesh"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "helsmiths-of-hashut"
 name = "Helsmiths of Hashut"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "idoneth-deepkin"
 name = "Idoneth Deepkin"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "ironjawz"
 name = "Ironjawz"
 alliance = "Destruction"
-done = true
 
 [[factions]]
 slug = "kharadron-overlords"
 name = "Kharadron Overlords"
 alliance = "Order"
-done = true
 html_file = "WarscrollsKhardonOverlord.html"
+
+[[factions]]
+slug = "khazalite-holds"
+name = "Khazalite Holds"
+alliance = "Order"
 
 [[factions]]
 slug = "kruleboyz"
 name = "Kruleboyz"
 alliance = "Destruction"
-done = true
 html_file = "WarscrollsKruleboyz.html"
 
 [[factions]]
 slug = "lumineth-realm-lords"
 name = "Lumineth Realm-lords"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "maggotkin-of-nurgle"
 name = "Maggotkin of Nurgle"
 alliance = "Chaos"
-done = true
 
 [[factions]]
 slug = "nighthaunt"
 name = "Nighthaunt"
 alliance = "Death"
-done = true
 html_file = "WarscrollsNighthaunt.html"
 
 [[factions]]
 slug = "ogor-mawtribes"
 name = "Ogor Mawtribes"
 alliance = "Destruction"
-done = true
 
 [[factions]]
 slug = "ossiarch-bonereapers"
 name = "Ossiarch Bonereapers"
 alliance = "Death"
-done = true
 
 [[factions]]
 slug = "seraphon"
 name = "Seraphon"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "skaven"
 name = "Skaven"
 alliance = "Chaos"
-done = true
 html_file = "WarscrollsSkaven.html"
 
 [[factions]]
 slug = "slaves-to-darkness"
 name = "Slaves to Darkness"
 alliance = "Chaos"
-done = true
 html_file = "WarscrollsSoD.html"
 
 [[factions]]
 slug = "sons-of-behemat"
 name = "Sons of Behemat"
 alliance = "Destruction"
-done = true
 
 [[factions]]
 slug = "soulblight-gravelords"
 name = "Soulblight Gravelords"
 alliance = "Death"
-done = true
 
 [[factions]]
 slug = "stormcast-eternals"
 name = "Stormcast Eternals"
 alliance = "Order"
-done = true
 
 [[factions]]
 slug = "sylvaneth"
 name = "Sylvaneth"
 alliance = "Order"
-done = true
 html_file = "WarscrollsSylvaneth.html"

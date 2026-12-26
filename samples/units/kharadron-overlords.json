@@ -15,7 +15,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Heavy Instruments",
@@ -25,7 +26,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -44,7 +46,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Zephyrscope",
@@ -54,7 +57,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -73,7 +77,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Skalfhammer",
@@ -83,7 +88,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -102,7 +108,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Grungsson\u2019s Boast",
@@ -112,7 +119,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "D3+3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Brokk\u2019s Aethermatic Saw",
@@ -124,7 +132,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -143,7 +152,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Battletome",
@@ -153,7 +163,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -172,7 +183,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Grunnsson\u2019s Axe",
@@ -182,7 +194,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -201,7 +214,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Dirigible Suit Weapon Battery",
@@ -211,7 +225,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Upgraded Aethermatic Saw",
@@ -221,7 +236,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -240,7 +256,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -259,7 +276,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Prospecting Clamp",
@@ -269,7 +287,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -290,7 +309,39 @@
           "damage": "3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_null_khemist",
+      "name": "Scourge of Aqshy Null-Khemist",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Null-gas Extinguisher",
+          "range": "8\"",
+          "attack": "3D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Prospecting Clamp",
+          "range": null,
+          "attack": "4",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -309,7 +360,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Battletome",
@@ -319,7 +371,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -338,7 +391,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Privateer Heavy Weapon",
@@ -348,7 +402,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Arkanaut Hand Weapon",
@@ -358,7 +413,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Skypike",
@@ -368,7 +424,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -387,7 +444,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Aethermatic Volley Gun",
@@ -399,7 +457,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Skyrigger Heavy Weapon",
@@ -409,7 +468,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Aethermatic Saw",
@@ -419,7 +479,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gun Butt",
@@ -429,7 +490,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -448,7 +510,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Aetheric Fumigator or Decksweeper",
@@ -458,7 +521,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Grundstok Mortar or Aethercannon",
@@ -468,7 +532,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gun Butt",
@@ -478,7 +543,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -497,7 +563,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Aethermatic Volley Gun",
@@ -509,7 +576,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Skyrigger Heavy Weapon",
@@ -519,7 +587,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Skywarden\u2019s Skypike",
@@ -529,7 +598,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gun Butt",
@@ -539,7 +609,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -558,7 +629,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Pioneer Weapons",
@@ -568,7 +640,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -587,7 +660,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Vongrim Cutlass",
@@ -599,7 +673,74 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_endrinriggers",
+      "name": "Scourge of Aqshy Endrinriggers",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Rapid-fire Rivet Gun",
+          "range": "10\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Skyrigger Heavy Weapon",
+          "range": "15\"",
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Aethermatic Volley Gun",
+          "range": "15\"",
+          "attack": "2D6",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "extra_hit"
+          },
+          "companion": false
+        },
+        {
+          "name": "Aethermatic Saw",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Gun Butt",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -618,7 +759,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Aethermatic Firearms",
@@ -628,7 +770,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Skypike",
@@ -641,7 +784,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Arkanaut Cutter",
@@ -651,7 +795,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -670,7 +815,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Boarding Weapons",
@@ -680,7 +826,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -699,7 +846,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Great Sky Ordnance",
@@ -709,7 +857,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Boarding Weapons",
@@ -719,7 +868,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -746,7 +896,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Boarding Weapons",
@@ -756,7 +907,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -764,7 +916,7 @@
       "id": "scourge_of_ghyran_grundstok_gunhauler",
       "name": "Scourge of Ghyran Grundstok Gunhauler",
       "faction": "Kharadron Overlords",
-      "save": 3,
+      "save": 2,
       "ward": null,
       "weapons": [
         {
@@ -775,7 +927,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Bombs and Boarding Weapons",
@@ -785,7 +938,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -796,6 +950,48 @@
       "save": 3,
       "ward": null,
       "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Kharadron Overlords",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -812,29 +1008,61 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
     {
-      "id": "gotrek_gurnisson",
-      "name": "Gotrek Gurnisson",
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
       "faction": "Kharadron Overlords",
-      "save": 5,
-      "ward": 3,
+      "save": 3,
+      "ward": null,
       "weapons": [
         {
-          "name": "Zangrom-az",
-          "range": null,
-          "attack": "8",
-          "to_hit": 2,
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
           "to_wound": 2,
           "rend": -2,
-          "damage": "3",
-          "crit_hit": {
-            "type": "mortal_wounds",
-            "value": null
-          }
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     }

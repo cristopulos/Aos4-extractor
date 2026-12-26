@@ -15,7 +15,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Boss-stikka",
@@ -26,8 +27,44 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_killaboss_on_great_gnashtoof",
+      "name": "Scourge of Aqshy Killaboss on Great Gnashtoof",
+      "faction": "Kruleboyz",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Boss-skewa",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Great Gnashtoof\u2019s Jaws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -47,8 +84,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Great Gnashtoof\u2019s Jaws",
@@ -58,7 +97,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -78,8 +118,10 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -99,8 +141,10 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
         },
         {
           "name": "Boss-hacka",
@@ -111,8 +155,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -132,8 +178,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -153,8 +201,33 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_killaboss_with_stab_grot",
+      "name": "Scourge of Aqshy Killaboss with Stab-grot",
+      "faction": "Kruleboyz",
+      "save": 4,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Boss-hacka",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -174,8 +247,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Mirebrute\u2019s Clubs",
@@ -185,7 +260,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -205,8 +281,10 @@
           "rend": -1,
           "damage": "D6",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
         },
         {
           "name": "Bogbark Staff",
@@ -217,8 +295,10 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Killabeak\u2019s Talons and Beak",
@@ -228,7 +308,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -248,8 +329,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Vulcha\u2019s Stinger",
@@ -260,8 +343,10 @@
           "rend": -1,
           "damage": "D6",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
         },
         {
           "name": "Vulcha\u2019s Talons and Beak",
@@ -271,7 +356,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -292,7 +378,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Hooves of Wrack and Ruin",
@@ -302,7 +389,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "The Dread Mace",
@@ -312,7 +400,8 @@
           "to_wound": 2,
           "rend": -3,
           "damage": "4",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -331,7 +420,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "D3+3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Grappling Hook",
@@ -342,8 +432,10 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Sludgeraker\u2019s Talons",
@@ -353,7 +445,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -372,7 +465,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Snatcha-stikk",
@@ -383,8 +477,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Sloppklaw\u2019s Bite",
@@ -394,7 +490,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "D3+3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -414,8 +511,10 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Sloppklaw\u2019s Bite and Talons",
@@ -426,8 +525,10 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": true
         }
       ]
     },
@@ -447,8 +548,10 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -467,7 +570,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Slitta-knives",
@@ -477,7 +581,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -498,7 +603,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Man-skewer Crossbow: Hasty Shot",
@@ -510,7 +616,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Jaggedy Blades",
@@ -521,8 +628,10 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -542,8 +651,10 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -563,8 +674,10 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -584,8 +697,10 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -606,7 +721,8 @@
           "damage": "D6",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Jaggedy Blades",
@@ -617,8 +733,10 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -637,7 +755,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Nets and Snatcha\u2011stikks",
@@ -647,7 +766,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -664,7 +784,7 @@
       "name": "Foot of Gork",
       "faction": "Kruleboyz",
       "save": 4,
-      "ward": null,
+      "ward": 6,
       "weapons": []
     },
     {
@@ -682,7 +802,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -693,6 +814,48 @@
       "save": 5,
       "ward": 6,
       "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Kruleboyz",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -709,7 +872,61 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Kruleboyz",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     }

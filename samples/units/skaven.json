@@ -17,7 +17,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warpforged Halberd",
@@ -27,7 +28,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gnaw-beast\u2019s Chisel Fangs",
@@ -37,7 +39,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -56,7 +59,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Stormcage Halberd",
@@ -66,7 +70,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crushing Piston-claw",
@@ -76,7 +81,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -95,7 +101,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -104,7 +111,7 @@
       "name": "Deathmaster",
       "faction": "Skaven",
       "save": 5,
-      "ward": null,
+      "ward": 6,
       "weapons": [
         {
           "name": "Eshin Throwing Stars",
@@ -116,7 +123,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Weeping Blade",
@@ -127,8 +135,10 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -147,7 +157,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -168,7 +179,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Doomfang",
@@ -179,8 +191,10 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -199,7 +213,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Arsenal of Mutation",
@@ -211,7 +226,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -230,7 +246,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D6",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Firing Pole",
@@ -240,7 +257,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -261,7 +279,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warpforged Dagger",
@@ -271,7 +290,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -292,7 +312,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Rusted Blade",
@@ -302,7 +323,31 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "deathmaster_crixxit",
+      "name": "Deathmaster Crixxit",
+      "faction": "Skaven",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "The Blades of Thirteen Cuts",
+          "range": null,
+          "attack": "13",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -323,7 +368,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -344,7 +390,8 @@
           "damage": "3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -363,7 +410,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Staff of the Horned Rat",
@@ -373,7 +421,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warpfire Braziers",
@@ -383,7 +432,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -404,7 +454,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -425,7 +476,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warpstiletto",
@@ -436,8 +488,10 @@
           "rend": -3,
           "damage": "2",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -457,8 +511,10 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -477,7 +533,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -497,8 +554,10 @@
           "rend": -1,
           "damage": "D6",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Host of Vermin",
@@ -510,7 +569,41 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_verminlord_corruptor",
+      "name": "Scourge of Aqshy Verminlord Corruptor",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Plague Breath",
+          "range": "10\"",
+          "attack": "6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -2,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Plaguereapers",
+          "range": null,
+          "attack": "8",
+          "to_hit": 3,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "2",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         }
       ]
     },
@@ -529,7 +622,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Rat Ogor\u2019s Tearing Claws",
@@ -539,7 +633,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Crushing Bulk",
@@ -549,7 +644,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -570,7 +666,8 @@
           "damage": "3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warpstone-tipped Staff",
@@ -582,7 +679,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Foetid Blades",
@@ -594,7 +692,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Crushing Bulk",
@@ -604,7 +703,50 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_grey_seer_on_screaming_bell",
+      "name": "Scourge of Aqshy Grey Seer on Screaming Bell",
+      "faction": "Skaven",
+      "save": 4,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Warpstone Staff",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Rat Ogor\u2019s Tearing Claws",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Bulk",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -623,7 +765,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Rat Ogor\u2019s Tearing Claws",
@@ -633,7 +776,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crushing Bulk",
@@ -643,7 +787,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -662,7 +807,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Rusty Knife",
@@ -672,7 +818,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -693,40 +840,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
-        }
-      ]
-    },
-    {
-      "id": "night_runners",
-      "name": "Night Runners",
-      "faction": "Skaven",
-      "save": 6,
-      "ward": null,
-      "weapons": [
-        {
-          "name": "Slings and Poisoned Stars",
-          "range": "10\"",
-          "attack": "2",
-          "to_hit": 4,
-          "to_wound": 4,
-          "rend": 0,
-          "damage": "1",
-          "crit_hit": {
-            "type": "auto_wound"
-          }
-        },
-        {
-          "name": "Poisoned Blades",
-          "range": null,
-          "attack": "2",
-          "to_hit": 4,
-          "to_wound": 5,
-          "rend": 0,
-          "damage": "1",
-          "crit_hit": {
-            "type": "mortal_wounds"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -747,7 +862,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -768,7 +884,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Plague Censer",
@@ -780,7 +897,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -799,7 +917,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Claws, Blades and Fangs",
@@ -809,13 +928,14 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
     {
-      "id": "ratling_gun",
-      "name": "Ratling Gun",
+      "id": "ratling_guns",
+      "name": "Ratling Guns",
       "faction": "Skaven",
       "save": 6,
       "ward": null,
@@ -830,7 +950,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Rusty Knives",
@@ -840,7 +961,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -859,7 +981,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Windlaunchers",
@@ -869,7 +992,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warpfire Projectors",
@@ -879,7 +1003,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Doomflayer Gauntlets",
@@ -889,7 +1014,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Grinderfists",
@@ -899,7 +1025,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Shock Gauntlets",
@@ -909,7 +1036,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Clubbing Blows",
@@ -919,7 +1047,8 @@
           "to_wound": 2,
           "rend": 0,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -938,7 +1067,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -957,7 +1087,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Rusty Knives",
@@ -967,7 +1098,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -988,7 +1120,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Rusty Knives",
@@ -998,7 +1131,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1019,7 +1153,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Rusty Knives",
@@ -1029,7 +1164,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1038,37 +1174,74 @@
       "name": "Gutter Runners",
       "faction": "Skaven",
       "save": 6,
-      "ward": null,
+      "ward": 6,
       "weapons": [
         {
-          "name": "Poisoned Stars",
+          "name": "Saboteur Bombs",
           "range": "10\"",
-          "attack": "3",
+          "attack": "2",
           "to_hit": 4,
-          "to_wound": 4,
+          "to_wound": 2,
           "rend": 0,
-          "damage": "1",
-          "crit_hit": {
-            "type": "auto_wound"
-          }
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Punch Dagger and Blade",
           "range": null,
           "attack": "3",
           "to_hit": 3,
-          "to_wound": 5,
+          "to_wound": 4,
           "rend": -1,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
     {
-      "id": "plague_censer_bearer",
-      "name": "Plague Censer Bearer",
+      "id": "night_runners",
+      "name": "Night Runners",
+      "faction": "Skaven",
+      "save": 6,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Slings and Poisoned Stars",
+          "range": "10\"",
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
+        },
+        {
+          "name": "Poisoned Blades",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 5,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "plague_censer_bearers",
+      "name": "Plague Censer Bearers",
       "faction": "Skaven",
       "save": 6,
       "ward": null,
@@ -1083,7 +1256,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1104,7 +1278,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Plague Censer",
@@ -1116,7 +1291,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1125,7 +1301,7 @@
       "name": "Skittershank\u2019s Clawpack",
       "faction": "Skaven",
       "save": 6,
-      "ward": null,
+      "ward": 6,
       "weapons": [
         {
           "name": "Poisoned Stars",
@@ -1137,7 +1313,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Weeping Blade",
@@ -1147,7 +1324,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Poisoned Blades",
@@ -1158,8 +1336,10 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         }
       ]
     },
@@ -1178,7 +1358,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Rusty Weapon",
@@ -1190,7 +1371,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1209,7 +1391,8 @@
           "to_wound": 4,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warp Drill",
@@ -1219,7 +1402,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Tunnelling Gear",
@@ -1229,7 +1413,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Mangy Claws",
@@ -1239,7 +1424,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1260,7 +1446,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Chain-flail",
@@ -1271,8 +1458,10 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Bladed Limbs",
@@ -1282,7 +1471,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1301,7 +1491,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -1322,7 +1513,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Chain-flail",
@@ -1333,8 +1525,10 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": {
-            "type": "mortal_wounds"
-          }
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
         },
         {
           "name": "Loosely Attached Bladed Limbs",
@@ -1344,7 +1538,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1363,7 +1558,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1382,7 +1578,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Grinding Wheels",
@@ -1392,7 +1589,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1411,7 +1609,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "D6",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crew\u2019s Teeth and Knives",
@@ -1421,7 +1620,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1442,7 +1642,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Thrall-rats\u2019 Claws",
@@ -1452,7 +1653,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1471,7 +1673,8 @@
           "to_wound": 2,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crew\u2019s Teeth and Knives",
@@ -1481,7 +1684,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1500,7 +1704,8 @@
           "to_wound": 2,
           "rend": -3,
           "damage": "5",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crew\u2019s Teeth and Knives",
@@ -1510,7 +1715,8 @@
           "to_wound": 5,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1537,7 +1743,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1558,7 +1765,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1569,6 +1777,48 @@
       "save": 6,
       "ward": 6,
       "weapons": []
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Skaven",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
     },
     {
       "id": "mask_of_the_deceiver",
@@ -1585,7 +1835,61 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Skaven",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     }

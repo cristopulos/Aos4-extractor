@@ -15,7 +15,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -34,7 +35,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Cursed Weapons",
@@ -44,7 +46,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -66,7 +69,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Karkadrak\u2019s Claws and Horn",
@@ -76,7 +80,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -98,7 +103,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warsteed\u2019s Hooves",
@@ -108,7 +114,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -127,17 +134,19 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
-          "name": "Death Glaive and Skull Flail",
+          "name": "Deathglaive and Skull Flail",
           "range": null,
           "attack": "6",
           "to_hit": 3,
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -159,7 +168,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Disc\u2019s Teeth and Horns",
@@ -169,7 +179,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Warptongue Blade",
@@ -179,7 +190,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -200,7 +212,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warsteed\u2019s Hooves",
@@ -210,7 +223,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Brand Ancestral Knife",
@@ -220,7 +234,42 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_chaos_lord_on_karkadrak",
+      "name": "Scourge of Aqshy Chaos Lord on Karkadrak",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Hexed Weapons",
+          "range": null,
+          "attack": "5",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        },
+        {
+          "name": "Karkadrak\u2019s Claws and Horn",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -242,7 +291,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -261,7 +311,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -283,7 +334,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -305,7 +357,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -327,7 +380,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -346,7 +400,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -368,7 +423,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Warptongue Blade",
@@ -378,7 +434,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -400,7 +457,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -419,7 +477,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gladiator Spear",
@@ -429,7 +488,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -451,7 +511,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -463,16 +524,6 @@
       "ward": 5,
       "weapons": [
         {
-          "name": "The Thanatorg\u2019s Claws and Fangs",
-          "range": null,
-          "attack": "6",
-          "to_hit": 4,
-          "to_wound": 3,
-          "rend": -1,
-          "damage": "2",
-          "crit_hit": null
-        },
-        {
           "name": "Gorbolga",
           "range": null,
           "attack": "5",
@@ -480,7 +531,19 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "The Thanatorg\u2019s Claws and Fangs",
+          "range": null,
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -499,7 +562,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "5",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Dorghar\u2019s Claws and Tails",
@@ -509,7 +573,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "The Slayer of Kings",
@@ -519,7 +584,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -538,7 +604,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Blade of Shadows",
@@ -550,7 +617,8 @@
           "damage": "2",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -569,17 +637,19 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
-          "name": "The Thanatorg\u2019s Claws and Fangs",
+          "name": "The Thanatorg\u2019s Vicious Claws",
           "range": null,
           "attack": "6",
           "to_hit": 4,
           "to_wound": 2,
           "rend": -2,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -601,7 +671,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Manticore\u2019s Claws and Fangs",
@@ -611,7 +682,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -630,7 +702,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Sorcerous Reaping Staff",
@@ -640,7 +713,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -659,7 +733,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Sacrificial Blade",
@@ -669,7 +744,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -690,7 +766,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -709,7 +786,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Flesh-tearing Maw",
@@ -719,7 +797,8 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -738,13 +817,34 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
     {
-      "id": "fiends",
-      "name": "Fiends",
+      "id": "legion_of_the_first_prince_beasts_of_nurgle",
+      "name": "LEGION OF THE FIRST PRINCE Beasts of Nurgle",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Filthy Claws and Slobbering Maw",
+          "range": null,
+          "attack": "5",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "legion_of_the_first_prince_fiends",
+      "name": "LEGION OF THE FIRST PRINCE Fiends",
       "faction": "Slaves to Darkness",
       "save": 5,
       "ward": 6,
@@ -757,7 +857,28 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
+        }
+      ]
+    },
+    {
+      "id": "legion_of_the_first_prince_screamers_of_tzeentch",
+      "name": "LEGION OF THE FIRST PRINCE Screamers of Tzeentch",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Lamprey Bite",
+          "range": null,
+          "attack": "3",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -776,7 +897,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warsteed\u2019s Hooves",
@@ -786,7 +908,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -805,7 +928,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Fellrider Blades",
@@ -815,7 +939,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Marauder Javelin",
@@ -825,7 +950,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Warsteed\u2019s Hooves",
@@ -835,7 +961,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -857,7 +984,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         },
         {
           "name": "Steed\u2019s Tearing Fangs",
@@ -867,31 +995,22 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
     {
-      "id": "bloodcrushers",
-      "name": "Bloodcrushers",
+      "id": "legion_of_the_first_prince_bloodcrushers",
+      "name": "LEGION OF THE FIRST PRINCE Bloodcrushers",
       "faction": "Slaves to Darkness",
       "save": 4,
       "ward": 6,
       "weapons": [
         {
-          "name": "Juggernaut\u2019s Brazen Hooves",
-          "range": null,
-          "attack": "2",
-          "to_hit": 4,
-          "to_wound": 3,
-          "rend": -1,
-          "damage": "D3",
-          "crit_hit": null
-        },
-        {
           "name": "Bloodcrusher Hellblade",
           "range": null,
-          "attack": "3",
+          "attack": "2",
           "to_hit": 3,
           "to_wound": 3,
           "rend": -1,
@@ -899,7 +1018,19 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
+        },
+        {
+          "name": "Juggernaut's Brazen Hooves",
+          "range": null,
+          "attack": "2",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -921,7 +1052,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -940,7 +1072,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -959,7 +1092,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -980,7 +1114,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -999,7 +1134,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1021,7 +1157,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1040,7 +1177,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1059,7 +1197,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Heavy Darkoath Weapon",
@@ -1072,13 +1211,14 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
     {
-      "id": "bloodletters",
-      "name": "Bloodletters",
+      "id": "legion_of_the_first_prince_bloodletters",
+      "name": "LEGION OF THE FIRST PRINCE Bloodletters",
       "faction": "Slaves to Darkness",
       "save": 5,
       "ward": 6,
@@ -1094,7 +1234,84 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "legion_of_the_first_prince_flamers_of_tzeentch",
+      "name": "LEGION OF THE FIRST PRINCE Flamers of Tzeentch",
+      "faction": "Slaves to Darkness",
+      "save": 5,
+      "ward": 6,
+      "weapons": [
+        {
+          "name": "Warping Flames",
+          "range": "12\"",
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Flaming Maws",
+          "range": null,
+          "attack": "3",
+          "to_hit": 3,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "legion_of_the_first_prince_plaguebearers",
+      "name": "LEGION OF THE FIRST PRINCE Plaguebearers",
+      "faction": "Slaves to Darkness",
+      "save": 6,
+      "ward": 5,
+      "weapons": [
+        {
+          "name": "Plaguesword",
+          "range": null,
+          "attack": "1",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": 0,
+          "damage": "1",
+          "crit_hit": {
+            "type": "mortal_wounds",
+            "value": null
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "scourge_of_aqshy_chaos_warriors",
+      "name": "Scourge of Aqshy Chaos Warriors",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Rune-etched Weapons",
+          "range": null,
+          "attack": "2",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": {
+            "type": "auto_wound"
+          },
+          "companion": false
         }
       ]
     },
@@ -1113,7 +1330,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Hooked Weapons",
@@ -1125,7 +1343,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1144,7 +1363,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Exotic Blades",
@@ -1154,7 +1374,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1175,7 +1396,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Godsworn Weapons",
@@ -1188,7 +1410,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1207,7 +1430,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Forge Weapons",
@@ -1217,7 +1441,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1236,7 +1461,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Legion Weapons",
@@ -1246,7 +1472,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1267,7 +1494,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1286,7 +1514,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Scion Weapons",
@@ -1296,7 +1525,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1315,7 +1545,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1337,7 +1568,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1358,7 +1590,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": false
         },
         {
           "name": "Brood Weapons",
@@ -1368,7 +1601,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Venomous Bites",
@@ -1381,7 +1615,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -1403,7 +1638,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1422,7 +1658,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Nightmare Sickles",
@@ -1432,7 +1669,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1453,7 +1691,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1472,7 +1711,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Crushing Fists and Swinging Masonry",
@@ -1484,7 +1724,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -1503,7 +1744,8 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1524,7 +1766,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "auto_wound"
-          }
+          },
+          "companion": true
         },
         {
           "name": "Crushing Claws",
@@ -1534,7 +1777,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -1553,7 +1797,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Mighty Jaws",
@@ -1563,7 +1808,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -1582,7 +1828,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Phlegm Bombardment",
@@ -1592,7 +1839,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Piston-driven Legs and Daemonic Blade or Claw",
@@ -1602,7 +1850,8 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Hellforged Claw",
@@ -1615,7 +1864,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": true
         }
       ]
     },
@@ -1634,7 +1884,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Chaos Greatblade",
@@ -1644,7 +1895,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Chaos Steeds\u2019 Trampling Hooves",
@@ -1654,7 +1906,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Chaos War-flail",
@@ -1664,7 +1917,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1683,7 +1937,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Chaos War-flail",
@@ -1693,7 +1948,8 @@
           "to_wound": 3,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Chaos Greatblade",
@@ -1703,7 +1959,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Gorebeast\u2019s Crushing Fists",
@@ -1713,13 +1970,14 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "2",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
     {
-      "id": "hellflayer",
-      "name": "Hellflayer",
+      "id": "legion_of_the_first_prince_hellflayer",
+      "name": "LEGION OF THE FIRST PRINCE Hellflayer",
       "faction": "Slaves to Darkness",
       "save": 4,
       "ward": 6,
@@ -1732,17 +1990,19 @@
           "to_wound": 4,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
-          "name": "Steeds\u2019 Poisoned Tongues",
+          "name": "Steeds' Poisoned Tongues",
           "range": null,
           "attack": "4",
           "to_hit": 3,
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         },
         {
           "name": "Axle Blades",
@@ -1752,7 +2012,8 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -1779,7 +2040,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         },
         {
           "name": "Daemonrift Maw",
@@ -1789,7 +2051,8 @@
           "to_wound": 2,
           "rend": 0,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -1818,7 +2081,50 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_conqueror_cogfort",
+      "name": "Outlaw Conqueror Cogfort",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Realmscorcher Flame Cannon",
+          "range": "18\"",
+          "attack": "6D6",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": -1,
+          "damage": "1",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     },
@@ -1837,7 +2143,61 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
+        }
+      ]
+    },
+    {
+      "id": "outlaw_cannonade_cogfort",
+      "name": "Outlaw Cannonade Cogfort",
+      "faction": "Slaves to Darkness",
+      "save": 3,
+      "ward": null,
+      "weapons": [
+        {
+          "name": "Godbreaker Cannon",
+          "range": "24\"",
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Breacher Cannon",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 3,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "2",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crew\u2019s Leadshotters",
+          "range": "12\"",
+          "attack": "6",
+          "to_hit": 4,
+          "to_wound": 3,
+          "rend": -1,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false
+        },
+        {
+          "name": "Crushing Iron Feet",
+          "range": null,
+          "attack": "4",
+          "to_hit": 4,
+          "to_wound": 2,
+          "rend": -2,
+          "damage": "4",
+          "crit_hit": null,
+          "companion": true
         }
       ]
     }

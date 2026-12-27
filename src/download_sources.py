@@ -34,6 +34,12 @@ SOURCES_DIR = os.path.join(EXTRACTOR_ROOT, "samples", "sources")
 STATE_PATH = os.path.join(SOURCES_DIR, ".download_state.json")
 
 BASE_URL = "https://wahapedia.ru/aos4/factions/{slug}/warscrolls.html"
+PAGE_URL = "https://wahapedia.ru/aos4/factions/{slug}/"
+
+
+def source_url(faction: dict) -> str:
+    """The faction's page URL, honouring an optional url override."""
+    return faction.get("url") or BASE_URL.format(slug=faction["slug"])
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 )
@@ -66,13 +72,15 @@ def save_state(state: dict) -> None:
         json.dump(state, f, indent=2, sort_keys=True)
 
 
-def download_one(slug: str, output_path: str, force: bool = False) -> bool:
+def download_one(
+    slug: str, output_path: str, force: bool = False, url: str | None = None
+) -> bool:
     """Download a single faction's HTML. Returns True on success."""
     if os.path.isfile(output_path) and not force:
         print(f"  SKIP  {slug:30s} (already exists, use --force to re-download)")
         return True
 
-    url = BASE_URL.format(slug=slug)
+    url = url or BASE_URL.format(slug=slug)
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
     for attempt in range(1, MAX_RETRIES + 1):
@@ -145,7 +153,7 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
         return 0
 
     print(f"Checking {len(pending)} faction(s) from Wahapedia...")
-    print(f"  Base URL: {BASE_URL.format(slug='<slug>')}")
+    print(f"  Base URL: {BASE_URL.format(slug='<slug>')} (or url override in factions.toml)")
     print(f"  Delay: {DELAY_SECONDS}s between requests")
     print()
 
@@ -169,7 +177,7 @@ def run(factions: list[dict], slug_filter: str | None, force: bool) -> int:
         if successes or failures:
             time.sleep(DELAY_SECONDS)
 
-        success = download_one(slug, output_path, force=force)
+        success = download_one(slug, output_path, force=force, url=source_url(fc))
         if success:
             successes += 1
             state[slug] = {"status": "ok", "path": output_path}
@@ -206,6 +214,7 @@ def run_retry_failed(factions: list[dict]) -> int:
     """Re-download factions that previously failed."""
     state = load_state()
     failed_slugs = [s for s, v in state.items() if v.get("status") == "failed"]
+    by_slug = {f["slug"]: f for f in factions}
     html_files = {f["slug"]: f.get("html_file") or f"{f['slug']}.html" for f in factions}
     if not failed_slugs:
         print("No previously failed downloads to retry.")
@@ -220,7 +229,8 @@ def run_retry_failed(factions: list[dict]) -> int:
         output_path = os.path.join(SOURCES_DIR, html_file)
         if i > 0:
             time.sleep(DELAY_SECONDS)
-        success = download_one(slug, output_path, force=True)
+        url = source_url(by_slug[slug]) if slug in by_slug else None
+        success = download_one(slug, output_path, force=True, url=url)
         if success:
             successes += 1
             state[slug] = {"status": "ok", "path": output_path}

@@ -96,7 +96,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -218,7 +219,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Latchkey Grandaxe",
@@ -271,7 +273,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Latch-axe",
@@ -324,7 +327,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Magmadroth\u2019s Blazing Maw",
@@ -357,7 +361,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -377,7 +382,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Ancestral Weapons",
@@ -388,7 +394,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Magmadroth\u2019s Claws and Horns",
@@ -430,7 +437,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Ancestral Weapons",
@@ -441,7 +449,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Magmadroth\u2019s Claws and Horns",
@@ -483,7 +492,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Magmapike",
@@ -597,7 +607,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Emberteeth",
@@ -631,7 +642,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Emberteeth",
@@ -704,7 +716,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Molten Claws",
@@ -768,7 +781,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -779,7 +793,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -841,7 +856,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -852,7 +868,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

@@ -56,7 +56,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -116,7 +117,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Skewering Claws",
@@ -167,7 +169,8 @@
           "rend": 0,
           "damage": "D6",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Filthy Talons and Fangs",
@@ -258,7 +261,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -318,7 +322,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Gory Talons and Fangs",
@@ -377,7 +382,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Gory Talons and Fangs",
@@ -496,7 +502,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Dagger-like Fangs",
@@ -507,7 +514,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -527,7 +535,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Dagger-like Fangs",
@@ -538,7 +547,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -569,7 +579,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -589,7 +600,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Piercing Talons",
@@ -620,7 +632,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Piercing Talons",
@@ -675,7 +688,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         }
       ]
     },
@@ -697,7 +711,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         }
       ]
     },
@@ -719,7 +734,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -739,7 +755,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- BEAST (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -761,7 +778,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Great Halberd",
@@ -774,7 +792,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -816,7 +835,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Fanged Maw",
@@ -864,7 +884,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Draconic Jaws",
@@ -956,7 +977,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -967,7 +989,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1029,7 +1052,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1040,7 +1064,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

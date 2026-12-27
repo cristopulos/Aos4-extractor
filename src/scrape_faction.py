@@ -59,6 +59,7 @@ class FactionConfig:
     name: str
     alliance: str
     html_file: str = ""
+    url: str = ""
     page: bool = True
 
     @property
@@ -98,6 +99,7 @@ def load_factions() -> list[FactionConfig]:
                 name=entry["name"],
                 alliance=entry["alliance"],
                 html_file=entry.get("html_file", ""),
+                url=entry.get("url", ""),
                 page=entry.get("page", True),
             )
         )
@@ -173,22 +175,39 @@ def extract_save_ward(datasheet) -> tuple[int | None, int | None]:
     return save, ward
 
 
+def bracket_items(name_text: str) -> list[str]:
+    """Abilities written in brackets, with comma-separated entries split out."""
+    return [
+        item.strip()
+        for tag in re.findall(r"\[(.*?)\]", name_text)
+        for item in tag.split(",")
+        if item.strip()
+    ]
+
+
 def parse_crit(name_text: str) -> dict | None:
-    bracket_match = re.search(r"\[(.*?)\]", name_text)
-    if not bracket_match:
-        return None
-    ability_text = bracket_match.group(1)
-    if "Crit (Auto-wound)" in ability_text:
-        return {"type": "auto_wound"}
-    if "Crit (Mortal)" in ability_text:
-        return {"type": "mortal_wounds", "value": None}
-    if "Crit (2 Hits)" in ability_text or "Crit (Extra Hit)" in ability_text:
-        return {"type": "extra_hit"}
+    for ability_text in bracket_items(name_text):
+        if "Crit (Auto-wound)" in ability_text:
+            return {"type": "auto_wound"}
+        if "Crit (Mortal)" in ability_text:
+            return {"type": "mortal_wounds", "value": None}
+        if "Crit (2 Hits)" in ability_text or "Crit (Extra Hit)" in ability_text:
+            return {"type": "extra_hit"}
     return None
 
 
+def parse_ability(name_text: str) -> str | None:
+    """Other bracketed abilities, kept as text and not applied automatically."""
+    parts = [
+        item
+        for item in bracket_items(name_text)
+        if "crit (" not in item.lower() and item.lower() != "companion"
+    ]
+    return ", ".join(parts) or None
+
+
 def is_companion(name_text: str) -> bool:
-    return any("companion" in tags.lower() for tags in re.findall(r"\[(.*?)\]", name_text))
+    return any(item.lower() == "companion" for item in bracket_items(name_text))
 
 
 # Known weapon overrides for weapons whose stats are described in an ability
@@ -202,6 +221,25 @@ WEAPON_OVERRIDES: dict[str, dict] = {
         "to_wound": 2,
         "rend": 0,
         "damage": "1",
+        "mortal_on_hit": True,
+    },
+    "Cometstrike Sceptre": {
+        "range": '18"',
+        "attack": "1",
+        "to_hit": 2,
+        "to_wound": 4,
+        "rend": 0,
+        "damage": "D3",
+        "mortal_on_hit": True,
+    },
+    "Searing Beam of Light": {
+        "range": '24"',
+        "attack": "1",
+        "to_hit": 2,
+        "to_wound": 4,
+        "rend": 0,
+        "damage": "D3",
+        "mortal_on_hit": True,
     },
 }
 
@@ -220,6 +258,7 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
     name_text = name_td.get_text(separator=" ", strip=True)
     weapon_name = re.sub(r"\s*\[.*?\]\s*", "", name_text).strip()
     crit = parse_crit(name_text)
+    ability = parse_ability(name_text)
     companion = is_companion(name_text)
 
     stat_cells = stats_row.find_all("td", recursive=False)
@@ -242,6 +281,10 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
             "crit_hit": crit,
             "companion": companion,
         }
+        if override.get("mortal_on_hit"):
+            result["mortal_on_hit"] = True
+        if ability:
+            result["ability"] = ability
         return result
 
     if len(non_empty) < min_expected:
@@ -284,7 +327,7 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
     if used_fallback:
         report.weapons_with_stat_fallback += 1
 
-    return {
+    result = {
         "name": weapon_name,
         "range": range_val,
         "attack": attacks,
@@ -295,6 +338,9 @@ def parse_weapon_data_tbody(tbody, weapon_type: str, report: ScrapeReport) -> di
         "crit_hit": crit,
         "companion": companion,
     }
+    if ability:
+        result["ability"] = ability
+    return result
 
 
 def extract_weapons(datasheet, report: ScrapeReport) -> list[dict]:

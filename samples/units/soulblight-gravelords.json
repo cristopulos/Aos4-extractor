@@ -47,7 +47,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Nightmare\u2019s Hooves and Teeth",
@@ -81,7 +82,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Skeletal Steed\u2019s Hooves and Teeth",
@@ -115,7 +117,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Skeletal Steed\u2019s Hooves and Teeth",
@@ -193,7 +196,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Heirloom Axe",
@@ -204,7 +208,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -344,7 +349,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -462,7 +468,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Familiars\u2019 Fangs and Claws",
@@ -609,7 +616,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         },
         {
           "name": "Aken-seth, the Staff of Pain",
@@ -651,7 +659,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "The Bloodlance",
@@ -662,7 +671,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Shordemaire\u2019s Claws",
@@ -800,7 +810,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Dynastic Weapon",
@@ -811,7 +822,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Draconic Maw",
@@ -1035,7 +1047,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Skeletal Steed\u2019s Hooves and Teeth",
@@ -1077,7 +1090,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Charge (+1 Damage)"
         }
       ]
     },
@@ -1099,7 +1113,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Elongated Claws and Slavering Maw",
@@ -1257,7 +1272,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -1375,7 +1391,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Draconic Maw",
@@ -1417,7 +1434,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Draconic Maw",
@@ -1459,7 +1477,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Fanged Maw",
@@ -1616,7 +1635,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1627,7 +1647,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1689,7 +1710,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1700,7 +1722,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

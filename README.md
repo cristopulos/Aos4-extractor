@@ -77,7 +77,7 @@ python3 -m unittest discover tests
 The downloader warns about factions that Wahapedia links to but `factions.toml` lacks.
 Set `page = false` for entries without a Wahapedia page; their JSON in `samples/units/` is kept as is.
 
-The `slug` must match the Wahapedia URL slug: `https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html`
+The `slug` must match the Wahapedia URL slug: `https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html`. If a faction lives at another URL, add `url = "https://..."` to its block (Endless Spells uses this).
 
 ## Manual Step-by-Step (if needed)
 

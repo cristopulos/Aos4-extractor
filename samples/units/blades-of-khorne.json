@@ -16,7 +16,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -38,7 +39,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -58,7 +60,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Juggernaut\u2019s Brazen Hooves",
@@ -91,7 +94,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Juggernaut\u2019s Brass Hooves",
@@ -102,7 +106,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         }
       ]
     },
@@ -124,7 +129,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -144,7 +150,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -164,7 +171,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -186,7 +194,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -217,7 +226,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -237,7 +247,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -257,7 +268,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -277,7 +289,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -297,7 +310,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -320,7 +334,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -343,7 +358,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Grizzlemaw's Blood-dark Claws",
@@ -354,7 +370,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -376,7 +393,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -396,7 +414,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Flesh Hound\u2019s Blood\u2011dark Claws",
@@ -427,7 +446,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry, Charge (+1 Damage)"
         }
       ]
     },
@@ -447,7 +467,8 @@
           "rend": -2,
           "damage": "5",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -467,7 +488,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Mighty Axe of Khorne",
@@ -478,7 +500,8 @@
           "rend": -2,
           "damage": "4",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -498,7 +521,8 @@
           "rend": -2,
           "damage": "4",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Carnage",
@@ -532,7 +556,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Mighty Axe of Khorne and Bloodflail",
@@ -543,7 +568,8 @@
           "rend": -2,
           "damage": "4",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Blood-hungry"
         }
       ]
     },
@@ -566,7 +592,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -586,7 +613,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -606,7 +634,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         },
         {
           "name": "Bloodcrusher Hellblade",
@@ -620,7 +649,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -640,7 +670,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry, Charge (+1 Damage)"
         },
         {
           "name": "Juggernaut\u2019s Brazen Hooves",
@@ -674,7 +705,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage), Blood-hungry"
         },
         {
           "name": "Juggernaut\u2019s Brass Hooves",
@@ -685,7 +717,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         }
       ]
     },
@@ -707,7 +740,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -730,7 +764,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -750,7 +785,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -772,7 +808,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -794,7 +831,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -816,7 +854,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -838,7 +877,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -861,7 +901,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -881,7 +922,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -904,7 +946,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -924,7 +967,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -944,7 +988,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Blood-dark Claws",
@@ -955,7 +1000,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Blood-hungry, Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -995,7 +1041,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Gnashing Maw",
@@ -1006,7 +1053,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Blood-hungry"
         },
         {
           "name": "Hellblades",
@@ -1020,7 +1068,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Blood-hungry"
         }
       ]
     },
@@ -1096,7 +1145,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1107,7 +1157,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1149,7 +1200,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1160,7 +1212,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

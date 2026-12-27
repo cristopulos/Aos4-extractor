@@ -16,7 +16,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Deepmare\u2019s Fangs, Talons and Lashing Tails",
@@ -58,7 +59,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -98,7 +100,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -229,7 +232,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Staff of the Abyss",
@@ -342,7 +346,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -362,7 +367,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Retarius Net Launcher",
@@ -373,7 +379,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         },
         {
           "name": "Allopex\u2019s Ferocious Bite",
@@ -384,7 +391,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Barbed Hooks and Blades",
@@ -446,7 +454,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Charge (+1 Damage)"
         },
         {
           "name": "Fangmora\u2019s Fangs and Lashing Tail",
@@ -510,7 +519,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -563,7 +573,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -614,7 +625,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Soulraid Weapons",
@@ -645,7 +657,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Leviadon\u2019s Scythed Fins and Crushing Jaws",
@@ -710,7 +723,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- FACTION TERRAIN (+1 Rend)"
         }
       ]
     },
@@ -738,7 +752,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -749,7 +764,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -811,7 +827,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -822,7 +839,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

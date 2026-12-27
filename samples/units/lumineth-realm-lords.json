@@ -16,7 +16,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- DAEMON (+1 Rend), Charge (+1 Damage)"
         },
         {
           "name": "Lyrior\u2019s Sword",
@@ -30,7 +31,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Farael\u2019s Horns and Claws",
@@ -159,7 +161,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Aspiragillum",
@@ -230,7 +233,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Enlightener Blade",
@@ -261,7 +265,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Loreseeker Blade",
@@ -295,7 +300,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Fangsword of Eltharion",
@@ -319,7 +325,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -405,7 +412,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Loreseeker Blade",
@@ -463,7 +471,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -551,7 +560,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Firestealer Hammers",
@@ -582,7 +592,8 @@
           "rend": -3,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Swirling Shards",
@@ -618,7 +629,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         },
         {
           "name": "Windcharger Blade",
@@ -663,7 +675,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Stallion\u2019s Hooves",
@@ -750,7 +763,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -793,7 +807,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Ydrilan Blades",
@@ -870,7 +885,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Zephyrite Weapons",
@@ -901,7 +917,8 @@
           "rend": -2,
           "damage": "D6",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Stoneheart Worldhammer",
@@ -932,7 +949,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Swirling Shards",
@@ -968,7 +986,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Arming Swords",
@@ -1043,7 +1062,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1054,7 +1074,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1116,7 +1137,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1127,7 +1149,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

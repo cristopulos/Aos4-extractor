@@ -44,6 +44,8 @@ Examples:
 | `damage` | `string` | Yes | Damage as a dice expression or number. Examples: `"1"`, `"D3"`, `"D6"`, `"D3+3"` |
 | `crit_hit` | `CritHit \| null` | Yes | Critical hit effect, or `null` if none/not mentioned |
 | `companion` | `boolean` | No | `true` if the weapon has the Companion ability, so friendly bonuses skip it. Missing means `false` |
+| `mortal_on_hit` | `boolean` | No | `true` if each hit inflicts the weapon's `damage` as mortal damage and the attack sequence ends. Missing means `false` |
+| `ability` | `string \| null` | No | Extra bracketed weapon ability text (e.g. `Charge (+1 Damage)`, `Anti-INFANTRY (+1 Rend)`), shown in the UI only |
 
 ### `crit_hit` Object
 

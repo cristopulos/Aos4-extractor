@@ -34,7 +34,8 @@
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -53,7 +54,9 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Shoot in Combat, Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Deathly Touch",
@@ -63,7 +66,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -84,7 +88,8 @@
           "damage": "D3",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -119,7 +124,9 @@
           "to_wound": 2,
           "rend": -2,
           "damage": "3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Anti- MANIFESTATION (+1 Rend)"
         }
       ]
     },
@@ -140,7 +147,8 @@
           "damage": "1",
           "crit_hit": {
             "type": "extra_hit"
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -157,12 +165,13 @@
           "attack": "2D6",
           "to_hit": 4,
           "to_wound": 3,
-          "rend": -1,
+          "rend": -2,
           "damage": "1",
           "crit_hit": {
             "type": "mortal_wounds",
             "value": null
-          }
+          },
+          "companion": false
         }
       ]
     },
@@ -184,12 +193,14 @@
         {
           "name": "Spectral Riptide",
           "range": null,
-          "attack": "8",
+          "attack": "10",
           "to_hit": 4,
           "to_wound": 3,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -208,7 +219,9 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Shoot in Combat, Anti- WAR MACHINE (+1 Rend)"
         },
         {
           "name": "Flaming Maw",
@@ -218,7 +231,9 @@
           "to_wound": 3,
           "rend": -2,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Anti- WAR MACHINE (+1 Rend)"
         }
       ]
     },
@@ -237,7 +252,8 @@
           "to_wound": 4,
           "rend": 0,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -256,7 +272,9 @@
           "to_wound": 2,
           "rend": -1,
           "damage": "1",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -275,7 +293,8 @@
           "to_wound": 3,
           "rend": -1,
           "damage": "D3",
-          "crit_hit": null
+          "crit_hit": null,
+          "companion": false
         }
       ]
     },
@@ -291,7 +310,7 @@
       "id": "umbral_spellportal",
       "name": "Umbral Spellportal",
       "faction": "Endless Spells",
-      "save": 6,
+      "save": 5,
       "ward": 6,
       "weapons": []
     }

@@ -53,7 +53,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Kyllaron\u2019s Ghostly Hooves and Teeth",
@@ -132,7 +133,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Talons and Flensing Knives",
@@ -189,7 +191,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Staff of Midnight",
@@ -224,7 +227,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -347,7 +351,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Ancient Chill Dagger",
@@ -505,7 +510,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -663,7 +669,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -685,7 +692,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -707,7 +715,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Flaming Weapons",
@@ -764,7 +773,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -843,7 +853,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Ancient Chill Dagger",
@@ -891,7 +902,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Relic Bearers\u2019 Claws and Ethereal Steeds\u2019 Hooves",
@@ -917,7 +929,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -939,7 +952,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Black Coach\u2019s Iron-shod Wheels",
@@ -974,7 +988,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Black Coach\u2019s Iron-shod Wheels",
@@ -1053,7 +1068,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1064,7 +1080,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1126,7 +1143,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1137,7 +1155,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

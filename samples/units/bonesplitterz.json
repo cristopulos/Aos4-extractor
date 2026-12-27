@@ -27,7 +27,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -47,7 +48,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -87,7 +89,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Wurrgog Staff",
@@ -173,7 +176,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -204,7 +208,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -227,7 +232,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },

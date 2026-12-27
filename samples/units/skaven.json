@@ -18,7 +18,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Warpforged Halberd",
@@ -60,7 +61,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Stormcage Halberd",
@@ -124,7 +126,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Weeping Blade",
@@ -138,7 +141,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -214,7 +218,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Arsenal of Mutation",
@@ -247,7 +252,8 @@
           "rend": -1,
           "damage": "D6",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Firing Pole",
@@ -313,7 +319,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti-CAVALRY (+1 Rend)"
         },
         {
           "name": "Rusted Blade",
@@ -347,7 +354,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -590,7 +598,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Plaguereapers",
@@ -746,7 +755,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -788,7 +798,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -808,7 +819,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Rusty Knife",
@@ -918,7 +930,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Claws, Blades and Fangs",
@@ -1004,7 +1017,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Doomflayer Gauntlets",
@@ -1015,7 +1029,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Grinderfists",
@@ -1068,7 +1083,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -1088,7 +1104,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Rusty Knives",
@@ -1154,7 +1171,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         },
         {
           "name": "Rusty Knives",
@@ -1185,7 +1203,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Punch Dagger and Blade",
@@ -1221,7 +1240,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Poisoned Blades",
@@ -1314,7 +1334,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Weeping Blade",
@@ -1325,7 +1346,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         },
         {
           "name": "Poisoned Blades",
@@ -1392,7 +1414,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Warp Drill",
@@ -1414,7 +1437,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Mangy Claws",
@@ -1447,7 +1471,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Chain-flail",
@@ -1492,7 +1517,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -1514,7 +1540,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Chain-flail",
@@ -1559,7 +1586,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Charge (+1 Damage)"
         }
       ]
     },
@@ -1579,7 +1607,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Grinding Wheels",
@@ -1590,7 +1619,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -1610,7 +1640,8 @@
           "rend": -1,
           "damage": "D6",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Teeth and Knives",
@@ -1674,7 +1705,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "mortal_on_hit": true
         },
         {
           "name": "Crew\u2019s Teeth and Knives",
@@ -1794,7 +1826,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1805,7 +1838,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1867,7 +1901,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1878,7 +1913,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

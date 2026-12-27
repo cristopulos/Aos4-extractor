@@ -374,7 +374,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Great Horns and Cloven Hooves",
@@ -385,7 +386,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -427,7 +429,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Wyrdflame"
         },
         {
           "name": "Warhulk's Mace",
@@ -458,7 +461,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Great Horns and Cloven Hooves",
@@ -469,7 +473,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -500,7 +505,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -595,7 +601,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -637,7 +644,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -657,7 +665,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -677,7 +686,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Disc\u2019s Teeth and Horns",
@@ -783,7 +793,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Flaming Maws",
@@ -814,7 +825,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Flaming Maws",
@@ -845,7 +857,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- FACTION TERRAIN (+1 Rend)"
         }
       ]
     },
@@ -960,7 +973,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat, Wyrdflame"
         },
         {
           "name": "Fusil-cannon: Fortified Position",
@@ -971,7 +985,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Wyrdflame"
         },
         {
           "name": "Bayonet",
@@ -1042,7 +1057,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- UNIQUE (+1 Rend)"
         },
         {
           "name": "Daemonic Talons",
@@ -1104,7 +1120,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Flaming Maws and Blue Horrors\u2019 Jabs",
@@ -1126,7 +1143,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -1146,7 +1164,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Wyrdflame"
         },
         {
           "name": "Great Cannon: Cannonball",
@@ -1157,7 +1176,8 @@
           "rend": -2,
           "damage": "D3+2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Wyrdflame"
         },
         {
           "name": "Crew's Tools and Sidearms",
@@ -1207,7 +1227,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -1247,7 +1268,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1258,7 +1280,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1300,7 +1323,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1311,7 +1335,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

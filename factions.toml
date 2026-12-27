@@ -6,7 +6,8 @@
 #   - alliance:    Grand Alliance (Order/Chaos/Death/Destruction/Special)
 #   - html_file:   Optional override for the source HTML filename (default: <slug>.html)
 #                  Used for legacy files that don't match the slug (e.g. "WarscrollsSkaven.html")
-#
+#   - url:         Optional override for the Wahapedia page URL (default:
+#                  https://wahapedia.ru/aos4/factions/<slug>/warscrolls.html)
 #   - page:        Optional. false = Wahapedia has no page for this entry, so its committed
 #                  samples/units/<slug>.json is maintained by hand (default: true)
 #
@@ -50,8 +51,7 @@ alliance = "Chaos"
 slug = "endless-spells"
 name = "Endless Spells"
 alliance = "Special"
-html_file = "Endless Spells.html"
-page = false
+url = "https://wahapedia.ru/aos4/factions/endless-spells/"
 
 [[factions]]
 slug = "flesh-eater-courts"

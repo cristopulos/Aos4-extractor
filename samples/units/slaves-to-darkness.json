@@ -16,7 +16,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -47,7 +48,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -70,7 +72,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Karkadrak\u2019s Claws and Horn",
@@ -146,7 +149,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -258,7 +262,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Karkadrak\u2019s Claws and Horn",
@@ -401,7 +406,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -489,7 +495,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -532,7 +539,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Charge (+1 Damage)"
         },
         {
           "name": "The Thanatorg\u2019s Claws and Fangs",
@@ -585,7 +593,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -605,7 +614,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Blade of Shadows",
@@ -638,7 +648,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend), Charge (+1 Damage)"
         },
         {
           "name": "The Thanatorg\u2019s Vicious Claws",
@@ -683,7 +694,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -703,7 +715,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Sorcerous Reaping Staff",
@@ -858,7 +871,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -878,7 +892,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -898,7 +913,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Warsteed\u2019s Hooves",
@@ -940,7 +956,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Marauder Javelin",
@@ -985,7 +1002,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Steed\u2019s Tearing Fangs",
@@ -1019,7 +1037,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Juggernaut's Brazen Hooves",
@@ -1178,7 +1197,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -1255,7 +1275,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Flaming Maws",
@@ -1331,7 +1352,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Hooked Weapons",
@@ -1364,7 +1386,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Exotic Blades",
@@ -1431,7 +1454,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Forge Weapons",
@@ -1462,7 +1486,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Legion Weapons",
@@ -1515,7 +1540,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Scion Weapons",
@@ -1526,7 +1552,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -1546,7 +1573,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -1659,7 +1687,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Nightmare Sickles",
@@ -1670,7 +1699,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -1798,7 +1828,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Mighty Jaws",
@@ -2013,7 +2044,8 @@
           "rend": -2,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -2041,7 +2073,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Daemonrift Maw",
@@ -2102,7 +2135,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -2113,7 +2147,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -2175,7 +2210,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -2186,7 +2222,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

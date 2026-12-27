@@ -38,7 +38,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Darkiron Talon",
@@ -117,7 +118,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Infernal Staff",
@@ -139,7 +141,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -161,7 +164,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Dumakaz",
@@ -183,7 +187,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -205,7 +210,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Infernal Staff",
@@ -227,7 +233,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -247,7 +254,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Charge (+1 Damage)"
         }
       ]
     },
@@ -270,7 +278,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -290,7 +299,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Charge (+1 Damage)"
         }
       ]
     },
@@ -330,7 +340,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -350,7 +361,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -401,7 +413,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Weapon Butt",
@@ -432,7 +445,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -452,7 +466,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Daemonflame Weapons",
@@ -494,7 +509,8 @@
           "rend": -2,
           "damage": "D3+2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend), Anti- WAR MACHINE (+1 Rend)"
         },
         {
           "name": "Artillerist Weapons",
@@ -525,7 +541,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -545,7 +562,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Horns and Pummelling Strikes",
@@ -556,7 +574,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -576,7 +595,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Artillerist Weapons",
@@ -607,7 +627,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -618,7 +639,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -680,7 +702,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -691,7 +714,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",

@@ -39,6 +39,10 @@ impl<'de> Deserialize<'de> for CritEffect {
     }
 }
 
+fn is_false(value: &bool) -> bool {
+    !*value
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Weapon {
     pub name: String,
@@ -52,6 +56,12 @@ pub struct Weapon {
     /// Ignores friendly bonuses to its rolls and characteristics.
     #[serde(default)]
     pub companion: bool,
+    /// Each hit inflicts mortal damage and the attack sequence ends.
+    #[serde(default, skip_serializing_if = "is_false")]
+    pub mortal_on_hit: bool,
+    /// Extra weapon ability text, shown in the UI but not applied.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub ability: Option<String>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]

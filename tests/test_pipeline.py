@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from bs4 import BeautifulSoup
 
+import download_sources
 import run_pipeline
 import scrape_faction
 
@@ -65,6 +66,49 @@ class Companion(unittest.TestCase):
                      "Fangs [Crit (Mortal)] [Companion]"):
             self.assertTrue(scrape_faction.is_companion(name), name)
         self.assertFalse(scrape_faction.is_companion("Companion Blade [Charge (+1 Damage)]"))
+
+
+class WeaponAbilities(unittest.TestCase):
+    def test_charge_and_anti_abilities_are_kept_as_text(self):
+        rows = (
+            MELEE_HEADER
+            + data("Blade [Charge (+1 Damage)]", "4", "4+", "2+", "-", "1")
+            + data("Claw [Anti-INFANTRY (+1 Rend)]", "5", "4+", "3+", "1", "1")
+        )
+        blade, claw = weapons(rows)
+        self.assertEqual(blade["ability"], "Charge (+1 Damage)")
+        self.assertIsNone(blade["crit_hit"])
+        self.assertEqual(claw["ability"], "Anti-INFANTRY (+1 Rend)")
+
+    def test_crit_is_found_after_another_ability(self):
+        text = "Blade [Charge (+1 Damage)] [Crit (Mortal)]"
+        self.assertEqual(scrape_faction.parse_crit(text), {"type": "mortal_wounds", "value": None})
+        self.assertEqual(scrape_faction.parse_ability(text), "Charge (+1 Damage)")
+
+    def test_mortal_on_hit_overrides(self):
+        for name, damage in (
+            ("Warp Lightning Blast", "1"),
+            ("Cometstrike Sceptre", "D3"),
+            ("Searing Beam of Light", "D3"),
+        ):
+            rows = RANGED_HEADER + data(name, '18"', "1", "2+")
+            weapon = weapons(rows)[0]
+            self.assertTrue(weapon.get("mortal_on_hit"), name)
+            self.assertEqual(weapon["damage"], damage)
+
+
+class FactionUrls(unittest.TestCase):
+    def test_url_override_and_default(self):
+        self.assertEqual(
+            download_sources.source_url(
+                {"slug": "endless-spells", "url": "https://wahapedia.ru/aos4/factions/endless-spells/"}
+            ),
+            "https://wahapedia.ru/aos4/factions/endless-spells/",
+        )
+        self.assertEqual(
+            download_sources.source_url({"slug": "skaven"}),
+            "https://wahapedia.ru/aos4/factions/skaven/warscrolls.html",
+        )
 
 
 class Validate(unittest.TestCase):

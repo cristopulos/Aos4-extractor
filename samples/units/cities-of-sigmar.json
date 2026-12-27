@@ -49,7 +49,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Master-forged Cavalier Sword",
@@ -60,7 +61,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Warhorse\u2019s Steel\u2011shod Hooves",
@@ -151,7 +153,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Azyrite Blades",
@@ -162,7 +165,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -182,7 +186,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Master-forged Weapon",
@@ -215,7 +220,8 @@
           "crit_hit": {
             "type": "auto_wound"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         },
         {
           "name": "Warhulk\u2019s Mace",
@@ -246,7 +252,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MANIFESTATION (+1 Rend), Anti- WIZARD (+1 Rend)"
         },
         {
           "name": "Spell-banishing Pistol",
@@ -257,7 +264,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Consecrated Blade",
@@ -268,7 +276,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -386,7 +395,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti- HERO (+1 Rend)"
         }
       ]
     },
@@ -608,7 +618,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- FACTION TERRAIN (+1 Rend)"
         },
         {
           "name": "Enchanted Sickle",
@@ -781,7 +792,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Infernadine\u2019s Scorpid Stinger",
@@ -815,7 +827,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Beaststaff",
@@ -857,7 +870,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Dreadlord\u2019s Weapons",
@@ -868,7 +882,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Black Dragon\u2019s Claws",
@@ -910,7 +925,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Griffon\u2019s Razor Claws and Deadly Beak",
@@ -941,7 +957,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Cruel Weapons",
@@ -1005,7 +1022,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1016,7 +1034,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1047,7 +1066,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1058,7 +1078,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1089,7 +1110,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Breacher Cannon",
@@ -1100,7 +1122,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1111,7 +1134,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1153,7 +1177,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1206,6 +1231,18 @@
       "save": 4,
       "ward": null,
       "weapons": [
+        {
+          "name": "Searing Beam of Light",
+          "range": "24\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false,
+          "mortal_on_hit": true
+        },
         {
           "name": "Wizard\u2019s Staff",
           "range": null,
@@ -1310,7 +1347,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Warhorse\u2019s Steel\u2011shod Hooves",
@@ -1354,7 +1392,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Dark Steed\u2019s Vicious Bite",
@@ -1385,7 +1424,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Drakespawn\u2019s Ferocious Jaws",
@@ -1416,7 +1456,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Warhorse\u2019s Steel\u2011shod Hooves",
@@ -1449,7 +1490,8 @@
           "crit_hit": {
             "type": "extra_hit"
           },
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Magmapike",
@@ -1518,7 +1560,8 @@
             "type": "mortal_wounds",
             "value": null
           },
-          "companion": false
+          "companion": false,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -1538,7 +1581,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Kyndledroth's Fangs",
@@ -1737,7 +1781,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -1799,7 +1844,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Vicious Blades",
@@ -1872,7 +1918,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Cruel Dagger",
@@ -1903,7 +1950,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -1963,7 +2011,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -2003,7 +2052,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Plated Fists",
@@ -2077,7 +2127,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend), Shoot in Combat"
         },
         {
           "name": "Crossbow Launcher",
@@ -2088,7 +2139,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         },
         {
           "name": "Witch Hunter Weapons",
@@ -2099,7 +2151,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- WIZARD (+1 Rend)"
         }
       ]
     },
@@ -2170,7 +2223,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Razor-sharp Fangs",
@@ -2181,7 +2235,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -2252,7 +2307,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Drakespawn\u2019s Ferocious Jaws",
@@ -2337,6 +2393,18 @@
       "ward": null,
       "weapons": [
         {
+          "name": "Searing Beam of Light",
+          "range": "24\"",
+          "attack": "1",
+          "to_hit": 2,
+          "to_wound": 4,
+          "rend": 0,
+          "damage": "D3",
+          "crit_hit": null,
+          "companion": false,
+          "mortal_on_hit": true
+        },
+        {
           "name": "Warhorses\u2019 Steel\u2011shod Hooves",
           "range": null,
           "attack": "4",
@@ -2365,7 +2433,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Hook Spear",
@@ -2376,7 +2445,8 @@
           "rend": -2,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Dark Steeds\u2019 Vicious Bites",

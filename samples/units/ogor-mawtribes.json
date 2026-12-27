@@ -16,7 +16,8 @@
           "rend": -1,
           "damage": "D3+1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Hacker-axe and Meatblade",
@@ -27,7 +28,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -157,7 +159,8 @@
           "rend": 0,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Basalt Hammer",
@@ -188,7 +191,8 @@
           "rend": 0,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Culling Club",
@@ -199,7 +203,8 @@
           "rend": 0,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         }
       ]
     },
@@ -252,7 +257,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -272,7 +278,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Hunting Knife",
@@ -303,7 +310,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Stonehorn\u2019s Rock-hard Horns and Hooves",
@@ -314,7 +322,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -345,7 +354,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Thundertusk\u2019s Colossal Tusks",
@@ -356,7 +366,8 @@
           "rend": -1,
           "damage": "5",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -398,7 +409,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -451,7 +463,8 @@
           "rend": -1,
           "damage": "5",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -529,7 +542,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -563,7 +577,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -594,7 +609,8 @@
           "rend": -2,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Charge (+1 Damage)"
         },
         {
           "name": "Thundertusk\u2019s Colossal Tusks",
@@ -605,7 +621,8 @@
           "rend": -1,
           "damage": "5",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -636,7 +653,8 @@
           "rend": -1,
           "damage": "3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Harpoon Launcher",
@@ -680,7 +698,8 @@
           "rend": -1,
           "damage": "5",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -762,7 +781,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -782,7 +802,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Punches and Kicks",
@@ -804,7 +825,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -824,7 +846,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend)"
         },
         {
           "name": "Mournfang\u2019s Tusks",
@@ -835,7 +858,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -895,7 +919,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -935,7 +960,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Skinning Blades",
@@ -946,7 +972,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- CAVALRY (+1 Rend), Anti- MONSTER (+1 Rend)"
         },
         {
           "name": "Sabrefang\u2019s Tusks and Claws",
@@ -1079,7 +1106,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Maneater Weapons",
@@ -1132,7 +1160,8 @@
           "rend": -2,
           "damage": "3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Charge (+1 Damage)"
         }
       ]
     },
@@ -1185,7 +1214,8 @@
           "rend": -1,
           "damage": "5",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         }
       ]
     },
@@ -1293,7 +1323,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -1335,7 +1366,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": true
+          "companion": true,
+          "ability": "Anti-charge (+1 Rend)"
         }
       ]
     },
@@ -1386,7 +1418,8 @@
           "rend": -1,
           "damage": "1",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1397,7 +1430,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
@@ -1459,7 +1493,8 @@
           "rend": -1,
           "damage": "2",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Anti- INFANTRY (+1 Rend)"
         },
         {
           "name": "Crew\u2019s Leadshotters",
@@ -1470,7 +1505,8 @@
           "rend": -1,
           "damage": "D3",
           "crit_hit": null,
-          "companion": false
+          "companion": false,
+          "ability": "Shoot in Combat"
         },
         {
           "name": "Crushing Iron Feet",
